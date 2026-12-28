@@ -40,7 +40,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 ## Mod menus and trainers
 
 - [Kerosene](https://github.com/ACDevkit/Kerosene) — Free, open-source mod menu and trainer for GTA VI story mode, built on ViceHook <sub>v0.15.0-alpha · ★ 1097 · needs ViceHook, ScriptHookVI</sub>
-- [GrandTheftMenu](https://github.com/APOTHEKKER/GrandTheftMenu) — 🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT - for PS5 & PC (XBOX)! [386+ FEATURES!] <sub>v1.0.1 · ★ 151</sub>
+- [GrandTheftMenu](https://github.com/APOTHEKKER/GrandTheftMenu) — 🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT - for PS5 & PC (XBOX)! [386+ FEATURES!] <sub>v1.0.1 · ★ 152</sub>
 - [GTA6 Master](https://github.com/oakboat/gta6master) — Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports VIctory with Scarlett 1.0.2.1. <sub>v2026-11-30 · ★ 70</sub>
 - [Chiev VI](https://github.com/Lechefdev/chiev-vi) — Open-source story-mode trainer for ScriptHook VI: vehicle spawner, weapons, outfits, teleport, no-clip. Menu in 6 languages. GPL-3.0. <sub>v0.7.6 · ★ 64</sub>
 - [M0 Mod Menu](https://github.com/AntiDajjal/m0-mod-menu) — M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & AMDNR… <sub>v3.1.0 · ★ 63</sub>
@@ -64,12 +64,12 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [LeonidaTools](https://github.com/rdj415/LeonidaTools) — GTA VI Story-Mode Trainer for ViceHook (Larp / darner / VIctory) — Solar Chrome Edition <sub>v0.9.1-leonida.7 · ★ 4 · needs VISE, ViceHook, ScriptHookVI</sub>
 - [Topper-Trainer](https://github.com/d1ll3x3/Topper-Trainer) — Topper Trainer: a trainer for GTA VI. Native PengVIn mod, plus builds for larp and vodka. Port of gta6master (MIT). <sub>vvodka-v0.1.0 · ★ 4 · needs VISE, Kerosene</sub>
 - [MenyooVI](https://github.com/TheLinuxChoiceee/MenyooVI) — A GrandTheftAuto VI Mod Menu / Trainer for Single Player <sub>v1.5.2-beta · ★ 3 · needs ViceHook</sub>
+- [Redline Menu](https://github.com/jackonick/redline-menu) — REDLINE Menu: a vehicle mod menu for GTA VI on larp (spawner, tuning, handling, stance, engine sound swap, cam, burnout smoke). Open source, GPL-3.0. <sub>v1.0 · ★ 3 · needs ViceHook</sub>
 - [Veyron](https://github.com/itzdaimy/Veyron) — GTA 6 Mod menu made to look like native UI <sub>v0.7.1 · ★ 3 · needs VISE, Kerosene</sub>
 - [Americas-PC-Menu](https://github.com/HUAXIANs/Americas-PC-Menu) — Standalone PC GTA VI Mod Menu & Trainer (100% PS5 Americas Menu parity, full CN/EN localization & frosted-glass D3D12 HUD for Darner / VIctory-RTX) <sub>v1.0.0 · ★ 2</sub>
 - [Flamingo](https://github.com/BlackPaw21/Flamingo) — A light trainer for GTA VI, for story mode only: weapons, health, money, police, vehicles, teleport, time and weather. Never connects to the internet. Needs VISE. <sub>v1.3.0 · ★ 2 · needs VISE</sub>
 - [Maresia](https://github.com/sadvoq/maresia) — GTA VI story mode mod menu for PengVIn (Linux), with a ViceHook beta for Windows. English and Portuguese. <sub>v3.0.0 · ★ 2 · needs ViceHook, Kerosene</sub>
 - [Octane](https://github.com/isolyrc/Octane) — Free, open-source story mode trainer for GTA VI, written from scratch on ViceHook: Mod Shop, My Garage, separate wardrobes for Jason and Lucia, street races, 1,400… <sub>v2.2.0 · ★ 2 · needs ViceHook</sub>
-- [Redline Menu](https://github.com/jackonick/redline-menu) — REDLINE Menu: a vehicle mod menu for GTA VI on larp (spawner, tuning, handling, stance, engine sound swap, cam, burnout smoke). Open source, GPL-3.0. <sub>v1.0 · ★ 2 · needs ViceHook</sub>
 - [Skyline-Menu](https://github.com/IamN4m3l3ss/Skyline-Menu) — A gta6 mod menu. <sub>v0.5.1 · ★ 2 · needs VISE, ViceHook, Kerosene</sub>
 - [VI Menu](https://github.com/dazacode/vi-menu) — VI Menu: a GTA VI mod menu (190+ features) for ScriptHook VI, packaged as a Keystone mod. F4 opens it. <sub>v0.3.0 · ★ 2 · needs ScriptHookVI</sub>
 - [Cookie-Trainer](https://github.com/sn7d/Cookie-Trainer) — A story-mode mod menu for GTA VI (1.0.2.1). Spawn any car, ped or weapon, teleport to 1,400+ places, dress Jason and Lucia, film with freecam, and pick from seven menu… <sub>v1.5.1-alpha · ★ 1 · needs VISE, ViceHook, Kerosene</sub>
@@ -116,8 +116,8 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [Real Garages VI](https://github.com/korpsicle/real-garages-vi) — Expanded garages for GTA VI, run in game by Sunshine Storage & Registry. Form a company with a lawyer, buy lots from a phone app, register your vehicles there, and they… <sub>v0.23.0 · ★ 21</sub>
 - [GTA-6-Emotes](https://github.com/dreddsy/GTA-6-Emotes) — emote wheel mod for gta 6 compatible with any launchers support that support Vise/Vicehook <sub>v1.1.0 · ★ 20 · needs VISE</sub>
 - [GTA6 No Honor](https://github.com/noburuboer/gta6-no-honor) — No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup. <sub>v1.1.1 · ★ 19 · needs VISE</sub>
+- [VIronMan](https://github.com/ApolloVulpez/VIronMan) — Iron Man suit for GTA VI 1.0.2.1. <sub>v0.2.2 · ★ 19 · needs VISE</sub>
 - [SuperGTA](https://github.com/iDannyMZ/SuperGTA) — SuperGTA by DannyMZ: a single-player superhero mod for GTA VI (VISE). Support: ko-fi.com/dannymz <sub>v1.2.13 · ★ 17 · needs VISE, ViceHook</sub>
-- [VIronMan](https://github.com/ApolloVulpez/VIronMan) — Iron Man suit for GTA VI 1.0.2.1. <sub>v0.2.2 · ★ 16 · needs VISE</sub>
 - [Taxi Leonida](https://github.com/v3ry/taxi-leonida) — Story-mode taxi missions for GTA VI, powered by VISE <sub>v1.9.0 · ★ 15 · needs VISE</sub>
 - [SorryOfficer](https://github.com/keiranross/SorryOfficer) — Police in GTA VI pull you over for speeding and running red lights. A Luau script for VISE. <sub>v1.3.1 · ★ 14 · needs VISE</sub>
 - [Dear Diary](https://github.com/githmagl/dear-diary) — GTA VI mod: Rockstar's hidden mission replay switched back on, with checkpoints. Save mid-mission and resume. Kerosene and PengVIn. <sub>v3.8.2 · ★ 13 · needs ViceHook, Kerosene</sub>
@@ -183,7 +183,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [EveryoneHatesYou](https://github.com/SH1V3R718/EveryoneHatesYou) — Press one button and the whole city wants you dead. A GTA VI story mode mod in Luau for VISE. <sub>v1.0.1 · ★ 0 · needs VISE</sub>
 - [FartNPoop](https://github.com/Premium-Slice/FartNPoop) — Poop. Throw it. Blame the NPCs. A GTA VI story mode mod. (VISE or ViceHook) <sub>v1.0.0 · ★ 0 · needs VISE, ViceHook</sub>
 - [GTA VI Flashlight](https://github.com/nilanshpratapanand/gta-vi-flashlight) — Trail Light is a GTA VI (GTA 6) flashlight mod for offline story mode with camera aiming, two brightness levels and head or hand lighting. Built with VISE and Luau. <sub>v2.0.0 · ★ 0 · needs VISE</sub>
-- [GTA-VI-FaKeU-TV](https://github.com/TjGai/GTA-VI-FaKeU-TV) — 法克鱿TV（FaKeU-TV）— 在 GTA VI 的电视上看视频 <sub>v3.0.1-zh-debug · ★ 0 · needs VISE</sub>
+- [GTA-VI-FaKeU-TV](https://github.com/TjGai/GTA-VI-FaKeU-TV) — 法克鱿TV（FaKeU-TV）— 在 GTA VI 的电视上看视频 <sub>v3.0.2-zh-debug · ★ 0 · needs VISE</sub>
 - [GTA6 Journey Mod](https://github.com/alixtron0/gta6-journey-mod) — All-in-one GTA VI (Americas) ViceHook mod: Leonida map & minimap tracker (7,612 POIs), keypad-triggered safe/vault password shower, thematic icons, side-mission… <sub>v1.6.0 · ★ 0 · needs ViceHook</sub>
 - [GTA6 Mobile Safehouse Rv](https://github.com/Alexd13trich/gta6-mobile-safehouse-rv) — Zero-teleport Mobile Safehouse Journey RV mod for GTA VI (1.0.2.1 / VODKA) via ViceHook <sub>v1.0.1 · ★ 0 · needs ViceHook</sub>
 - [GTA6 Web Powers](https://github.com/tunersix/gta6-web-powers) — 🕸️ Power add-on pack for dreddsy's WebShooters mod (GTA VI, PC): adds a powers wheel with Web Shot, Web Pull, Grab & Throw and Web Link on top of the web swinging. Not… <sub>v1.1.0 · ★ 0 · needs VISE</sub>
@@ -211,7 +211,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [BetterMoneyTransfer](https://github.com/neocromicon/BetterMoneyTransfer) — A lightweight GTA VI quality-of-life mod for precise ATM amounts, featuring direct keyboard input and a controller-friendly on-screen keypad. <sub>v0.2.2 · ★ 5 · needs ViceHook</sub>
 - [Better Atms](https://github.com/clock-worked/better-atms) — GTA VI single-player mod (VISE): a faster ATM screen. Pick the exact amount in a few presses. <sub>v1.2.2 · ★ 4 · needs VISE, ViceHook</sub>
 - [CodeTap-GTA6](https://github.com/KingofKFCJamal/CodeTap-GTA6) — Keyboard and numpad entry for four-digit GTA VI safe codes. Windows x64 ViceHook plugin. <sub>v1.0.0 · ★ 3 · needs ViceHook</sub>
-- [IncreasedStashBagSize-VISE](https://github.com/PPDzero-QA/IncreasedStashBagSize-VISE) — Bigger stash bag capacity in GTA VI story mode. VISE port of IncreasedStashBagSize by Peron4TheWin. Works with ExtendedShops. <sub>v1.0 · ★ 2 · needs VISE, ViceHook</sub>
+- [IncreasedStashBagSize-VISE](https://github.com/PPDzero-QA/IncreasedStashBagSize-VISE) — Bigger stash bag capacity in GTA VI story mode. VISE port of IncreasedStashBagSize by Peron4TheWin. Works with ExtendedShops. <sub>v1.0 · ★ 3 · needs VISE, ViceHook</sub>
 - [VISE Context Controls](https://github.com/Claud711/vise-context-controls) — VISE plugin: GTA V-style contextual mouse & keyboard controls (Aiming/Driving/Flying/Unarmed layers) for GTA VI 1.0.2.1 on any larp runner <sub>v0.4.3 · ★ 2 · needs VISE</sub>
 - [First Person Mod](https://github.com/mexht/first-person-mod) — Vicehook mod to enable a native first person mode for victory <sub>v0.1.1 · ★ 1 · needs ViceHook</sub>
 - [Leaverets QoL](https://github.com/leaveret/leaverets-qol) — Standalone quality-of-life plugin for GTA VI (1.0.2.1) on VISE / ViceHook <sub>v2.3.0 · ★ 1 · needs VISE, ViceHook, Kerosene</sub>
@@ -225,8 +225,8 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 ## Appearance and characters
 
 - [Modmee Character Editor](https://github.com/Modmee/modmee-character-editor) — In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin. <sub>v0.43.6 · ★ 285 · needs VISE, Kerosene</sub>
+- [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) — Leonida Outfitters (formerly Wardrobe Studio): NPC clothes, a salon and tattoos for Jason and Lucia in GTA VI story mode. Free in your pause menu, or bought in stores. <sub>v2.3.4-beta1 · ★ 72</sub>
 - [ExtendedShops](https://github.com/iMex6K/ExtendedShops) — Play GTA VI with the styles and clothes of its NPCs: over 5,000 hairstyles, tattoos, piercings, nails, make-up and grillz and 27,800+ pieces of clothing in the game's… <sub>v1.3.4 · ★ 71</sub>
-- [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) — Leonida Outfitters (formerly Wardrobe Studio): NPC clothes, a salon and tattoos for Jason and Lucia in GTA VI story mode. Free in your pause menu, or bought in stores. <sub>v2.3.4-beta1 · ★ 71</sub>
 - [Vice Living](https://github.com/pictoe/vice-living) — Vice Living (homes, furniture, cars and businesses from the game's phone) and a Character Creator, two GTA VI mods <sub>v1.24 · ★ 34 · needs VISE, ViceHook, Kerosene</sub>
 - [Mandy Total Replace](https://github.com/JoJohanse/mandy-total-replace) — Mandy Love total voice replacement for GTA VI - Lucia lines revoiced as Mandy, model + voice swap, one-click installer <sub>v2.1.0 · ★ 28</sub>
 - [Mandys-ReLove](https://github.com/Chaneklaus/Mandys-ReLove) — Story-friendly GTA VI mod: Mandy takes Lucia's place, dressed for each scene. <sub>v1.5.1 · ★ 22 · needs VISE</sub>
@@ -263,7 +263,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 ## Vehicles and driving
 
 - [GTA6 Real Car Logos](https://github.com/robin00795/gta6-real-car-logos) — Real car badges and real vehicle names for GTA VI (Xbox 1.0.2.1). No game file is modified. <sub>v2.2 · ★ 126</sub>
-- [GTA6 Real Vehicles Pack](https://github.com/Politohh/gta6-real-vehicles-pack) — WIP 157 real-world vehicle replacement pack for GTA VI (Vodka + OpenSix Lite + Kerosene) with 1-click installer <sub>v1.0.0-wip · ★ 95 · needs ViceHook, Kerosene, OpenSix</sub>
+- [GTA6 Real Vehicles Pack](https://github.com/Politohh/gta6-real-vehicles-pack) — WIP 157 real-world vehicle replacement pack for GTA VI (Vodka + OpenSix Lite + Kerosene) with 1-click installer <sub>v1.0.0-wip · ★ 96 · needs ViceHook, Kerosene, OpenSix</sub>
 - [Noclip Fpv Drone](https://github.com/noclipfpv/noclip-fpv-drone) — GTA VI - larp FPV Drone Mod <sub>v1.0.1 · ★ 19</sub>
 - [Brians Boatworks Marina](https://github.com/sjackp/brians-boatworks-marina) — Brian's Boatworks & Marina brings boat ownership and customization to GTA VI. Register, repair, customize, store, sell and request boats through the game's own shop and… <sub>v2.0.2 · ★ 18 · needs VISE, ViceHook, Kerosene</sub>
 - [Larp-FFB-mod](https://github.com/gorys4121/Larp-FFB-mod) — Universal DirectInput steering wheel, analog pedals, H-shifter/handbrake, physics FFB, realistic clutch/gearbox, dynamic & first-person DriveCam, and sim HUD mod for… <sub>v3.1.0 · ★ 18</sub>
@@ -271,7 +271,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [GTA6 Wheel](https://github.com/kipavy/gta6-wheel) — Steering wheel support (DirectInput, H-shifter, clutch, force feedback with road feel) for GTA VI story mode on VODKA. No game files. <sub>v0.9.1 · ★ 14 · needs VISE</sub>
 - [GTA6 Volumetric Drift Smoke](https://github.com/robin00795/gta6-volumetric-drift-smoke) — True 3D-simulated drift and burnout smoke for GTA VI (LMB + VISE, DLSS Ray Reconstruction) / Fumee de drift volumetrique <sub>v2.3 · ★ 12 · needs VISE</sub>
 - [Wheel Bridge](https://github.com/maruyamajin/wheel-bridge) — Play GTA VI with a real racing wheel: force feedback, manual gearbox with clutch and H-shifter, 7 driving feel presets, speedometer and telemetry, all set up from an… <sub>v0.9.5-beta · ★ 12 · needs ViceHook</sub>
-- [Persistent Cars](https://github.com/affifuddin-hazam/persistent-cars) — Persistent Cars for GTA VI (ViceHook plugin): your kept cars come back to your safehouse every load, with their mods. <sub>v1.1.0 · ★ 10 · needs ViceHook, Kerosene</sub>
+- [Persistent Cars](https://github.com/affifuddin-hazam/persistent-cars) — Persistent Cars for GTA VI (ViceHook plugin): your kept cars come back to your safehouse every load, with their mods. <sub>v1.1.0 · ★ 11 · needs ViceHook, Kerosene</sub>
 - [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) — Crash-free real-world vehicle & firearm brands for GTA VI (1.0.2.1) using VISE 0.9.5+ native textoverride <sub>v1.15.0 · ★ 10 · needs VISE</sub>
 - [VI-Stance](https://github.com/embrayage/VI-Stance) — Experimental VISE plugin: independent front/rear ride height and track width, with profiles by model and license plate. <sub>v0.8.8-alpha.2 · ★ 10 · needs VISE</sub>
 - [Palmshift](https://github.com/Piixell/Palmshift) — An iFruit vehicle marketplace for GTA VI. Browse 155 vehicles, save favorites, manage a two-car garage and request deliveries. Requires VISE 0.5.0. <sub>v2.0.0 · ★ 8 · needs VISE</sub>
@@ -360,9 +360,9 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 ## Audio and radio
 
 - [GTA-6-Custom-Radio-Station](https://github.com/kunaiss/GTA-6-Custom-Radio-Station) — Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever… <sub>v2.0.4 · ★ 164 · needs VISE, ViceHook, Kerosene</sub>
-- [GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) — Your Spotify as a real station on GTA VI's radio wheel, played through the game's own audio <sub>v0.4.0-rc.1 · ★ 66</sub>
+- [GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) — Your Spotify as a real station on GTA VI's radio wheel, played through the game's own audio <sub>v0.4.0-rc.1 · ★ 67</sub>
 - [LARP-SpotifyRadio](https://github.com/alexguale0508/LARP-SpotifyRadio) — An immersive in-game radio mod featuring Spotify, YouTube Music, local music, real-time native metadata, spatial audio, headphones and portable radios. Supports… <sub>v2.0.1 · ★ 61 · needs VISE, ViceHook</sub>
-- [Realistic Guns By Back2back](https://github.com/FnafguyBE/realistic-guns-by-back2back) — Dynamic gun sounds and real weapon names for GTA VI. Requires VISE. <sub>v11.23 · ★ 17 · needs VISE</sub>
+- [Realistic Guns By Back2back](https://github.com/FnafguyBE/realistic-guns-by-back2back) — Dynamic gun sounds and real weapon names for GTA VI. Requires VISE. <sub>v11.23 · ★ 18 · needs VISE</sub>
 - [GTA6-Local-Radio-Mod](https://github.com/hech765/GTA6-Local-Radio-Mod) — Multi-station custom radio mod (.asi) for GTA VI 1.0.2.1 PC runners (VODKA, LMB, Anachronic, Larp, VISE) — local audio files + zero-server Spotify, Apple Music, YouTube… <sub>v1.3.0 · ★ 14 · needs VISE</sub>
 - [Auxvi](https://github.com/MenfaMAN/auxvi) — Your whole Spotify library inside GTA VI's (GTA 6) radio menu: browse playlists, albums and podcasts with covers while you drive, or on foot with headphones. Free… <sub>v0.10.0 · ★ 12 · needs VISE</sub>
 - [GTA6 Spotify Radio](https://github.com/dazacode/gta6-spotify-radio) — GTA 6 Spotify mod: Spotify as a real station on GTA VI's radio wheel, with album art and a Now Playing panel. ScriptHook VI plugin, no login. <sub>v1.0.0 · ★ 11 · needs ScriptHookVI</sub>
@@ -444,7 +444,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [OptiSIX](https://github.com/OptiJuegos/OptiSIX) — Performance optimization mod for GTA 6 Xbox v1.0.2.1 <sub>v1.1 · ★ 39</sub>
 - [VI Interiors](https://github.com/PhialsBasement/vi-interiors) — Makes buildings of Leonida enterable: community-made interiors for GTA VI under PengVIn, one JSON file each <sub>v0.7.1 · ★ 34</sub>
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) — All-in-one Real Miami pack for GTA VI (1.0.2.1, VISE 0.9.5+): place names, road signs, gas stations, stores, police cars, clothes, phone apps, car brands and map pins. <sub>v3.2.1 · ★ 25 · needs VISE, ViceHook</sub>
-- [GTA6 Enhanced Gore](https://github.com/ChuangHoward902/gta6-enhanced-gore) — Enhanced Gore - a GTA VI (GTA 6) gore and dismemberment mod <sub>v1.5.0 · ★ 16 · needs VISE, ViceHook, Kerosene</sub>
+- [GTA6 Enhanced Gore](https://github.com/ChuangHoward902/gta6-enhanced-gore) — Enhanced Gore - a GTA VI (GTA 6) gore and dismemberment mod <sub>v1.5.0 · ★ 18 · needs VISE, ViceHook, Kerosene</sub>
 - [Agiis Euphoria](https://github.com/Agnaren/agiis-euphoria) — Brutal, dramatic ragdoll and injury reactions for GTA VI, as a VISE script. Made by Agnar. <sub>v7.8.0-beta · ★ 14 · needs VISE</sub>
 - [Dynamic Weather Seasons](https://github.com/kGierek/dynamic-weather-seasons) — Dynamic weather and changing seasons for GTA VI free roam, with an in-game menu (ViceHook plugin) <sub>v0.9.5 · ★ 13 · needs VISE, ViceHook</sub>
 - [GTA6 Welcome To Miami](https://github.com/robin00795/gta6-welcome-to-miami) — Welcome to Miami: real brands, Miami and Florida for GTA VI (Xbox 1.0.2.1). Restaurants, gas stations, banks, malls, billboards, props. No game file is modified. <sub>v1.2 · ★ 11</sub>
@@ -544,10 +544,10 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 
 ## Utilities and fixes
 
-- [GTA-VI-Rich-Presence](https://github.com/michaelpopi1/GTA-VI-Rich-Presence) — Live, spoiler-free GTA VI / GTA 6 Discord Rich Presence (RPC) mod for PC & VISE — 3D in-game phone app, Listening radio mode, 160 regions & 323 vehicles. <sub>v1.3.0 · ★ 34 · needs VISE, Kerosene</sub>
+- [GTA-VI-Rich-Presence](https://github.com/michaelpopi1/GTA-VI-Rich-Presence) — Live, spoiler-free GTA VI / GTA 6 Discord Rich Presence (RPC) mod for PC & VISE — 3D in-game phone app, Listening radio mode, 160 regions & 323 vehicles. <sub>v1.3.0 · ★ 35 · needs VISE, Kerosene</sub>
 - [Enhanced Triggers](https://github.com/kGierek/enhanced-triggers) — Realistic DualSense adaptive triggers for GTA VI, with an in-game menu (ViceHook plugin) <sub>v0.3.0 · ★ 16 · needs VISE, ViceHook, Kerosene</sub>
 - [ImpulseTriggersVI](https://github.com/okone1995/ImpulseTriggersVI) — An open-source GTA VI mod that brings Forza Horizon-style Xbox impulse-trigger haptics to larp/DelusionFix, adding brake, traction, drift, shift and impact feedback… <sub>v0.3.0 · ★ 15</sub>
-- [GTA6-Director](https://github.com/Marayco/GTA6-Director) — Filmmaking editor for GTA VI story mode: free camera, camera paths, actors, vehicles and video export. Work in progress. <sub>v0.2.7 · ★ 13</sub>
+- [GTA6-Director](https://github.com/Marayco/GTA6-Director) — Filmmaking editor for GTA VI story mode: free camera, camera paths, actors, vehicles and video export. Work in progress. <sub>v0.2.8 · ★ 14</sub>
 - [VI-Presence](https://github.com/IkBrian/VI-Presence) — Live Discord Rich Presence for GTA VI on PC: area, mission, vehicle and speed, wanted stars, character, weather, money and story %. In-game F12 settings window, update… <sub>v1.6.0 · ★ 13</sub>
 - [Sandbox Mode](https://github.com/Mickstad/sandbox-mode) — A sandbox on GTA VI's start screen: nothing is saved, and your mods load only there. ViceHook plugin, with a setup program. EN / FR <sub>v0.5.1 · ★ 3 · needs ViceHook, Kerosene</sub>
 - [Modmee Director](https://github.com/Modmee/modmee-director) — A movie editor for the story game of GTA VI: record a scene, look at it again from any side, cut it, and save it as a film with sound. Experimental pre-release. <sub>v0.1.2 · ★ 2 · needs VISE</sub>
