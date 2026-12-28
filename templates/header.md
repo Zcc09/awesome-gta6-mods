@@ -19,11 +19,17 @@ https://raw.githubusercontent.com/{{REPO}}/main/catalog.json
 
 Leave **Format** on Automatic, press **Test** — it should say **{{COUNT}} mods found** — then **Add source**. The same file is served from GitHub Pages at `https://{{PAGES_HOST}}/catalog.json`.
 
-Every entry points at the author's own GitHub Releases and is pinned by the SHA-256 digest GitHub records for release assets — Tequila checks it before installing. Nothing is rehosted here.
+**Sort it your way:** [zcc09.github.io/awesome-gta6-mods](https://{{PAGES_HOST}}/) is the same catalog in a browser — sort by GitHub stars, downloads, recently updated or name, filter by category, and copy the source URL in one click.
+
+Every entry points at the author's own GitHub Releases and is pinned by the SHA-256 digest GitHub records for release assets — Tequila checks it before installing. Nothing is rehosted here. The catalog refreshes from GitHub every hour (new releases, download counts, stars); a daily discovery pass appends new GitHub repos that pass the same rules. Every section below is sorted by GitHub stars.
 
 ## Contents
 
 {{TOC}}
+
+## Most starred
+
+{{TOP}}
 
 ---
 

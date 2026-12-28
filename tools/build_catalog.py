@@ -36,6 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "mods.json"
 CATALOG_PATH = ROOT / "catalog.json"
 README_PATH = ROOT / "README.md"
+STATS_PATH = ROOT / "stats.json"
 CACHE_DIR = ROOT / ".cache" / "gh"
 
 REPO_SLUG = "Zcc09/awesome-gta6-mods"
@@ -91,6 +92,7 @@ class GitHub:
     def __init__(self, token: str, refresh: bool):
         self.token = token
         self.refresh = refresh
+        self.prefetched: set[str] = set()
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
     def _cache_file(self, key: str) -> Path:
@@ -129,7 +131,7 @@ class GitHub:
 
     def get(self, path: str, cache_key: str | None = None):
         cache = self._cache_file(cache_key) if cache_key else None
-        if cache and cache.exists() and not self.refresh:
+        if cache and cache.exists() and (not self.refresh or cache_key in self.prefetched):
             try:
                 return json.loads(cache.read_text(encoding="utf-8"))
             except Exception:
@@ -154,8 +156,8 @@ class GitHub:
         )
         alias = (
             'r{i}: repository(owner:"{owner}", name:"{name}")'
-            "{{ nameWithOwner description url stargazerCount pushedAt"
-            " topics(first:20){{nodes}} licenseInfo{{spdxId}} owner{{login}} }}"
+            "{{ nameWithOwner description url stargazerCount forkCount pushedAt"
+            " repositoryTopics(first:20){{nodes{{topic{{name}}}}}} licenseInfo{{spdxId}} owner{{login}} }}"
         )
         for start in range(0, len(names), 40):
             batch = names[start:start + 40]
@@ -184,19 +186,127 @@ class GitHub:
                 if not node:
                     continue
                 lic = (node.get("licenseInfo") or {}).get("spdxId")
+                topics = [
+                    ((t or {}).get("topic") or {}).get("name")
+                    for t in ((node.get("repositoryTopics") or {}).get("nodes") or [])
+                ]
                 info = {
                     "full_name": node.get("nameWithOwner") or full,
                     "name": full.split("/", 1)[1],
                     "description": node.get("description") or "",
                     "html_url": node.get("url"),
                     "stargazers_count": node.get("stargazerCount") or 0,
+                    "forks_count": node.get("forkCount") or 0,
                     "pushed_at": node.get("pushedAt") or "",
-                    "topics": (node.get("topics") or {}).get("nodes") or [],
+                    "topics": [t for t in topics if t],
                     "license": {"spdx_id": lic} if lic else None,
                     "owner": {"login": (node.get("owner") or {}).get("login") or full.split("/", 1)[0]},
                 }
                 cache = self._cache_file(f"repo__{full}")
                 cache.write_text(json.dumps(info), encoding="utf-8")
+                self.prefetched.add(f"repo__{full}")
+
+    def _graphql(self, query: str):
+        body = json.dumps({"query": query}).encode("utf-8")
+        req = urllib.request.Request(
+            "https://api.github.com/graphql", data=body,
+            headers={
+                "Authorization": f"Bearer {self.token}",
+                "Content-Type": "application/json",
+                "User-Agent": "awesome-gta6-mods-builder",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=90) as res:
+            payload = json.loads(res.read().decode("utf-8"))
+        if payload.get("errors"):
+            raise RuntimeError(payload["errors"][0].get("message", "GraphQL error"))
+        return payload.get("data") or {}
+
+    def prefetch_releases(self, names: list[str], batch_size: int = 20, workers: int = 4) -> None:
+        """Fill the releases cache for many repos: batched GraphQL, REST fallback.
+
+        Releases(first: 10) x releaseAssets(first: 40) per repo keeps the GraphQL
+        point cost around 1,500/hour for all 500+ repos, so an hourly refresh fits
+        and does not touch the REST 1,000/hour Actions budget. Any batch GraphQL
+        cannot resolve is fetched with threaded REST as before.
+        """
+        template = (
+            'r{i}: repository(owner:"{owner}", name:"{name}")'
+            "{{ releases(first:30, orderBy:{{field:CREATED_AT, direction:DESC}}){{ nodes{{"
+            " tagName isDraft isPrerelease publishedAt createdAt description"
+            " releaseAssets(first:25){{ nodes{{ name size digest downloadUrl downloadCount }} }}"
+            " }} }} }}"
+        )
+
+        def to_rest(node: dict) -> dict:
+            assets = []
+            for a in ((node.get("releaseAssets") or {}).get("nodes") or []):
+                if not a:
+                    continue
+                assets.append({
+                    "name": a.get("name") or "",
+                    "size": a.get("size") or 0,
+                    "digest": a.get("digest"),
+                    "browser_download_url": a.get("downloadUrl"),
+                    "url": a.get("downloadUrl"),
+                    "download_count": a.get("downloadCount") or 0,
+                })
+            return {
+                "tag_name": node.get("tagName") or "",
+                "name": node.get("tagName") or "",
+                "draft": bool(node.get("isDraft")),
+                "prerelease": bool(node.get("isPrerelease")),
+                "published_at": node.get("publishedAt"),
+                "created_at": node.get("createdAt"),
+                "body": node.get("description") or "",
+                "assets": assets,
+            }
+
+        failed: list[str] = []
+        done = 0
+        for start in range(0, len(names), batch_size):
+            batch = names[start:start + batch_size]
+            parts = []
+            for i, full in enumerate(batch):
+                owner, name = full.split("/", 1)
+                parts.append(template.format(i=i, owner=owner, name=name))
+            try:
+                data = self._graphql("query{ %s }" % " ".join(parts))
+            except Exception as err:  # noqa: BLE001
+                print(f"  (GraphQL releases batch failed: {err}; REST fallback for {len(batch)} repos)",
+                      file=sys.stderr)
+                failed.extend(batch)
+                continue
+            for i, full in enumerate(batch):
+                node = data.get(f"r{i}")
+                if node is None:
+                    failed.append(full)
+                    continue
+                releases = [to_rest(r) for r in ((node.get("releases") or {}).get("nodes") or []) if r]
+                cache = self._cache_file(f"releases__{full}")
+                cache.write_text(json.dumps(releases), encoding="utf-8")
+                self.prefetched.add(f"releases__{full}")
+                done += 1
+
+        if failed:
+            from concurrent.futures import ThreadPoolExecutor
+
+            def fetch(full: str) -> str:
+                data = self._request(f"repos/{full}/releases?per_page=100") or []
+                if not isinstance(data, list):
+                    data = []
+                self._cache_file(f"releases__{full}").write_text(json.dumps(data), encoding="utf-8")
+                return full
+
+            with ThreadPoolExecutor(max_workers=workers) as pool:
+                for fut in [pool.submit(fetch, name) for name in failed]:
+                    try:
+                        name = fut.result()
+                        self.prefetched.add(f"releases__{name}")
+                        done += 1
+                    except Exception as err:  # noqa: BLE001
+                        print(f"  ! releases fetch failed: {err}", file=sys.stderr)
+        print(f"  filled releases cache for {done}/{len(names)} repos")
 
     def releases(self, full_name: str):
         data = self.get(f"repos/{full_name}/releases?per_page=100", f"releases__{full_name}")
@@ -229,7 +339,8 @@ def clean_text(text: str | None) -> str:
     text = re.sub(r"!\[([^\]]*)\]\([^)]*\)", r"\1", text)          # images
     text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)           # links
     text = re.sub(r"<[^>]+>", " ", text)                           # html tags
-    text = re.sub(r"[`*_#>|]", "", text)                           # md punctuation
+    text = re.sub(r"\s*\|\s*", " — ", text)                          # table/pipe separators read as dashes
+    text = re.sub(r"[`*_#>]", "", text)                            # md punctuation
     text = re.sub(r"\s+", " ", text).strip()
     return text
 
@@ -476,7 +587,13 @@ def build_mod(entry: dict, repo: dict, releases: list) -> dict | None:
              "size", "downloads", "versions"]
     mod = {k: mod[k] for k in order if k in mod}
     stars = int(repo.get("stargazers_count") or 0)
-    return {"mod": mod, "stars": stars, "files": file_count}
+    return {
+        "mod": mod,
+        "stars": stars,
+        "forks": int(repo.get("forks_count") or 0),
+        "pushed_at": (repo.get("pushed_at") or "")[:10],
+        "files": file_count,
+    }
 
 
 # ------------------------------------------------------------------- README
@@ -495,6 +612,20 @@ def render_readme(built: list[dict], data: dict) -> str:
         if counts[cat]:
             toc_lines.append(f"- [{cat}](#{slug(cat)}) · {counts[cat]}")
     toc = "\n".join(toc_lines)
+
+    # Top 25 by GitHub stars, for people who skim the README
+    top_rows = sorted(built, key=lambda it: (-it["stars"], it["mod"]["title"].lower()))[:25]
+    top_lines = [
+        "| # | Mod | Category | GitHub stars | Downloads | Version |",
+        "|--:|---|---|--:|--:|---|",
+    ]
+    for n, item in enumerate(top_rows, 1):
+        mod = item["mod"]
+        top_lines.append(
+            f"| {n} | [{mod['title']}]({mod['homepage']}) | {mod['categories'][0]} | "
+            f"{item['stars']:,} | {mod.get('downloads', 0):,} | {mod.get('version', '')} |"
+        )
+    top = "\n".join(top_lines)
 
     sections = []
     for cat in CATEGORY_ORDER:
@@ -522,7 +653,7 @@ def render_readme(built: list[dict], data: dict) -> str:
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     text = header.replace("{{COUNT}}", str(len(built))).replace("{{UPDATED}}", today)
     text = text.replace("{{REPO}}", REPO_SLUG).replace("{{PAGES_HOST}}", PAGES_HOST).replace("{{TOC}}", toc)
-    text = text.replace("{{MODS}}", body)
+    text = text.replace("{{TOP}}", top).replace("{{MODS}}", body)
     return text + "\n\n" + footer.strip() + "\n"
 
 
@@ -543,13 +674,20 @@ def main() -> int:
     failures: list[str] = []
     entries = data.get("mods", [])
     print(f"Building catalog for {len(entries)} repos...")
-    if not args.refresh:
-        uncached = [e.get("repo", "").strip() for e in entries
-                    if e.get("repo") and "/" in e["repo"]
-                    and not gh._cache_file(f"repo__{e['repo'].strip()}").exists()]
-        if len(uncached) > 20:
-            print(f"Fetching metadata for {len(uncached)} repos via GraphQL batches...")
-            gh.prefetch_repos(uncached)
+    names = [e.get("repo", "").strip() for e in entries if e.get("repo") and "/" in e["repo"]]
+    if args.refresh:
+        print(f"Refreshing metadata + releases for {len(names)} repos...")
+        gh.prefetch_repos(names)
+        gh.prefetch_releases(names)
+    else:
+        uncached_meta = [n for n in names if not gh._cache_file(f"repo__{n}").exists()]
+        if len(uncached_meta) > 20:
+            print(f"Fetching metadata for {len(uncached_meta)} repos via GraphQL batches...")
+            gh.prefetch_repos(uncached_meta)
+        uncached_rel = [n for n in names if not gh._cache_file(f"releases__{n}").exists()]
+        if len(uncached_rel) > 20:
+            print(f"Fetching releases for {len(uncached_rel)} repos (4 at a time)...")
+            gh.prefetch_releases(uncached_rel)
     for i, entry in enumerate(entries, 1):
         full_name = entry.get("repo", "").strip()
         if not full_name or "/" not in full_name:
@@ -574,19 +712,32 @@ def main() -> int:
         if i % 50 == 0:
             print(f"  ... {i}/{len(entries)}")
 
-    # catalog order: category order, then stars, then title
-    order = {c: n for n, c in enumerate(CATEGORY_ORDER)}
-    built.sort(key=lambda it: (
-        order.get(it["mod"]["categories"][0], 99),
-        -it["stars"],
-        it["mod"]["title"].lower(),
-    ))
+    # catalog order: GitHub stars first (Tequila's "first" order and the default
+    # page show the most popular mods at the top), then title.
+    built.sort(key=lambda it: (-it["stars"], it["mod"]["title"].lower()))
 
     catalog = {"name": CATALOG_NAME, "mods": [it["mod"] for it in built]}
     CATALOG_PATH.write_text(json.dumps(catalog, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {CATALOG_PATH.name}: {len(catalog['mods'])} mods, "
           f"{sum(len(m['versions']) for m in catalog['mods'])} file versions, "
           f"{CATALOG_PATH.stat().st_size / 1024:.0f} KB")
+
+    stats = {
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "mods": {
+            it["mod"]["id"]: {
+                "stars": it["stars"],
+                "forks": it["forks"],
+                "pushed_at": it["pushed_at"],
+                "updated_at": it["mod"].get("updated_at", ""),
+                "downloads": it["mod"].get("downloads", 0),
+                "category": it["mod"]["categories"][0],
+            }
+            for it in built
+        },
+    }
+    STATS_PATH.write_text(json.dumps(stats, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Wrote {STATS_PATH.name}: {len(stats['mods'])} mods")
     if skipped:
         print(f"Skipped {len(skipped)} repos (no installable release asset): {', '.join(skipped[:12])}"
               + ("..." if len(skipped) > 12 else ""))

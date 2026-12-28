@@ -65,6 +65,12 @@ For each repo, `tools/build_catalog.py`:
 
 If a good asset is skipped by the name filter, add an explicit `title`/issue and we will adjust the filter or the asset choice.
 
+## Automatic discovery
+
+`tools/discover.py` runs daily from `.github/workflows/discover.yml`. It searches GitHub for GTA VI PC mod repos, drops launchers, tools, PS5-only, VIper-only and source-only projects, keeps repos whose releases carry a SHA-256-pinned installable file, guesses a category from the description, and appends them to `data/mods.json` (with `"added": "YYYY-MM-DD"`). The regular build then publishes them. If an auto-added mod got the wrong category or should not be listed at all, fix `data/mods.json` in a PR — that is the curated source of truth.
+
+`tools/build_catalog.py` also writes `stats.json` (stars, forks, push dates, download counts) which `index.html` reads for its sortable view (stars, downloads, recently updated, recently pushed, name). The same numbers drive the README's "Most starred" table. Run `python tools/discover.py` without `--update` to see what the sweep would add before changing anything.
+
 ## Local development
 
 ```bash

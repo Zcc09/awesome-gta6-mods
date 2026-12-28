@@ -218,6 +218,14 @@
    ]
   },
   {
+   "repo": "anon0x7e/AGAY47",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "AntiDajjal/m0-mod-menu",
    "category": "Mod menus and trainers",
    "requires": []
@@ -249,6 +257,15 @@
    ]
   },
   {
+   "repo": "atatotata/kerosene-addons",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "atatotata/kerosene-pedwar",
    "category": "Mod menus and trainers",
    "requires": [
@@ -270,6 +287,19 @@
    "repo": "Audacity6L/Leonida-News",
    "category": "Interface and HUD",
    "requires": []
+  },
+  {
+   "repo": "avalondrey/touches-azerty-gta6",
+   "category": "Gameplay and scripts",
+   "added": "2026-12-28"
+  },
+  {
+   "repo": "Ayushx309/aftermath-vi",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "AzaelMew/nocrashcam",
@@ -454,6 +484,14 @@
    ]
   },
   {
+   "repo": "C-Real-Em/VI-LeftShoulderCam",
+   "category": "Interface and HUD",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "C1yHAX/Leonida-Rebalance",
    "category": "Gameplay and scripts",
    "requires": []
@@ -464,6 +502,11 @@
    "requires": [
     "VISE"
    ]
+  },
+  {
+   "repo": "c4k3ss/GTA-VI-RPC",
+   "category": "Utilities and fixes",
+   "added": "2026-12-28"
   },
   {
    "repo": "c4k3ss/GTA-VI-Spotify-Radio",
@@ -518,6 +561,14 @@
    ]
   },
   {
+   "repo": "Christfitness/vice-knight",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "Chrs2324/tidal-phone",
    "category": "Interface and HUD",
    "requires": [
@@ -555,6 +606,14 @@
    ]
   },
   {
+   "repo": "Claus-GS/ViceFPV",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "Claus-GS/ViceShift",
    "category": "Vehicles and driving",
    "requires": [
@@ -589,6 +648,22 @@
    "requires": [
     "VISE"
    ]
+  },
+  {
+   "repo": "clock-worked/just-quit",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
+  },
+  {
+   "repo": "clock-worked/mod-settings",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "Clovis500c/gta6-rich-presence",
@@ -637,6 +712,14 @@
    ]
   },
   {
+   "repo": "ctform/JaviMap",
+   "category": "Interface and HUD",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "d1ll3x3/Topper-Trainer",
    "category": "Mod menus and trainers",
    "requires": [
@@ -661,6 +744,15 @@
    ]
   },
   {
+   "repo": "DarthPotato/fair-profile",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "DarthPotato/more-outfits",
    "category": "Appearance and characters",
    "requires": [
@@ -668,6 +760,15 @@
     "ViceHook",
     "Kerosene"
    ]
+  },
+  {
+   "repo": "DarthPotato/more-photos",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "DarthPotato/street-names",
@@ -769,6 +870,14 @@
    "requires": [
     "VISE"
    ]
+  },
+  {
+   "repo": "diskondire/RydeME-Partner",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "dliedke/gta6trainer",
@@ -985,6 +1094,14 @@
    "requires": []
   },
   {
+   "repo": "eyedeuh/SOUTHPAW",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "eyedeuh/TAMED",
    "category": "Gameplay and scripts",
    "requires": []
@@ -998,6 +1115,16 @@
    ]
   },
   {
+   "repo": "FabulousHotdog/GTA6FLOODMOD",
+   "category": "Mod menus and trainers",
+   "added": "2026-12-28"
+  },
+  {
+   "repo": "fb6cujo/keys-to-the-keys",
+   "category": "Gameplay and scripts",
+   "added": "2026-12-28"
+  },
+  {
    "repo": "fbxx0/Protocol-Burnout",
    "category": "Vehicles and driving",
    "requires": []
@@ -1008,6 +1135,14 @@
    "requires": [
     "VISE"
    ]
+  },
+  {
+   "repo": "Feng-hua-A/GTA6-Mods-ZH-CN",
+   "category": "Localization and subtitles",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "Feng-hua-A/VISF-VISE-Port-ZH-CN",
@@ -1107,6 +1242,14 @@
    "requires": [
     "VISE"
    ]
+  },
+  {
+   "repo": "Ghosty224/Professional-Lock",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "ghstace/ghst-trainer",
@@ -1229,6 +1372,14 @@
    "requires": []
   },
   {
+   "repo": "ILemonsU/AirPods-Max-VI",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "iMex6K/ExtendedShops",
    "category": "Appearance and characters",
    "requires": []
@@ -1343,6 +1494,14 @@
    "requires": [
     "VISE"
    ]
+  },
+  {
+   "repo": "JINGHAN0711/gtavi-netease-phone-mod",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "jinxlover/gta-vi-phone-camera",
@@ -1514,6 +1673,15 @@
    ]
   },
   {
+   "repo": "khalil-soul/FocusLoot",
+   "category": "Interface and HUD",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "KillianG/gta6-cheat-menu",
    "category": "Mod menus and trainers",
    "requires": []
@@ -1601,6 +1769,11 @@
     "ViceHook",
     "Kerosene"
    ]
+  },
+  {
+   "repo": "kukrihaha/slung-weapon",
+   "category": "Gameplay and scripts",
+   "added": "2026-12-28"
   },
   {
    "repo": "kunaiss/GTA-6-Custom-Radio-Station",
@@ -1775,6 +1948,14 @@
    "requires": []
   },
   {
+   "repo": "marcelworld/no-vacancy",
+   "category": "Quality of life",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "marcuslennander-svg/larp-gta6-coop",
    "category": "Co-op and multiplayer",
    "requires": []
@@ -1807,6 +1988,14 @@
    "requires": [
     "VISE"
    ]
+  },
+  {
+   "repo": "matz-l0l/AfterTheFinale",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "Mbappinho/gta6-cop-scanner-subtitles",
@@ -1914,6 +2103,14 @@
    "requires": []
   },
   {
+   "repo": "morechaoskev/leonida-fashion",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "motixo/gta6-persian-subtitles",
    "category": "Audio and radio",
    "requires": []
@@ -1924,6 +2121,11 @@
    "requires": [
     "ViceHook"
    ]
+  },
+  {
+   "repo": "mpegavi/hearclear-mods",
+   "category": "Localization and subtitles",
+   "added": "2026-12-28"
   },
   {
    "repo": "MUSIC-MINUO/GTA6-MinuoRadio",
@@ -1960,6 +2162,14 @@
    "repo": "neocromicon/BetterMoneyTransfer",
    "category": "Quality of life",
    "requires": []
+  },
+  {
+   "repo": "neocromicon/KeepMyHUD",
+   "category": "Interface and HUD",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "netscaper-74/DriveView",
@@ -2164,6 +2374,14 @@
    ]
   },
   {
+   "repo": "Peron4TheWin/NoForcedScope",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "Peron4TheWin/SideMissionMarkers",
    "category": "Interface and HUD",
    "requires": [
@@ -2299,9 +2517,25 @@
    ]
   },
   {
+   "repo": "RasyiidWho/unannoyance-vi",
+   "category": "Quality of life",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "Raxu14/palmline",
    "category": "Mod menus and trainers",
    "requires": []
+  },
+  {
+   "repo": "Raytown/Mayhem",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "RazerCodes/WardrobeFreedom",
@@ -2365,6 +2599,14 @@
    "requires": []
   },
   {
+   "repo": "RisPNG/pengboy-vi",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "robin00795/gta6-real-car-logos",
    "category": "Vehicles and driving",
    "requires": []
@@ -2380,6 +2622,11 @@
    "repo": "robin00795/gta6-welcome-to-miami",
    "category": "Graphics and weather",
    "requires": []
+  },
+  {
+   "repo": "RoCk3T-L/horizon",
+   "category": "Vehicles and driving",
+   "added": "2026-12-28"
   },
   {
    "repo": "Rxdey/radio-subtitles-mod",
@@ -2428,6 +2675,14 @@
    "requires": [
     "ViceHook"
    ]
+  },
+  {
+   "repo": "SalimLabz/GTA-VI-Better-Vitals",
+   "category": "Interface and HUD",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "Salutatorian/our-radio",
@@ -2485,6 +2740,14 @@
    "requires": [
     "VISE"
    ]
+  },
+  {
+   "repo": "sephirods/coil-fsd",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "SH1V3R718/EveryoneHatesYou",
@@ -2548,6 +2811,11 @@
    "requires": [
     "ViceHook"
    ]
+  },
+  {
+   "repo": "silivyienkoserguei-commits/Thor-GOD-OF-THUNDER-mod",
+   "category": "Gameplay and scripts",
+   "added": "2026-12-28"
   },
   {
    "repo": "SirReborn/leonida-outfitters",
@@ -3023,6 +3291,14 @@
    "requires": []
   },
   {
+   "repo": "VladCorvi/Grapple_hook_just_cause_why_not",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "Voidlax/Mandom",
    "category": "Gameplay and scripts",
    "requires": [
@@ -3066,6 +3342,14 @@
    "repo": "Wennyxxx/ViceFi",
    "category": "Interface and HUD",
    "requires": []
+  },
+  {
+   "repo": "weskerhelper/pear-karaoke",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "weskerhelper/pear-music-radio",
@@ -3138,6 +3422,22 @@
    "repo": "xkaj40141/Sandevistan-GTA6",
    "category": "Gameplay and scripts",
    "requires": []
+  },
+  {
+   "repo": "xuzxultue/Surfnida",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ],
+   "added": "2026-12-28"
+  },
+  {
+   "repo": "yamaer134/xbox-bluetooth-trigger-haptics",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "YeokiNoewChi/larp-bot",
@@ -3289,6 +3589,14 @@
    "requires": []
   },
   {
+   "repo": "zhouxiang12138-dotcom/GTA6-Spawn-Alarm-Tracker-Remover",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
+  },
+  {
    "repo": "zhui-zi/GTA6Trainer",
    "category": "Mod menus and trainers",
    "requires": []
@@ -3304,6 +3612,14 @@
    "repo": "zPorto/cpVICE",
    "category": "Mod menus and trainers",
    "requires": []
+  },
+  {
+   "repo": "ztkedou/HuntPristine",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ],
+   "added": "2026-12-28"
   },
   {
    "repo": "ztkedou/TrunkMaster",

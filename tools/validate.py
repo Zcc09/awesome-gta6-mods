@@ -197,6 +197,27 @@ def main() -> int:
     for cat in category_counts:
         if f"## {cat}" not in readme:
             err(f"README has no section for category {cat!r}")
+    if "## Most starred" not in readme:
+        err("README has no 'Most starred' table")
+
+    # 5. stats.json + the sortable page ---------------------------------------
+    stats_path = ROOT / "stats.json"
+    if not stats_path.exists():
+        err("missing stats.json (tools/build_catalog.py writes it)")
+    else:
+        stats = json.loads(stats_path.read_text(encoding="utf-8"))
+        smods = stats.get("mods") or {}
+        missing = [m.get("id") for m in mods if m.get("id") not in smods]
+        if missing:
+            err(f"stats.json is missing {len(missing)} catalog mods, e.g. {missing[0]}")
+        bad_stars = [mid for mid, s in smods.items() if not isinstance(s.get("stars"), int)]
+        if bad_stars:
+            err(f"stats.json has non-integer stars for {bad_stars[0]}")
+    index_path = ROOT / "index.html"
+    if not index_path.exists():
+        err("missing index.html (sortable browser view)")
+    elif "catalog.json" not in index_path.read_text(encoding="utf-8"):
+        err("index.html does not load catalog.json")
 
     # report -----------------------------------------------------------------
     if warnings:

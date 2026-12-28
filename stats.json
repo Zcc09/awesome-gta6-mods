@@ -1,0 +1,4269 @@
+{
+ "generated_at": "2026-12-28T14:07:05Z",
+ "mods": {
+  "acdevkit--kerosene": {
+   "stars": 1097,
+   "forks": 156,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 746277,
+   "category": "Mod menus and trainers"
+  },
+  "skicarver522--vi-emotes": {
+   "stars": 370,
+   "forks": 18,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 38042,
+   "category": "Gameplay and scripts"
+  },
+  "modmee--modmee-character-editor": {
+   "stars": 285,
+   "forks": 28,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 87473,
+   "category": "Appearance and characters"
+  },
+  "vyksav--4playerscoop": {
+   "stars": 196,
+   "forks": 22,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-19",
+   "downloads": 17681,
+   "category": "Co-op and multiplayer"
+  },
+  "kunaiss--gta-6-custom-radio-station": {
+   "stars": 164,
+   "forks": 57,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-24",
+   "downloads": 133194,
+   "category": "Audio and radio"
+  },
+  "wshimp--perpetuity": {
+   "stars": 161,
+   "forks": 12,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 6275,
+   "category": "Gameplay and scripts"
+  },
+  "apothekker--grandtheftmenu": {
+   "stars": 152,
+   "forks": 9,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 37254,
+   "category": "Mod menus and trainers"
+  },
+  "robin00795--gta6-real-car-logos": {
+   "stars": 126,
+   "forks": 8,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 35017,
+   "category": "Vehicles and driving"
+  },
+  "politohh--gta6-real-vehicles-pack": {
+   "stars": 96,
+   "forks": 6,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-20",
+   "downloads": 69024,
+   "category": "Vehicles and driving"
+  },
+  "emretascii--gta6-tr-yama": {
+   "stars": 90,
+   "forks": 6,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-21",
+   "downloads": 36351,
+   "category": "Localization and subtitles"
+  },
+  "tomk134--vodka-reflex2-framewarp-public": {
+   "stars": 89,
+   "forks": 3,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-13",
+   "downloads": 9352,
+   "category": "Graphics and weather"
+  },
+  "keiranross--nofilter": {
+   "stars": 79,
+   "forks": 1,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 5545,
+   "category": "Graphics and weather"
+  },
+  "trevaun23--vicenet": {
+   "stars": 74,
+   "forks": 10,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 7402,
+   "category": "Gameplay and scripts"
+  },
+  "sirreborn--leonida-outfitters": {
+   "stars": 72,
+   "forks": 4,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 16055,
+   "category": "Appearance and characters"
+  },
+  "imex6k--extendedshops": {
+   "stars": 71,
+   "forks": 6,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 24949,
+   "category": "Appearance and characters"
+  },
+  "oakboat--gta6master": {
+   "stars": 70,
+   "forks": 19,
+   "pushed_at": "2026-12-13",
+   "updated_at": "2026-11-30",
+   "downloads": 11632,
+   "category": "Mod menus and trainers"
+  },
+  "c4k3ss--gta-vi-spotify-radio": {
+   "stars": 67,
+   "forks": 20,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 98494,
+   "category": "Audio and radio"
+  },
+  "sumo1433--sumonoir-achievements": {
+   "stars": 66,
+   "forks": 2,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 52410,
+   "category": "Interface and HUD"
+  },
+  "lechefdev--chiev-vi": {
+   "stars": 64,
+   "forks": 7,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 7197,
+   "category": "Mod menus and trainers"
+  },
+  "dimouch-design--leonida-map-tracker": {
+   "stars": 63,
+   "forks": 9,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 18768,
+   "category": "Interface and HUD"
+  },
+  "antidajjal--m0-mod-menu": {
+   "stars": 63,
+   "forks": 6,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 56248,
+   "category": "Mod menus and trainers"
+  },
+  "alexguale0508--larp-spotifyradio": {
+   "stars": 61,
+   "forks": 13,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-12",
+   "downloads": 6692,
+   "category": "Audio and radio"
+  },
+  "outcome--vi-ultrawide": {
+   "stars": 60,
+   "forks": 14,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-11",
+   "downloads": 32968,
+   "category": "Graphics and weather"
+  },
+  "sylvester404--vicehustling": {
+   "stars": 59,
+   "forks": 4,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 12553,
+   "category": "Gameplay and scripts"
+  },
+  "charleskleinman--ostimgta": {
+   "stars": 50,
+   "forks": 6,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 34696,
+   "category": "Gameplay and scripts"
+  },
+  "extralifemike--gta6-rent-mod": {
+   "stars": 48,
+   "forks": 2,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 2702,
+   "category": "Gameplay and scripts"
+  },
+  "eyedeuh--fight-club-vi": {
+   "stars": 47,
+   "forks": 1,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 8112,
+   "category": "Gameplay and scripts"
+  },
+  "ghstace--ghst-trainer": {
+   "stars": 47,
+   "forks": 19,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 5742,
+   "category": "Mod menus and trainers"
+  },
+  "dreddsy--gta-6-webshooters": {
+   "stars": 46,
+   "forks": 2,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-17",
+   "downloads": 3941,
+   "category": "Gameplay and scripts"
+  },
+  "optijuegos--optisix": {
+   "stars": 39,
+   "forks": 5,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 5069,
+   "category": "Graphics and weather"
+  },
+  "evaildev--drivehud": {
+   "stars": 38,
+   "forks": 1,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 8396,
+   "category": "Interface and HUD"
+  },
+  "geovannisz--leonida-exchange": {
+   "stars": 37,
+   "forks": 2,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 36782,
+   "category": "Gameplay and scripts"
+  },
+  "michaelpopi1--gta-vi-rich-presence": {
+   "stars": 35,
+   "forks": 2,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-26",
+   "downloads": 9130,
+   "category": "Utilities and fixes"
+  },
+  "pictoe--vice-living": {
+   "stars": 35,
+   "forks": 6,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 22395,
+   "category": "Appearance and characters"
+  },
+  "phialsbasement--vi-interiors": {
+   "stars": 34,
+   "forks": 2,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-24",
+   "downloads": 519,
+   "category": "Graphics and weather"
+  },
+  "itsmk1--florinida-fr": {
+   "stars": 31,
+   "forks": 5,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 8904,
+   "category": "Gameplay and scripts"
+  },
+  "wilnox23--tenet-vi": {
+   "stars": 31,
+   "forks": 5,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 360,
+   "category": "Gameplay and scripts"
+  },
+  "jojohanse--mandy-total-replace": {
+   "stars": 28,
+   "forks": 1,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 2853,
+   "category": "Appearance and characters"
+  },
+  "ssyst3mfr--leonida-voices": {
+   "stars": 26,
+   "forks": 2,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 5948,
+   "category": "Gameplay and scripts"
+  },
+  "zazatsar--the-contractor": {
+   "stars": 26,
+   "forks": 4,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 5684,
+   "category": "Gameplay and scripts"
+  },
+  "rakanrkk--leonidasub": {
+   "stars": 25,
+   "forks": 5,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 6898,
+   "category": "Localization and subtitles"
+  },
+  "zbgc--real-florida-overhaul": {
+   "stars": 25,
+   "forks": 1,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 6584,
+   "category": "Graphics and weather"
+  },
+  "siemipier--bank-heist-mod": {
+   "stars": 23,
+   "forks": 4,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 8563,
+   "category": "Gameplay and scripts"
+  },
+  "keiranross--helpme": {
+   "stars": 23,
+   "forks": 1,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 4863,
+   "category": "Gameplay and scripts"
+  },
+  "ssyst3mfr--leonida-undead": {
+   "stars": 23,
+   "forks": 3,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-26",
+   "downloads": 6099,
+   "category": "Gameplay and scripts"
+  },
+  "chaneklaus--mandys-relove": {
+   "stars": 22,
+   "forks": 3,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 6994,
+   "category": "Appearance and characters"
+  },
+  "korpsicle--real-garages-vi": {
+   "stars": 21,
+   "forks": 2,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 13565,
+   "category": "Gameplay and scripts"
+  },
+  "dreddsy--gta-6-emotes": {
+   "stars": 20,
+   "forks": 2,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-17",
+   "downloads": 1250,
+   "category": "Gameplay and scripts"
+  },
+  "noburuboer--gta6-no-honor": {
+   "stars": 19,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 19528,
+   "category": "Gameplay and scripts"
+  },
+  "noclipfpv--noclip-fpv-drone": {
+   "stars": 19,
+   "forks": 0,
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
+   "downloads": 265,
+   "category": "Vehicles and driving"
+  },
+  "apollovulpez--vironman": {
+   "stars": 19,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 2340,
+   "category": "Gameplay and scripts"
+  },
+  "sjackp--brians-boatworks-marina": {
+   "stars": 18,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 3244,
+   "category": "Vehicles and driving"
+  },
+  "galacticlink--friendzone": {
+   "stars": 18,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 2700,
+   "category": "Co-op and multiplayer"
+  },
+  "chuanghoward902--gta6-enhanced-gore": {
+   "stars": 18,
+   "forks": 2,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 3216,
+   "category": "Graphics and weather"
+  },
+  "gorys4121--larp-ffb-mod": {
+   "stars": 18,
+   "forks": 1,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-20",
+   "downloads": 1048,
+   "category": "Vehicles and driving"
+  },
+  "fnafguybe--realistic-guns-by-back2back": {
+   "stars": 18,
+   "forks": 2,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 850,
+   "category": "Audio and radio"
+  },
+  "lavagnou--vicecity-uncrashed-bridge-mod": {
+   "stars": 18,
+   "forks": 1,
+   "pushed_at": "2026-12-12",
+   "updated_at": "2026-12-12",
+   "downloads": 201,
+   "category": "Vehicles and driving"
+  },
+  "idannymz--supergta": {
+   "stars": 17,
+   "forks": 4,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 8052,
+   "category": "Gameplay and scripts"
+  },
+  "tadikwa--twinport": {
+   "stars": 17,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 2621,
+   "category": "Co-op and multiplayer"
+  },
+  "ttolerantss--viceeditor": {
+   "stars": 17,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-26",
+   "downloads": 477,
+   "category": "Interface and HUD"
+  },
+  "kgierek--enhanced-triggers": {
+   "stars": 16,
+   "forks": 2,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 1528,
+   "category": "Utilities and fixes"
+  },
+  "killiang--gta6-cheat-menu": {
+   "stars": 16,
+   "forks": 3,
+   "pushed_at": "2026-12-09",
+   "updated_at": "2026-12-02",
+   "downloads": 2725,
+   "category": "Mod menus and trainers"
+  },
+  "dliedke--gta6trainer": {
+   "stars": 16,
+   "forks": 4,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 3944,
+   "category": "Mod menus and trainers"
+  },
+  "elw1ngl0ve--gta6-tifa": {
+   "stars": 16,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 10156,
+   "category": "Appearance and characters"
+  },
+  "vicdum--gta-6-turkce-yama": {
+   "stars": 15,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-21",
+   "downloads": 3053,
+   "category": "Localization and subtitles"
+  },
+  "okone1995--impulsetriggersvi": {
+   "stars": 15,
+   "forks": 1,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 692,
+   "category": "Utilities and fixes"
+  },
+  "marcuslennander-svg--larp-gta6-coop": {
+   "stars": 15,
+   "forks": 1,
+   "pushed_at": "2026-12-09",
+   "updated_at": "2026-12-09",
+   "downloads": 1643,
+   "category": "Co-op and multiplayer"
+  },
+  "vausito--more-saved-outfits-and-rename": {
+   "stars": 15,
+   "forks": 1,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 3624,
+   "category": "Appearance and characters"
+  },
+  "itsreapergirl--pronerestored-vi": {
+   "stars": 15,
+   "forks": 1,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 1677,
+   "category": "Quality of life"
+  },
+  "v3ry--taxi-leonida": {
+   "stars": 15,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 3681,
+   "category": "Gameplay and scripts"
+  },
+  "agnaren--agiis-euphoria": {
+   "stars": 14,
+   "forks": 3,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 5481,
+   "category": "Graphics and weather"
+  },
+  "kgierek--dynamic-weather-seasons": {
+   "stars": 14,
+   "forks": 2,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 3188,
+   "category": "Graphics and weather"
+  },
+  "thyaguster--gta-vi-controller-icons-mod": {
+   "stars": 14,
+   "forks": 1,
+   "pushed_at": "2026-12-10",
+   "updated_at": "2026-12-10",
+   "downloads": 3363,
+   "category": "Interface and HUD"
+  },
+  "kipavy--gta6-wheel": {
+   "stars": 14,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 2108,
+   "category": "Vehicles and driving"
+  },
+  "marayco--gta6-director": {
+   "stars": 14,
+   "forks": 2,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 284,
+   "category": "Utilities and fixes"
+  },
+  "hech765--gta6-local-radio-mod": {
+   "stars": 14,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 862,
+   "category": "Audio and radio"
+  },
+  "superreshui--leonidainteractivemap": {
+   "stars": 14,
+   "forks": 6,
+   "pushed_at": "2026-12-12",
+   "updated_at": "2026-12-12",
+   "downloads": 2889,
+   "category": "Interface and HUD"
+  },
+  "keiranross--sorryofficer": {
+   "stars": 14,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 3786,
+   "category": "Gameplay and scripts"
+  },
+  "bwcon--vice-hud-meters": {
+   "stars": 14,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 4003,
+   "category": "Interface and HUD"
+  },
+  "pevsufferer--vimenu": {
+   "stars": 14,
+   "forks": 3,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 6701,
+   "category": "Mod menus and trainers"
+  },
+  "githmagl--dear-diary": {
+   "stars": 13,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 445,
+   "category": "Gameplay and scripts"
+  },
+  "lethaltoast--fruitbowl": {
+   "stars": 13,
+   "forks": 1,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 2218,
+   "category": "Interface and HUD"
+  },
+  "fritix8477--leonida-dispatch": {
+   "stars": 13,
+   "forks": 2,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-21",
+   "downloads": 2986,
+   "category": "Gameplay and scripts"
+  },
+  "lorkydey--mangomenu": {
+   "stars": 13,
+   "forks": 3,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 4317,
+   "category": "Mod menus and trainers"
+  },
+  "vausito--mirror-styles": {
+   "stars": 13,
+   "forks": 1,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-24",
+   "downloads": 4312,
+   "category": "Appearance and characters"
+  },
+  "eyedeuh--tamed": {
+   "stars": 13,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 1552,
+   "category": "Gameplay and scripts"
+  },
+  "ikbrian--vi-presence": {
+   "stars": 13,
+   "forks": 4,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-23",
+   "downloads": 2677,
+   "category": "Utilities and fixes"
+  },
+  "menfaman--auxvi": {
+   "stars": 12,
+   "forks": 1,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 7745,
+   "category": "Audio and radio"
+  },
+  "vausito--extended-trunk-outfits": {
+   "stars": 12,
+   "forks": 1,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 3721,
+   "category": "Appearance and characters"
+  },
+  "qb9c--grand-theft-auto-vi-x-half-life-2": {
+   "stars": 12,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 472,
+   "category": "Gameplay and scripts"
+  },
+  "pyromancerflange--gta-6-mod-menu": {
+   "stars": 12,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 4,
+   "category": "Mod menus and trainers"
+  },
+  "robin00795--gta6-volumetric-drift-smoke": {
+   "stars": 12,
+   "forks": 1,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 1540,
+   "category": "Vehicles and driving"
+  },
+  "jojohanse--insidefm-local-zh": {
+   "stars": 12,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-16",
+   "downloads": 439,
+   "category": "Localization and subtitles"
+  },
+  "apollovulpez--quicksilvervi": {
+   "stars": 12,
+   "forks": 1,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-21",
+   "downloads": 3086,
+   "category": "Gameplay and scripts"
+  },
+  "sumo1433--vice-harbor-butcher": {
+   "stars": 12,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 549,
+   "category": "Gameplay and scripts"
+  },
+  "battleontherock--vinco": {
+   "stars": 12,
+   "forks": 6,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-24",
+   "downloads": 2485,
+   "category": "Mod menus and trainers"
+  },
+  "maruyamajin--wheel-bridge": {
+   "stars": 12,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 2887,
+   "category": "Vehicles and driving"
+  },
+  "cipriansimion2584-cmyk--gta6-ro": {
+   "stars": 11,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 1580,
+   "category": "Localization and subtitles"
+  },
+  "dazacode--gta6-spotify-radio": {
+   "stars": 11,
+   "forks": 1,
+   "pushed_at": "2026-12-13",
+   "updated_at": "2026-12-13",
+   "downloads": 836,
+   "category": "Audio and radio"
+  },
+  "robin00795--gta6-welcome-to-miami": {
+   "stars": 11,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 824,
+   "category": "Graphics and weather"
+  },
+  "yeokinoewchi--larp-bot": {
+   "stars": 11,
+   "forks": 1,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 2462,
+   "category": "Gameplay and scripts"
+  },
+  "noseemods--nosee-ink": {
+   "stars": 11,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 1569,
+   "category": "Appearance and characters"
+  },
+  "affifuddin-hazam--persistent-cars": {
+   "stars": 11,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-20",
+   "downloads": 2601,
+   "category": "Vehicles and driving"
+  },
+  "dev-gu--riptide": {
+   "stars": 11,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 5077,
+   "category": "Mod menus and trainers"
+  },
+  "ikbrian--vi-copblips": {
+   "stars": 11,
+   "forks": 3,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 3579,
+   "category": "Interface and HUD"
+  },
+  "greytheimp--garage-lens": {
+   "stars": 10,
+   "forks": 3,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 3590,
+   "category": "Interface and HUD"
+  },
+  "zbgc--real-brands-vi": {
+   "stars": 10,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 5517,
+   "category": "Vehicles and driving"
+  },
+  "lethaltoast--vcos": {
+   "stars": 10,
+   "forks": 1,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 1124,
+   "category": "Gameplay and scripts"
+  },
+  "embrayage--vi-stance": {
+   "stars": 10,
+   "forks": 3,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 3785,
+   "category": "Vehicles and driving"
+  },
+  "tue-hot--gta6-arms-dealer-mod": {
+   "stars": 9,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 806,
+   "category": "Gameplay and scripts"
+  },
+  "dracozs--vicex": {
+   "stars": 9,
+   "forks": 2,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 26333,
+   "category": "Mod menus and trainers"
+  },
+  "bigfloofster--completionistvi": {
+   "stars": 8,
+   "forks": 4,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 2797,
+   "category": "Interface and HUD"
+  },
+  "k1447266100-alt--gtasub-native": {
+   "stars": 8,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 148,
+   "category": "Audio and radio"
+  },
+  "lpdfrmod--lpdfr": {
+   "stars": 8,
+   "forks": 1,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 1766,
+   "category": "Gameplay and scripts"
+  },
+  "piixell--palmshift": {
+   "stars": 8,
+   "forks": 2,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 7095,
+   "category": "Vehicles and driving"
+  },
+  "crxhvrd--simplecameravi": {
+   "stars": 8,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 1851,
+   "category": "Interface and HUD"
+  },
+  "senooy--vice64": {
+   "stars": 8,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-18",
+   "downloads": 527,
+   "category": "Gameplay and scripts"
+  },
+  "cizana9804--yt-playlist-radio-vodka": {
+   "stars": 8,
+   "forks": 0,
+   "pushed_at": "2026-12-13",
+   "updated_at": "2026-12-12",
+   "downloads": 1791,
+   "category": "Audio and radio"
+  },
+  "larrys-systems--aviator": {
+   "stars": 7,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 346,
+   "category": "Vehicles and driving"
+  },
+  "b1untman420--bluntmenu": {
+   "stars": 7,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 185,
+   "category": "Mod menus and trainers"
+  },
+  "kirkotov--gta-vi-yandex-radio": {
+   "stars": 7,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 498,
+   "category": "Audio and radio"
+  },
+  "utachiwana--gta6-load-where-saved": {
+   "stars": 7,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 1599,
+   "category": "Quality of life"
+  },
+  "tetn5--gta6-arabic": {
+   "stars": 7,
+   "forks": 2,
+   "pushed_at": "2026-12-14",
+   "updated_at": "2026-12-14",
+   "downloads": 1675,
+   "category": "Localization and subtitles"
+  },
+  "1falsememory--outfit-bag": {
+   "stars": 7,
+   "forks": 2,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 509,
+   "category": "Appearance and characters"
+  },
+  "ywsav--redline-suite": {
+   "stars": 7,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 3850,
+   "category": "Vehicles and driving"
+  },
+  "brody987--duomp": {
+   "stars": 6,
+   "forks": 1,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-24",
+   "downloads": 7868,
+   "category": "Co-op and multiplayer"
+  },
+  "prometheusow--fairwitness": {
+   "stars": 6,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 762,
+   "category": "Gameplay and scripts"
+  },
+  "sjackp--glove-compartment": {
+   "stars": 6,
+   "forks": 1,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 2801,
+   "category": "Appearance and characters"
+  },
+  "sjackp--home-sweet-home": {
+   "stars": 6,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 1353,
+   "category": "Quality of life"
+  },
+  "tunczzz--leonida-menu-pc": {
+   "stars": 6,
+   "forks": 1,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 1249,
+   "category": "Mod menus and trainers"
+  },
+  "ssyst3mfr--lucia-morph": {
+   "stars": 6,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 2344,
+   "category": "Appearance and characters"
+  },
+  "mart1nvnnnn--mtvi": {
+   "stars": 6,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 71,
+   "category": "Vehicles and driving"
+  },
+  "noseemods--nosee-flash-to-pass": {
+   "stars": 6,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 768,
+   "category": "Vehicles and driving"
+  },
+  "raxu14--palmline": {
+   "stars": 6,
+   "forks": 2,
+   "pushed_at": "2026-12-11",
+   "updated_at": "2026-12-11",
+   "downloads": 3575,
+   "category": "Mod menus and trainers"
+  },
+  "zbgc--real-south-florida": {
+   "stars": 6,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 794,
+   "category": "Graphics and weather"
+  },
+  "t12lve--shuttersix": {
+   "stars": 6,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 942,
+   "category": "Graphics and weather"
+  },
+  "exanety--vice-menu": {
+   "stars": 6,
+   "forks": 2,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 4373,
+   "category": "Mod menus and trainers"
+  },
+  "eeoonf--vicecarsleep": {
+   "stars": 6,
+   "forks": 1,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 1333,
+   "category": "Vehicles and driving"
+  },
+  "hukegit--vicewide": {
+   "stars": 6,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 503,
+   "category": "Graphics and weather"
+  },
+  "wqwda44--workshopvi-trainer": {
+   "stars": 6,
+   "forks": 0,
+   "pushed_at": "2026-12-14",
+   "updated_at": "2026-12-14",
+   "downloads": 3221,
+   "category": "Mod menus and trainers"
+  },
+  "my-savior--better-radio-releases": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-26",
+   "downloads": 457,
+   "category": "Audio and radio"
+  },
+  "neocromicon--bettermoneytransfer": {
+   "stars": 5,
+   "forks": 1,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-09",
+   "downloads": 1238,
+   "category": "Quality of life"
+  },
+  "tv7--deeppockets": {
+   "stars": 5,
+   "forks": 1,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 833,
+   "category": "Appearance and characters"
+  },
+  "vertexdev190--dexter": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 772,
+   "category": "Gameplay and scripts"
+  },
+  "kingofkfcjamal--fight-club-gta6": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 4124,
+   "category": "Gameplay and scripts"
+  },
+  "patasnijak--fish-basket": {
+   "stars": 5,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 1209,
+   "category": "Gameplay and scripts"
+  },
+  "imex6k--flyingcarsgtavi": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-10",
+   "updated_at": "2026-12-10",
+   "downloads": 1899,
+   "category": "Gameplay and scripts"
+  },
+  "videostarvox--gtavi-netease-radio": {
+   "stars": 5,
+   "forks": 2,
+   "pushed_at": "2026-12-10",
+   "updated_at": "2026-12-10",
+   "downloads": 572,
+   "category": "Audio and radio"
+  },
+  "c4k3ss--gta-vi-rpc": {
+   "stars": 5,
+   "forks": 2,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-26",
+   "downloads": 4645,
+   "category": "Utilities and fixes"
+  },
+  "dumpsabfuck--gta6-lastfm": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 1015,
+   "category": "Audio and radio"
+  },
+  "qub3d2--gta6-radio-wheel": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-23",
+   "downloads": 3384,
+   "category": "Audio and radio"
+  },
+  "reznov-swing--gta6--": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-13",
+   "downloads": 2797,
+   "category": "Audio and radio"
+  },
+  "ywsav--leonida-air": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 800,
+   "category": "Gameplay and scripts"
+  },
+  "33noah3--nmodmenu": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 1023,
+   "category": "Mod menus and trainers"
+  },
+  "keiranross--ofhorse": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-19",
+   "downloads": 874,
+   "category": "Gameplay and scripts"
+  },
+  "wintermeat--overkillvi": {
+   "stars": 5,
+   "forks": 2,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 1810,
+   "category": "Gameplay and scripts"
+  },
+  "vausito--persistent-makeup": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-22",
+   "downloads": 2223,
+   "category": "Appearance and characters"
+  },
+  "dazacode--phone-kit": {
+   "stars": 5,
+   "forks": 3,
+   "pushed_at": "2026-12-14",
+   "updated_at": "2026-12-14",
+   "downloads": 9028,
+   "category": "Interface and HUD"
+  },
+  "jhoncondor--radiosubtitles": {
+   "stars": 5,
+   "forks": 2,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-22",
+   "downloads": 1399,
+   "category": "Localization and subtitles"
+  },
+  "tokochev23--realistic-trunks": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 2073,
+   "category": "Vehicles and driving"
+  },
+  "eyedeuh--selector": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 777,
+   "category": "Gameplay and scripts"
+  },
+  "sixeyedvixen--thebigradvio-mod": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-24",
+   "downloads": 1012,
+   "category": "Audio and radio"
+  },
+  "yeokinoewchi--vault-sticky-bombs": {
+   "stars": 5,
+   "forks": 1,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 1361,
+   "category": "Gameplay and scripts"
+  },
+  "ikbrian--vi-trainer": {
+   "stars": 5,
+   "forks": 2,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-16",
+   "downloads": 1500,
+   "category": "Mod menus and trainers"
+  },
+  "spermobak-dev--vicebox": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 185,
+   "category": "Gameplay and scripts"
+  },
+  "keel62155--victorytrainer": {
+   "stars": 5,
+   "forks": 1,
+   "pushed_at": "2026-12-10",
+   "updated_at": "2026-12-10",
+   "downloads": 396,
+   "category": "Mod menus and trainers"
+  },
+  "zelbrad--vida-r34": {
+   "stars": 5,
+   "forks": 3,
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
+   "downloads": 975,
+   "category": "Vehicles and driving"
+  },
+  "benzobak83--yandaxi": {
+   "stars": 5,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 979,
+   "category": "Vehicles and driving"
+  },
+  "kaly-59--auto-jacket-restore": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-26",
+   "downloads": 778,
+   "category": "Appearance and characters"
+  },
+  "clock-worked--better-atms": {
+   "stars": 4,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 1096,
+   "category": "Quality of life"
+  },
+  "dtrack2--better-exhaust-flames": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 1318,
+   "category": "Graphics and weather"
+  },
+  "clock-worked--better-shopping": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 951,
+   "category": "Appearance and characters"
+  },
+  "majiclama97531-creator--clerk-shop": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 1283,
+   "category": "Gameplay and scripts"
+  },
+  "sephirods--coil-fsd": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 934,
+   "category": "Vehicles and driving"
+  },
+  "loronsodev--gta6-vise-mods": {
+   "stars": 4,
+   "forks": 2,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 2574,
+   "category": "Vehicles and driving"
+  },
+  "jokinclown1--gta6-vr-mod": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-18",
+   "downloads": 251,
+   "category": "Graphics and weather"
+  },
+  "dvs-code--gta6lens": {
+   "stars": 4,
+   "forks": 1,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 104,
+   "category": "Graphics and weather"
+  },
+  "benzobak83--gta6wheel": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 589,
+   "category": "Vehicles and driving"
+  },
+  "mpegavi--hearclear-mods": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 303,
+   "category": "Localization and subtitles"
+  },
+  "xandromedaxr--leonida-viva": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 259,
+   "category": "Graphics and weather"
+  },
+  "audacity6l--leonida-news": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 621,
+   "category": "Interface and HUD"
+  },
+  "rdj415--leonidatools": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
+   "downloads": 362,
+   "category": "Mod menus and trainers"
+  },
+  "keiranross--lightbar": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 1691,
+   "category": "Gameplay and scripts"
+  },
+  "yixiaowang-laobo--netease-radio-mod": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-25",
+   "downloads": 1476,
+   "category": "Audio and radio"
+  },
+  "abyssalcurse--patchbay": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 1301,
+   "category": "Gameplay and scripts"
+  },
+  "kronik19--radio-subs": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 406,
+   "category": "Localization and subtitles"
+  },
+  "parkeriscoo--removestore": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 937,
+   "category": "Interface and HUD"
+  },
+  "diskondire--rydeme-partner": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 509,
+   "category": "Vehicles and driving"
+  },
+  "peron4thewin--sidemissionmarkers": {
+   "stars": 4,
+   "forks": 1,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-21",
+   "downloads": 575,
+   "category": "Interface and HUD"
+  },
+  "limpack1--spotify-app-mod-gtvi": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 1212,
+   "category": "Audio and radio"
+  },
+  "sjackp--too-much-baggage": {
+   "stars": 4,
+   "forks": 1,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 2965,
+   "category": "Appearance and characters"
+  },
+  "d1ll3x3--topper-trainer": {
+   "stars": 4,
+   "forks": 2,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 673,
+   "category": "Mod menus and trainers"
+  },
+  "kingofkfcjamal--vehicle-missions-gta6": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 1209,
+   "category": "Gameplay and scripts"
+  },
+  "ikbrian--vi-sealevel": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-21",
+   "downloads": 399,
+   "category": "Graphics and weather"
+  },
+  "crumblecode--vice-wars": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 1420,
+   "category": "Gameplay and scripts"
+  },
+  "v-de-vito--vice-bundle": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 265,
+   "category": "Gameplay and scripts"
+  },
+  "haillucifer666--vice-restoration": {
+   "stars": 4,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 1217,
+   "category": "Gameplay and scripts"
+  },
+  "kingofkfcjamal--codetap-gta6": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 740,
+   "category": "Quality of life"
+  },
+  "peva3--enrage-vi": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-22",
+   "downloads": 759,
+   "category": "Gameplay and scripts"
+  },
+  "theo1761--gta6-custom-radio": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-15",
+   "downloads": 221,
+   "category": "Audio and radio"
+  },
+  "atef1995--gta6-driving-overhaul": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 909,
+   "category": "Vehicles and driving"
+  },
+  "utachiwana--gta6-honest-races": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 558,
+   "category": "Gameplay and scripts"
+  },
+  "noburuboer--gta6-honor-editor": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 4026,
+   "category": "Gameplay and scripts"
+  },
+  "noburuboer--gta6-no-relationship": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 2095,
+   "category": "Gameplay and scripts"
+  },
+  "complimente--gta6-universalradio-vcable": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-20",
+   "downloads": 34,
+   "category": "Audio and radio"
+  },
+  "feng-hua-a--gta6-mods-zh-cn": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-26",
+   "downloads": 389,
+   "category": "Localization and subtitles"
+  },
+  "relys--gtamoza-vi": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 157,
+   "category": "Vehicles and driving"
+  },
+  "shoyo99--heliinvertyaxis": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 749,
+   "category": "Vehicles and driving"
+  },
+  "ppdzero-qa--increasedstashbagsize-vise": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 377,
+   "category": "Quality of life"
+  },
+  "realdegrees--keepheadphones": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-18",
+   "downloads": 499,
+   "category": "Audio and radio"
+  },
+  "kronosqc21--kronos-true-traffic": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-23",
+   "downloads": 320,
+   "category": "Vehicles and driving"
+  },
+  "thelinuxchoiceee--menyoovi": {
+   "stars": 3,
+   "forks": 1,
+   "pushed_at": "2026-12-08",
+   "updated_at": "2026-12-08",
+   "downloads": 425,
+   "category": "Mod menus and trainers"
+  },
+  "kingofkfcjamal--modesty-gta6": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 757,
+   "category": "Appearance and characters"
+  },
+  "s3raph-1m--openvault": {
+   "stars": 3,
+   "forks": 1,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 2829,
+   "category": "Gameplay and scripts"
+  },
+  "jayem1427--pool-plus": {
+   "stars": 3,
+   "forks": 2,
+   "pushed_at": "2026-12-11",
+   "updated_at": "2026-12-11",
+   "downloads": 747,
+   "category": "Interface and HUD"
+  },
+  "fbxx0--protocol-burnout": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 359,
+   "category": "Vehicles and driving"
+  },
+  "thiagotodeschini--radio-swap-vi": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 694,
+   "category": "Audio and radio"
+  },
+  "zbgc--real-apps-vi": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 1078,
+   "category": "Graphics and weather"
+  },
+  "zbgc--real-iphone": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 719,
+   "category": "Graphics and weather"
+  },
+  "zbgc--real-miami-signage": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 667,
+   "category": "Graphics and weather"
+  },
+  "jackonick--redline-menu": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-08",
+   "updated_at": "2026-12-08",
+   "downloads": 182,
+   "category": "Mod menus and trainers"
+  },
+  "wrenward--rpcc": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 31,
+   "category": "Gameplay and scripts"
+  },
+  "mickstad--sandbox-mode": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 215,
+   "category": "Utilities and fixes"
+  },
+  "jnsdias--smart-trunk": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 437,
+   "category": "Vehicles and driving"
+  },
+  "xuzxultue--surfnida": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 699,
+   "category": "Gameplay and scripts"
+  },
+  "darthpotato--two-car-garages": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-26",
+   "downloads": 909,
+   "category": "Vehicles and driving"
+  },
+  "itzdaimy--veyron": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 973,
+   "category": "Mod menus and trainers"
+  },
+  "visf-build--visf": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 639,
+   "category": "Gameplay and scripts"
+  },
+  "naveeleal--vitamins": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 269,
+   "category": "Gameplay and scripts"
+  },
+  "weedude12--vodka-carpacks": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-13",
+   "updated_at": "2026-12-13",
+   "downloads": 527,
+   "category": "Vehicles and driving"
+  },
+  "pwndr--vodka-radio-mod": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-12",
+   "updated_at": "2026-12-12",
+   "downloads": 235,
+   "category": "Audio and radio"
+  },
+  "razercodes--wardrobefreedom": {
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-25",
+   "downloads": 987,
+   "category": "Appearance and characters"
+  },
+  "huaxians--americas-pc-menu": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-05",
+   "updated_at": "2026-12-05",
+   "downloads": 323,
+   "category": "Mod menus and trainers"
+  },
+  "attala28--anwindonesia": {
+   "stars": 2,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-26",
+   "downloads": 489,
+   "category": "Localization and subtitles"
+  },
+  "kingofkfcjamal--doloresgotchi-gta-6-vise-app": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 136,
+   "category": "Interface and HUD"
+  },
+  "blackpaw21--flamingo": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 327,
+   "category": "Mod menus and trainers"
+  },
+  "vantagexv--glass-car-screen": {
+   "stars": 2,
+   "forks": 1,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-24",
+   "downloads": 66,
+   "category": "Vehicles and driving"
+  },
+  "gta6-snow--gta-6-snow-mod": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 96,
+   "category": "Vehicles and driving"
+  },
+  "johan0o0--gta-vi-deezer-radio": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-13",
+   "downloads": 843,
+   "category": "Audio and radio"
+  },
+  "nocturnalworship5-glitch--gta6-adaptive-fps-guardian": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 523,
+   "category": "Graphics and weather"
+  },
+  "kadiratesdev--gta6-companion-pets": {
+   "stars": 2,
+   "forks": 1,
+   "pushed_at": "2026-12-14",
+   "updated_at": "2026-12-14",
+   "downloads": 579,
+   "category": "Gameplay and scripts"
+  },
+  "extralifemike--gta6-discgolf": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-15",
+   "downloads": 62,
+   "category": "Gameplay and scripts"
+  },
+  "champppppppp--gta6-driver-focus": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 152,
+   "category": "Vehicles and driving"
+  },
+  "noburuboer--gta6-relationship-editor": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 1174,
+   "category": "Gameplay and scripts"
+  },
+  "tarsus-novictus--gta6-ukrainian-localization": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 183,
+   "category": "Localization and subtitles"
+  },
+  "music-minuo--gta6-minuoradio": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 143,
+   "category": "Audio and radio"
+  },
+  "wuruoye--gta6-mods": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-13",
+   "updated_at": "2026-12-13",
+   "downloads": 1031,
+   "category": "Gameplay and scripts"
+  },
+  "fabuloushotdog--gta6floodmod": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-11",
+   "updated_at": "2026-12-11",
+   "downloads": 630,
+   "category": "Mod menus and trainers"
+  },
+  "mpegavi--hearclear": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 191,
+   "category": "Audio and radio"
+  },
+  "alter-114514--mandyscharacterstudio": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 1186,
+   "category": "Appearance and characters"
+  },
+  "lqpv--manualvi": {
+   "stars": 2,
+   "forks": 1,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 1387,
+   "category": "Vehicles and driving"
+  },
+  "sadvoq--maresia": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 828,
+   "category": "Mod menus and trainers"
+  },
+  "modmee--modmee-director": {
+   "stars": 2,
+   "forks": 1,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 190,
+   "category": "Utilities and fixes"
+  },
+  "darthpotato--more-outfits": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 318,
+   "category": "Appearance and characters"
+  },
+  "sebastttt--novehicleautocenter": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-09",
+   "updated_at": "2026-12-09",
+   "downloads": 187,
+   "category": "Vehicles and driving"
+  },
+  "sebastttt--novignette": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-09",
+   "updated_at": "2026-12-09",
+   "downloads": 289,
+   "category": "Graphics and weather"
+  },
+  "isolyrc--octane": {
+   "stars": 2,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-26",
+   "downloads": 1041,
+   "category": "Mod menus and trainers"
+  },
+  "salutatorian--our-radio": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 1103,
+   "category": "Audio and radio"
+  },
+  "corgan2222--pc-free-radio-fm": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 263,
+   "category": "Audio and radio"
+  },
+  "affifuddin-hazam--persistent-bodyguard": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 2936,
+   "category": "Gameplay and scripts"
+  },
+  "slopcitymods--radioimportervi": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-24",
+   "downloads": 214,
+   "category": "Audio and radio"
+  },
+  "kingofkfcjamal--rampages-gta6": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 1619,
+   "category": "Gameplay and scripts"
+  },
+  "iamn4m3l3ss--skyline-menu": {
+   "stars": 2,
+   "forks": 1,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 588,
+   "category": "Mod menus and trainers"
+  },
+  "meowyami--spidervi": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 444,
+   "category": "Gameplay and scripts"
+  },
+  "81hp--stash-keeper": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 33,
+   "category": "Vehicles and driving"
+  },
+  "darthpotato--street-names": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 412,
+   "category": "Graphics and weather"
+  },
+  "jgtm--sundial": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 862,
+   "category": "Graphics and weather"
+  },
+  "itsoutlawzs--that-rv-life": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-21",
+   "downloads": 393,
+   "category": "Vehicles and driving"
+  },
+  "chrs2324--tidal-phone": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 32,
+   "category": "Interface and HUD"
+  },
+  "ywsav--twelve-oclock": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 311,
+   "category": "Vehicles and driving"
+  },
+  "dazacode--vi-menu": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-14",
+   "updated_at": "2026-12-14",
+   "downloads": 377,
+   "category": "Mod menus and trainers"
+  },
+  "senescento--vi-damagereceivedmodifier": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 285,
+   "category": "Gameplay and scripts"
+  },
+  "dekiller82--viceha": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 395,
+   "category": "Utilities and fixes"
+  },
+  "alonesch--vicetrack": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 38,
+   "category": "Utilities and fixes"
+  },
+  "claud711--vise-context-controls": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-09",
+   "updated_at": "2026-12-09",
+   "downloads": 260,
+   "category": "Quality of life"
+  },
+  "realdegrees--volumetiers": {
+   "stars": 2,
+   "forks": 1,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 590,
+   "category": "Audio and radio"
+  },
+  "dydrmr--waityourturn": {
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 285,
+   "category": "Vehicles and driving"
+  },
+  "1world-studios--1world-dashboard": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 234,
+   "category": "Vehicles and driving"
+  },
+  "ayushx309--aftermath-vi": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 263,
+   "category": "Gameplay and scripts"
+  },
+  "dowflamingow--apple-music-radio-gta6": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-14",
+   "updated_at": "2026-12-14",
+   "downloads": 188,
+   "category": "Audio and radio"
+  },
+  "admmurph--bikestripper": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 649,
+   "category": "Vehicles and driving"
+  },
+  "pdkomito--bitvice-gta6": {
+   "stars": 1,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 280,
+   "category": "Gameplay and scripts"
+  },
+  "ghosty224--blackline-private": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 148,
+   "category": "Vehicles and driving"
+  },
+  "darthpotato--bumper-stickers": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 211,
+   "category": "Vehicles and driving"
+  },
+  "kertadz--carbon-vi": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 49,
+   "category": "Audio and radio"
+  },
+  "sebastttt--carcontrols": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-09",
+   "updated_at": "2026-12-09",
+   "downloads": 123,
+   "category": "Vehicles and driving"
+  },
+  "megavigore33--carslots": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-22",
+   "downloads": 326,
+   "category": "Vehicles and driving"
+  },
+  "etaif725--cinecam": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 1488,
+   "category": "Graphics and weather"
+  },
+  "sn7d--cookie-trainer": {
+   "stars": 1,
+   "forks": 1,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-18",
+   "downloads": 1188,
+   "category": "Mod menus and trainers"
+  },
+  "lehenanfsteven-byte--cops-control-overhaul": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 101,
+   "category": "Gameplay and scripts"
+  },
+  "zporto--cpvice": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 80,
+   "category": "Mod menus and trainers"
+  },
+  "eyyun--cron": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-08",
+   "updated_at": "2026-12-08",
+   "downloads": 352,
+   "category": "Mod menus and trainers"
+  },
+  "kingofkfcjamal--dead-line-gta6": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 205,
+   "category": "Gameplay and scripts"
+  },
+  "saif8697--dopemod": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-12",
+   "updated_at": "2026-12-12",
+   "downloads": 144,
+   "category": "Mod menus and trainers"
+  },
+  "sjaaksola--drivehelper": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 65,
+   "category": "Vehicles and driving"
+  },
+  "mexht--dualsense-input-mod": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-06",
+   "updated_at": "2026-12-06",
+   "downloads": 90,
+   "category": "Interface and HUD"
+  },
+  "bnoeu--dynamicfps-vi": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 179,
+   "category": "Graphics and weather"
+  },
+  "tokochev23--engine-n-drivetrain-swaps": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 727,
+   "category": "Vehicles and driving"
+  },
+  "grandbirdwatch--enhanced-trucks": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 42,
+   "category": "Vehicles and driving"
+  },
+  "manifestival18--final-chapter-mc": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 23,
+   "category": "Gameplay and scripts"
+  },
+  "kgierek--fire-rate-fix": {
+   "stars": 1,
+   "forks": 1,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-25",
+   "downloads": 342,
+   "category": "Graphics and weather"
+  },
+  "mexht--first-person-mod": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-06",
+   "updated_at": "2026-12-06",
+   "downloads": 258,
+   "category": "Quality of life"
+  },
+  "dalthran--fish-market-simple": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 73,
+   "category": "Gameplay and scripts"
+  },
+  "sebastttt--flightcontrols": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-09",
+   "updated_at": "2026-12-09",
+   "downloads": 154,
+   "category": "Vehicles and driving"
+  },
+  "shiido-dev--g29-vice": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 20,
+   "category": "Vehicles and driving"
+  },
+  "ori1202--gang-territories": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 200,
+   "category": "Gameplay and scripts"
+  },
+  "realdcln--glideline": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-13",
+   "downloads": 152,
+   "category": "Vehicles and driving"
+  },
+  "realdegrees--grooveanywhere": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 1374,
+   "category": "Audio and radio"
+  },
+  "zichun18-fk--gta-native-subs": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 305,
+   "category": "Localization and subtitles"
+  },
+  "imkyku--gta-vi-soundcloud-radio": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 86,
+   "category": "Audio and radio"
+  },
+  "shapowed--gta-6-car-copy": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-19",
+   "downloads": 169,
+   "category": "Vehicles and driving"
+  },
+  "salimlabz--gta-vi-better-vitals": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 193,
+   "category": "Interface and HUD"
+  },
+  "nffctov-oss--gta-vi-custom-radio-deck": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-08",
+   "updated_at": "2026-12-08",
+   "downloads": 75,
+   "category": "Audio and radio"
+  },
+  "davidbelesp--gta-vi-menufpsunlocker": {
+   "stars": 1,
+   "forks": 2,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 618,
+   "category": "Utilities and fixes"
+  },
+  "nvianin--gta-vi-minimap-speedometer": {
+   "stars": 1,
+   "forks": 1,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 522,
+   "category": "Vehicles and driving"
+  },
+  "c4k3ss--gta-vi-plate-fix": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 98,
+   "category": "Vehicles and driving"
+  },
+  "nvianin--gta-vi-youtube-music-radio": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 160,
+   "category": "Audio and radio"
+  },
+  "nocturnalworship5-glitch--gta6-autopilot-chauffeur": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 189,
+   "category": "Vehicles and driving"
+  },
+  "poisonsosal--gta6-checklist": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 516,
+   "category": "Interface and HUD"
+  },
+  "nocturnalworship5-glitch--gta6-golden-hour-director": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 532,
+   "category": "Graphics and weather"
+  },
+  "caltextbooks--gta6-golf-membership": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 34,
+   "category": "Gameplay and scripts"
+  },
+  "nitrous-0xide--gta6-larp-trainer": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
+   "downloads": 304,
+   "category": "Mod menus and trainers"
+  },
+  "trustxix--gta6-mod-worldsmith": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 595,
+   "category": "Mod menus and trainers"
+  },
+  "utachiwana--gta6-nearby-secrets": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 10,
+   "category": "Gameplay and scripts"
+  },
+  "motixo--gta6-persian-subtitles": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 77,
+   "category": "Audio and radio"
+  },
+  "3150214587--gta6-traffic-plow": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-26",
+   "downloads": 78,
+   "category": "Vehicles and driving"
+  },
+  "efeumut0--gta6-vice-trainer": {
+   "stars": 1,
+   "forks": 1,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 35428,
+   "category": "Mod menus and trainers"
+  },
+  "maslch957--gta6-custom-radio-station-zh-cn": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-14",
+   "updated_at": "2026-12-14",
+   "downloads": 50,
+   "category": "Audio and radio"
+  },
+  "a980430675-ai--gta6-sodaradio": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-11",
+   "updated_at": "2026-12-11",
+   "downloads": 140,
+   "category": "Audio and radio"
+  },
+  "zhouxiang12138-dotcom--gta6-spawn-alarm-tracker-remover": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 60,
+   "category": "Gameplay and scripts"
+  },
+  "elw1ngl0ve--gta6-tifa-voice": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-22",
+   "downloads": 1067,
+   "category": "Audio and radio"
+  },
+  "hah346--hitchride": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 43,
+   "category": "Vehicles and driving"
+  },
+  "clock-worked--just-quit": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 442,
+   "category": "Gameplay and scripts"
+  },
+  "neocromicon--keepmyhud": {
+   "stars": 1,
+   "forks": 1,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 611,
+   "category": "Interface and HUD"
+  },
+  "hemmer-zsy--kerosene-nude-plus": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 839,
+   "category": "Appearance and characters"
+  },
+  "fb6cujo--keys-to-the-keys": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 28,
+   "category": "Gameplay and scripts"
+  },
+  "t12lve--kiffeurs": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 166,
+   "category": "Appearance and characters"
+  },
+  "jose76tron--larp-gore-limit": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-13",
+   "updated_at": "2026-12-13",
+   "downloads": 1245,
+   "category": "Graphics and weather"
+  },
+  "jose76tron--larp-ue-unlock": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-13",
+   "updated_at": "2026-12-13",
+   "downloads": 295,
+   "category": "Utilities and fixes"
+  },
+  "leaveret--leaverets-qol": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 103,
+   "category": "Quality of life"
+  },
+  "bradl3y21--leonida-registry": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 750,
+   "category": "Vehicles and driving"
+  },
+  "c1yhax--leonida-rebalance": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 586,
+   "category": "Gameplay and scripts"
+  },
+  "porlock-br--more-save-slots": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 353,
+   "category": "Quality of life"
+  },
+  "decadencefromheaven--mudclub-radio-rdna": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 104,
+   "category": "Audio and radio"
+  },
+  "azaelmew--nocrashcam": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-09",
+   "updated_at": "2026-12-09",
+   "downloads": 130,
+   "category": "Graphics and weather"
+  },
+  "noseemods--nosee-mod-menu": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 366,
+   "category": "Mod menus and trainers"
+  },
+  "puredark--pd-gta6vr": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 85,
+   "category": "Graphics and weather"
+  },
+  "ghosty224--professional-lock": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-23",
+   "downloads": 463,
+   "category": "Gameplay and scripts"
+  },
+  "mirrox1337--pulse-dash": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 120,
+   "category": "Vehicles and driving"
+  },
+  "manixpcshot--radio-iran-fm": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 11,
+   "category": "Audio and radio"
+  },
+  "rxdey--radio-subtitles-mod": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 1618,
+   "category": "Audio and radio"
+  },
+  "codeswooten--rocket-powered-motorcycle-glider": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 498,
+   "category": "Vehicles and driving"
+  },
+  "bj-hawk--rubblerollback": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 462,
+   "category": "Vehicles and driving"
+  },
+  "techsamsa--skullmask-gta6": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 16,
+   "category": "Appearance and characters"
+  },
+  "makedonskiyy--spofy": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-22",
+   "downloads": 498,
+   "category": "Mod menus and trainers"
+  },
+  "anobody-59--storm-chaser": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 84,
+   "category": "Graphics and weather"
+  },
+  "diablo4466--sunsetx-mod-menu-gta-6-pc": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 196,
+   "category": "Mod menus and trainers"
+  },
+  "avalondrey--touches-azerty-gta6": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 246,
+   "category": "Gameplay and scripts"
+  },
+  "erasoftware--truefasttravel": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 99,
+   "category": "Quality of life"
+  },
+  "gooreek--vi-dualsense-audio": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 1205,
+   "category": "Audio and radio"
+  },
+  "c-real-em--vi-leftshouldercam": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 22,
+   "category": "Interface and HUD"
+  },
+  "unimpressivelyrural--vi-openworld-radio": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 54,
+   "category": "Audio and radio"
+  },
+  "christfitness--vice-knight": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 43,
+   "category": "Appearance and characters"
+  },
+  "lolelgta--vice-life": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 798,
+   "category": "Gameplay and scripts"
+  },
+  "wennyxxx--vicefi": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 168,
+   "category": "Interface and HUD"
+  },
+  "claus-gs--viceunleashed": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-26",
+   "downloads": 183,
+   "category": "Vehicles and driving"
+  },
+  "felizardoneto23-dev--vicewaves-gta6": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 891,
+   "category": "Audio and radio"
+  },
+  "feng-hua-a--visf-vise-port-zh-cn": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 337,
+   "category": "Localization and subtitles"
+  },
+  "bepsiii--vistancer": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 504,
+   "category": "Vehicles and driving"
+  },
+  "mercyishere--vitrainer": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 215,
+   "category": "Mod menus and trainers"
+  },
+  "jannes-31--vodka-bink-fix": {
+   "stars": 1,
+   "forks": 1,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 424,
+   "category": "Utilities and fixes"
+  },
+  "whygamesstudio--whyradio-gta-vi": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 690,
+   "category": "Audio and radio"
+  },
+  "dsvipeer--zvipeers-dynamic-lighting-gta6": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 66,
+   "category": "Graphics and weather"
+  },
+  "dsvipeer--zvipeers-emergency-menu-gta6": {
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 128,
+   "category": "Mod menus and trainers"
+  },
+  "matz-l0l--afterthefinale": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 51,
+   "category": "Gameplay and scripts"
+  },
+  "anon0x7e--agay47": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 43,
+   "category": "Gameplay and scripts"
+  },
+  "ilemonsu--airpods-max-vi": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 5,
+   "category": "Appearance and characters"
+  },
+  "angusbangus--angus-speedo": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-20",
+   "downloads": 33,
+   "category": "Vehicles and driving"
+  },
+  "funnimonki--anyshop": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 108,
+   "category": "Vehicles and driving"
+  },
+  "0kz00mer--anything-goes": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-23",
+   "downloads": 103,
+   "category": "Vehicles and driving"
+  },
+  "naufalardh--apocalypsehook": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 68,
+   "category": "Gameplay and scripts"
+  },
+  "therealdonjohn69--aurelia-sky-casino": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 578,
+   "category": "Gameplay and scripts"
+  },
+  "berkeflz-real--barber-unlocked": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 581,
+   "category": "Appearance and characters"
+  },
+  "zbgc--black-white-menu": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 12,
+   "category": "Graphics and weather"
+  },
+  "afasfq--borealis": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 26,
+   "category": "Graphics and weather"
+  },
+  "buzzacar0--buzzacaro-menu": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 116,
+   "category": "Mod menus and trainers"
+  },
+  "srkoliveira--car-transport": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 21,
+   "category": "Vehicles and driving"
+  },
+  "trauma-mama--clean-shaven-jason": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 261,
+   "category": "Appearance and characters"
+  },
+  "zap1056539--codigo-leonida-6.2.1-estable": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 24,
+   "category": "Gameplay and scripts"
+  },
+  "mladikipe--covenant-gta6radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 32,
+   "category": "Audio and radio"
+  },
+  "jcdalord--crash-for-cash": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 112,
+   "category": "Gameplay and scripts"
+  },
+  "funnimonki--customhorn": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 28,
+   "category": "Audio and radio"
+  },
+  "buzzacar0--dia-d": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 45,
+   "category": "Gameplay and scripts"
+  },
+  "cheesebucks--dilihaircontrol": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 19,
+   "category": "Vehicles and driving"
+  },
+  "teej622--drive-wheel-support": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 24,
+   "category": "Vehicles and driving"
+  },
+  "netscaper-74--driveview": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 84,
+   "category": "Graphics and weather"
+  },
+  "adirectx--dualsenseaudio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 226,
+   "category": "Audio and radio"
+  },
+  "edinhograno--duskdial": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 6,
+   "category": "Vehicles and driving"
+  },
+  "admmurph--enhancedcam": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 17,
+   "category": "Graphics and weather"
+  },
+  "sh1v3r718--everyonehatesyou": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 61,
+   "category": "Gameplay and scripts"
+  },
+  "upitoyt--extreme-weather": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 120,
+   "category": "Graphics and weather"
+  },
+  "darthpotato--fair-profile": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 420,
+   "category": "Gameplay and scripts"
+  },
+  "premium-slice--fartnpoop": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 15,
+   "category": "Gameplay and scripts"
+  },
+  "abstraktdrey--flying-cars-vi-vodka": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 78,
+   "category": "Vehicles and driving"
+  },
+  "khalil-soul--focusloot": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 340,
+   "category": "Interface and HUD"
+  },
+  "suxto--forzaspeedovi": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-12",
+   "updated_at": "2026-12-10",
+   "downloads": 160,
+   "category": "Vehicles and driving"
+  },
+  "foxking316--foxradio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 46,
+   "category": "Audio and radio"
+  },
+  "a-morenovalls--garage-wheel": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 12,
+   "category": "Vehicles and driving"
+  },
+  "vladcorvi--grapple_hook_just_cause_why_not": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-26",
+   "downloads": 23,
+   "category": "Vehicles and driving"
+  },
+  "vorobey1234--gta-6-music-for-every-app": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 47,
+   "category": "Audio and radio"
+  },
+  "inerthel-agi--gtavi-discord-rpc": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 25,
+   "category": "Utilities and fixes"
+  },
+  "nilanshpratapanand--gta-vi-flashlight": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 29,
+   "category": "Gameplay and scripts"
+  },
+  "jinghan0711--gtavi-netease-phone-mod": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 1,
+   "category": "Audio and radio"
+  },
+  "yvhua-debug--gtavi-netease-radio-vodka": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 190,
+   "category": "Audio and radio"
+  },
+  "jinxlover--gta-vi-phone-camera": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 36,
+   "category": "Graphics and weather"
+  },
+  "decadencefromheaven--gta-vi-yandex-music-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 173,
+   "category": "Audio and radio"
+  },
+  "modders-world--gta-6-cloth-swap-mod": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-13",
+   "updated_at": "2026-12-13",
+   "downloads": 12,
+   "category": "Appearance and characters"
+  },
+  "shapowed--gta-6-kerosene-clutch-weapon-fix": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-19",
+   "downloads": 98,
+   "category": "Vehicles and driving"
+  },
+  "tjgai--gta-vi-fakeu-tv": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 39,
+   "category": "Gameplay and scripts"
+  },
+  "nvianin--gta-vi-radio-volume": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 339,
+   "category": "Audio and radio"
+  },
+  "rileyadams05--gta-vi-trainer": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 5,
+   "category": "Mod menus and trainers"
+  },
+  "peagag--gta6-coop-mod": {
+   "stars": 0,
+   "forks": 1,
+   "pushed_at": "2026-12-11",
+   "updated_at": "2026-12-11",
+   "downloads": 400,
+   "category": "Co-op and multiplayer"
+  },
+  "mbappinho--gta6-cop-scanner-subtitles": {
+   "stars": 0,
+   "forks": 1,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 409,
+   "category": "Audio and radio"
+  },
+  "penicius-code--gta6-helmet-key": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 72,
+   "category": "Quality of life"
+  },
+  "alixtron0--gta6-journey-mod": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 256,
+   "category": "Gameplay and scripts"
+  },
+  "alexd13trich--gta6-mobile-safehouse-rv": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 306,
+   "category": "Gameplay and scripts"
+  },
+  "mkslzk--gta6-real-car-names": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 117,
+   "category": "Vehicles and driving"
+  },
+  "clovis500c--gta6-rich-presence": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 45,
+   "category": "Utilities and fixes"
+  },
+  "lajlacode--gta6-spotify-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 25,
+   "category": "Audio and radio"
+  },
+  "vinioliveiras--gta6-spotify-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 844,
+   "category": "Audio and radio"
+  },
+  "extralifemike--gta6-texture-swap": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 72,
+   "category": "Graphics and weather"
+  },
+  "dimovitus--gta6-tiktok-mod": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 90,
+   "category": "Interface and HUD"
+  },
+  "tunersix--gta6-web-powers": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 184,
+   "category": "Gameplay and scripts"
+  },
+  "daydreamstarriver--gta6-endministrator-for-jason": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 27,
+   "category": "Appearance and characters"
+  },
+  "sokmony123--gta6-khmersub-mod-by-monyx": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 229,
+   "category": "Localization and subtitles"
+  },
+  "gabbyboss--gta6-living-vice-mods": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 25,
+   "category": "Audio and radio"
+  },
+  "bigdaddy-2142--gta6-plus-trainer": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 51,
+   "category": "Mod menus and trainers"
+  },
+  "einsli1--gta6-race-rewind": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 92,
+   "category": "Vehicles and driving"
+  },
+  "elinchi--gta6-ukrainizer-vise": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 35,
+   "category": "Localization and subtitles"
+  },
+  "liok251--gta6mods": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 110,
+   "category": "Audio and radio"
+  },
+  "zhui-zi--gta6trainer": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 283,
+   "category": "Mod menus and trainers"
+  },
+  "uwaazy--gtavi-achievement-notifier": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 76,
+   "category": "Interface and HUD"
+  },
+  "dustinrepo--gtavi-invisible-boatmobile": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 45,
+   "category": "Gameplay and scripts"
+  },
+  "sifou1234-cloud--headlightflsh": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 23,
+   "category": "Vehicles and driving"
+  },
+  "cazrl--held-throttle": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 257,
+   "category": "Vehicles and driving"
+  },
+  "rock3t-l--horizon": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 224,
+   "category": "Vehicles and driving"
+  },
+  "pdkomito--hud-manager-gta6": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 121,
+   "category": "Interface and HUD"
+  },
+  "ztkedou--huntpristine": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 47,
+   "category": "Gameplay and scripts"
+  },
+  "buzzacar0--infeccao": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 75,
+   "category": "Gameplay and scripts"
+  },
+  "ctform--javimap": {
+   "stars": 0,
+   "forks": 1,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 399,
+   "category": "Interface and HUD"
+  },
+  "dutchxarms--k9-vi": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 18,
+   "category": "Gameplay and scripts"
+  },
+  "kaueyago--kaue-modz-menu": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-14",
+   "updated_at": "2026-12-14",
+   "downloads": 20,
+   "category": "Mod menus and trainers"
+  },
+  "yuskay0--keep-hat-and-glasses-gta-vi": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 70,
+   "category": "Appearance and characters"
+  },
+  "atatotata--kerosene-addons": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-22",
+   "downloads": 81,
+   "category": "Mod menus and trainers"
+  },
+  "atatotata--kerosene-pedwar": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-15",
+   "downloads": 101,
+   "category": "Mod menus and trainers"
+  },
+  "ge1sterfahrer--keypad-numpad": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 37,
+   "category": "Gameplay and scripts"
+  },
+  "ffbw67jz2c-oss--korrektirka": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-11",
+   "updated_at": "2026-12-11",
+   "downloads": 38,
+   "category": "Mod menus and trainers"
+  },
+  "kentaroec--leonida-armor-co": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 14,
+   "category": "Vehicles and driving"
+  },
+  "morechaoskev--leonida-fashion": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 354,
+   "category": "Appearance and characters"
+  },
+  "buzzacar0--loucuras": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 68,
+   "category": "Gameplay and scripts"
+  },
+  "s14t3r--magneto": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 117,
+   "category": "Vehicles and driving"
+  },
+  "voidlax--mandom": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 9,
+   "category": "Gameplay and scripts"
+  },
+  "raytown--mayhem": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 21,
+   "category": "Gameplay and scripts"
+  },
+  "clock-worked--mod-settings": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 112,
+   "category": "Gameplay and scripts"
+  },
+  "darthpotato--more-photos": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-23",
+   "downloads": 133,
+   "category": "Appearance and characters"
+  },
+  "anknlin--netease-cloudmusic-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 48,
+   "category": "Audio and radio"
+  },
+  "inerthel-agi--no-flying-altitude-restrictions": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 11,
+   "category": "Vehicles and driving"
+  },
+  "marcelworld--no-vacancy": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 12,
+   "category": "Quality of life"
+  },
+  "peron4thewin--noforcedscope": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 43,
+   "category": "Gameplay and scripts"
+  },
+  "shikomt--ownwave": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 37,
+   "category": "Audio and radio"
+  },
+  "valenza-dev--painel-do-carro-gta6": {
+   "stars": 0,
+   "forks": 1,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 42,
+   "category": "Vehicles and driving"
+  },
+  "weskerhelper--pear-karaoke": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 7,
+   "category": "Audio and radio"
+  },
+  "weskerhelper--pear-music-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 37,
+   "category": "Audio and radio"
+  },
+  "rispng--pengboy-vi": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-24",
+   "downloads": 19,
+   "category": "Mod menus and trainers"
+  },
+  "pa-hub209--pengvin-korea-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 61,
+   "category": "Audio and radio"
+  },
+  "funnimonki--personalvehicle": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 47,
+   "category": "Vehicles and driving"
+  },
+  "therealdonjohn69--pilotkeys": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 86,
+   "category": "Vehicles and driving"
+  },
+  "egorich81o--poseidon": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 43,
+   "category": "Mod menus and trainers"
+  },
+  "pyroxgithuub--proxy-menu": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 69,
+   "category": "Mod menus and trainers"
+  },
+  "affifuddin-hazam--punisher-armor-vest": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 71,
+   "category": "Appearance and characters"
+  },
+  "oqualy--qualyexhaustboost": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 16,
+   "category": "Audio and radio"
+  },
+  "zbgc--real-miami-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-22",
+   "downloads": 12,
+   "category": "Audio and radio"
+  },
+  "buzzacar0--roda-de-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 49,
+   "category": "Audio and radio"
+  },
+  "skyjinxx--runanywhere": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 588,
+   "category": "Quality of life"
+  },
+  "kekelxd--rydeme-driver": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 98,
+   "category": "Vehicles and driving"
+  },
+  "arsenyyt908-byte--saltfront": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-25",
+   "downloads": 52,
+   "category": "Graphics and weather"
+  },
+  "xkaj40141--sandevistan-gta6": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 58,
+   "category": "Gameplay and scripts"
+  },
+  "ttolerantss--scooterfam": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-27",
+   "downloads": 18,
+   "category": "Gameplay and scripts"
+  },
+  "bunniejin-joker--shades-up": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 223,
+   "category": "Appearance and characters"
+  },
+  "embrayage--simple-cinematic-camera-mod": {
+   "stars": 0,
+   "forks": 1,
+   "pushed_at": "2026-12-13",
+   "updated_at": "2026-12-13",
+   "downloads": 70,
+   "category": "Graphics and weather"
+  },
+  "carcinodehyde--sit-anywhere-gta6-vise-script": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 140,
+   "category": "Quality of life"
+  },
+  "sifou1234-cloud--sitanywhere": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 146,
+   "category": "Gameplay and scripts"
+  },
+  "kukrihaha--slung-weapon": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 0,
+   "category": "Gameplay and scripts"
+  },
+  "eyedeuh--southpaw": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 254,
+   "category": "Gameplay and scripts"
+  },
+  "lobitomodz--spider-man-web-swing-mod": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 56,
+   "category": "Gameplay and scripts"
+  },
+  "jcdalord--tennis-anyone": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 41,
+   "category": "Gameplay and scripts"
+  },
+  "silivyienkoserguei-commits--thor-god-of-thunder-mod": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 16,
+   "category": "Gameplay and scripts"
+  },
+  "valenza-dev--tocai-gta6": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 126,
+   "category": "Audio and radio"
+  },
+  "s14t3r--tornado": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-20",
+   "updated_at": "2026-12-20",
+   "downloads": 29,
+   "category": "Graphics and weather"
+  },
+  "dutchxarms--tourniquet-script-gta6": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-18",
+   "updated_at": "2026-12-18",
+   "downloads": 12,
+   "category": "Gameplay and scripts"
+  },
+  "andizla--true-hulls": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 31,
+   "category": "Vehicles and driving"
+  },
+  "ztkedou--trunkmaster": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 47,
+   "category": "Vehicles and driving"
+  },
+  "naufalardh--tsunamihook": {
+   "stars": 0,
+   "forks": 1,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 122,
+   "category": "Graphics and weather"
+  },
+  "rasyiidwho--unannoyance-vi": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 32,
+   "category": "Quality of life"
+  },
+  "valenza-dev--valenza-store-gta6": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 34,
+   "category": "Appearance and characters"
+  },
+  "biscuitfr--valoria-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 70,
+   "category": "Audio and radio"
+  },
+  "seguundo--velocimetro-vice": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 262,
+   "category": "Vehicles and driving"
+  },
+  "jecknaguib-pixel--vi-radio-yandex-music": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 400,
+   "category": "Audio and radio"
+  },
+  "boynewbee--vi-album-radio": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-17",
+   "updated_at": "2026-12-17",
+   "downloads": 27,
+   "category": "Audio and radio"
+  },
+  "litchy88--vi-jukebox": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 26,
+   "category": "Audio and radio"
+  },
+  "litchy88--vi-ringtones": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 33,
+   "category": "Audio and radio"
+  },
+  "lamioisnew--vibay": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22",
+   "updated_at": "2026-12-18",
+   "downloads": 70,
+   "category": "Interface and HUD"
+  },
+  "mariuszm-pl--vice-spotify": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-12",
+   "updated_at": "2026-12-12",
+   "downloads": 124,
+   "category": "Audio and radio"
+  },
+  "ttolerantss--vicefixes": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 14,
+   "category": "Quality of life"
+  },
+  "claus-gs--vicefpv": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 15,
+   "category": "Vehicles and driving"
+  },
+  "surakshan08--vicemenu": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-16",
+   "updated_at": "2026-12-16",
+   "downloads": 80,
+   "category": "Mod menus and trainers"
+  },
+  "zdradakali--vicemetric": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-11",
+   "updated_at": "2026-12-11",
+   "downloads": 313,
+   "category": "Vehicles and driving"
+  },
+  "b0by1178--vicepresence": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 10,
+   "category": "Utilities and fixes"
+  },
+  "claus-gs--viceshift": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-20",
+   "downloads": 171,
+   "category": "Vehicles and driving"
+  },
+  "claus-gs--vicewheelie": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-25",
+   "updated_at": "2026-12-24",
+   "downloads": 293,
+   "category": "Vehicles and driving"
+  },
+  "81hp--virtual-garages": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 13,
+   "category": "Vehicles and driving"
+  },
+  "weedude12--vise-halfhp": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 53,
+   "category": "Gameplay and scripts"
+  },
+  "weedude12--vise-lethal": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 113,
+   "category": "Gameplay and scripts"
+  },
+  "garrisoneel--vise-manuals": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 249,
+   "category": "Vehicles and driving"
+  },
+  "5txdywk--vise-nemesis": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-21",
+   "updated_at": "2026-12-21",
+   "downloads": 137,
+   "category": "Gameplay and scripts"
+  },
+  "anirudhgupta109--vise-retainearphones": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-27",
+   "updated_at": "2026-12-27",
+   "downloads": 14,
+   "category": "Audio and radio"
+  },
+  "yuskay0--vk-music-gta-vi": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "downloads": 339,
+   "category": "Audio and radio"
+  },
+  "tomik520i--vodka-gta6-cz": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-15",
+   "updated_at": "2026-12-15",
+   "downloads": 222,
+   "category": "Localization and subtitles"
+  },
+  "o0vreine--vodka-gyro-aim": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-13",
+   "downloads": 194,
+   "category": "Utilities and fixes"
+  },
+  "bigbeardedman--vodka-no-yellow-tint": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-19",
+   "updated_at": "2026-12-19",
+   "downloads": 109,
+   "category": "Graphics and weather"
+  },
+  "kiwiongit--voptimize": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-24",
+   "updated_at": "2026-12-24",
+   "downloads": 1055,
+   "category": "Graphics and weather"
+  },
+  "yuskay0--wear-hat-mask-glasses-together-gta-vi": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "downloads": 216,
+   "category": "Appearance and characters"
+  },
+  "yamaer134--xbox-bluetooth-trigger-haptics": {
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "downloads": 7,
+   "category": "Audio and radio"
+  }
+ }
+}

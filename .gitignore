@@ -1,8 +1,10 @@
 # local GitHub API cache used by tools/build_catalog.py
 .cache/
 
-# working files from the initial discovery pass
+# working files from the initial discovery pass and local preview tests
 .discovery/
+.preview/
+.discover-dry.txt
 
 # Python
 __pycache__/
