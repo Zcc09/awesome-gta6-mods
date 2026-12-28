@@ -1,0 +1,3317 @@
+{
+ "version": 1,
+ "name": "Awesome GTA VI Mods",
+ "description": "Curated list of GitHub-hosted GTA VI PC mods, packaged as a Tequila Marketplace catalog.",
+ "mods": [
+  {
+   "repo": "0KZ00MER/Anything-Goes",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "1FalseMemory/Outfit-Bag",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "1World-Studios/1World-Dashboard",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "3150214587/gta6-traffic-plow",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "33noah3/nModMenu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "5TXdYWK/vise-nemesis",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "81hp/stash-keeper",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "81hp/virtual-garages",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "a-morenovalls/garage-wheel",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "a980430675-ai/GTA6-SodaRadio",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "AbstraktDrey/flying-cars-vi-vodka",
+   "category": "Vehicles and driving",
+   "requires": [
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "abyssalcurse/Patchbay",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "ACDevkit/Kerosene",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "adirectx/DualSenseAudio",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "admmurph/BikeStripper",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "admmurph/EnhancedCam",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "aFasfq/Borealis",
+   "category": "Graphics and weather",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "affifuddin-hazam/persistent-bodyguard",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "affifuddin-hazam/persistent-cars",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "affifuddin-hazam/punisher-armor-vest",
+   "category": "Appearance and characters",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Agnaren/agiis-euphoria",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Alexd13trich/gta6-mobile-safehouse-rv",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "alexguale0508/LARP-SpotifyRadio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "alixtron0/gta6-journey-mod",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "alonesch/ViceTrack",
+   "category": "Utilities and fixes",
+   "requires": []
+  },
+  {
+   "repo": "ALter-114514/MandysCharacterStudio",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "andizla/true-hulls",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "AngusBangus/angus-speedo",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "anirudhgupta109/vise-RetainEarphones",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "AnknLin/netease-cloudmusic-radio",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "ANobody-59/Storm-Chaser",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "AntiDajjal/m0-mod-menu",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "ApolloVulpez/QuicksilverVI",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ApolloVulpez/VIronMan",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "APOTHEKKER/GrandTheftMenu",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "arsenyyt908-byte/Saltfront",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "atatotata/kerosene-pedwar",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "atef1995/gta6-driving-overhaul",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "attala28/ANWindonesia",
+   "category": "Localization and subtitles",
+   "requires": []
+  },
+  {
+   "repo": "Audacity6L/Leonida-News",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "AzaelMew/nocrashcam",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "b0by1178/VicePresence",
+   "category": "Utilities and fixes",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "B1untman420/BluntMenu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "BattleOnTheRock/VINCO",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "benzobak83/GTA6Wheel",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "benzobak83/Yandaxi",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Bepsiii/VIStancer",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "berkeflz-real/barber-unlocked",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "BigBeardedMan/vodka-no-yellow-tint",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "bigdaddy-2142/GTA6-Plus-Trainer",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "bigFloofster/completionistVI",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "Biscuitfr/Valoria-Radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "OpenSix"
+   ]
+  },
+  {
+   "repo": "BJ-Hawk/RubbleRollback",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "BlackPaw21/Flamingo",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "bnoeu/DynamicFPS-VI",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "BOYNEWBEE/VI-Album-Radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "bradl3y21/leonida-registry",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Brody987/duomp",
+   "category": "Co-op and multiplayer",
+   "requires": []
+  },
+  {
+   "repo": "bunniejin-joker/shades-up",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Buzzacar0/buzzacaro-menu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "Buzzacar0/dia-d",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "Buzzacar0/infeccao",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "Buzzacar0/loucuras",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "Buzzacar0/roda-de-radio",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "bwcon/vice-hud-meters",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "C1yHAX/Leonida-Rebalance",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "c4k3ss/GTA-VI-Plate-Fix",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "c4k3ss/GTA-VI-Spotify-Radio",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "caltextbooks/gta6-golf-membership",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "carcinodehyde/sit-anywhere-gta6-VISE-script",
+   "category": "Quality of life",
+   "requires": []
+  },
+  {
+   "repo": "cazrl/held-throttle",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "CHampppppppp/gta6-driver-focus",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Chaneklaus/Mandys-ReLove",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "charleskleinman/OStimGTA",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "cheesebucks/DILIHAirControl",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Chrs2324/tidal-phone",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ChuangHoward902/gta6-enhanced-gore",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "cipriansimion2584-cmyk/gta6-ro",
+   "category": "Localization and subtitles",
+   "requires": []
+  },
+  {
+   "repo": "cizana9804/yt-playlist-radio-vodka",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Claud711/vise-context-controls",
+   "category": "Quality of life",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Claus-GS/ViceShift",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Claus-GS/ViceUnleashed",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Claus-GS/ViceWheelie",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "clock-worked/better-atms",
+   "category": "Quality of life",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "clock-worked/better-shopping",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Clovis500c/gta6-rich-presence",
+   "category": "Utilities and fixes",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "codeswooten/rocket-powered-motorcycle-glider",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "complimente/gta6-universalradio-vcable",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "corgan2222/pc-free-radio-fm",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "CrumbleCode/vice-wars",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "crxhvrd/simplecameraVI",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "d1ll3x3/Topper-Trainer",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "dalthran/fish-market-simple",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "DarthPotato/bumper-stickers",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "DarthPotato/more-outfits",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "DarthPotato/street-names",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "DarthPotato/two-car-garages",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "davidbelesp/GTA-VI-MenuFPSUnlocker",
+   "category": "Utilities and fixes",
+   "requires": []
+  },
+  {
+   "repo": "DaydreamStarRiver/GTA6-Endministrator-for-Jason",
+   "category": "Appearance and characters",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "dazacode/gta6-spotify-radio",
+   "category": "Audio and radio",
+   "requires": [
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "dazacode/phone-kit",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "dazacode/vi-menu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "decadencefromheaven/gta-vi-yandex-music-radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "decadencefromheaven/mudclub-radio-rdna",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "dekiller82/ViceHA",
+   "category": "Utilities and fixes",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Dev-gu/Riptide",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "diablo4466/SunsetX-Mod-Menu-GTA-6-PC",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "dimouch-design/Leonida-Map-Tracker",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "dimovitus/gta6-tiktok-mod",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "dliedke/gta6trainer",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "Dowflamingow/apple-music-radio-gta6",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "DracoZs/ViceX",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "dreddsy/GTA-6-Emotes",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "dreddsy/GTA-6-Webshooters",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "dsvipeer/zVipeers-Dynamic-Lighting-GTA6",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "dsvipeer/zVipeers-Emergency-Menu-GTA6",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "dtrack2/better-exhaust-flames",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "dumpsabfuck/gta6-lastfm",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "DustinRepo/GTAVI-Invisible-Boatmobile",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "dutchxarms/K9-VI",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "dutchxarms/Tourniquet-Script-GTA6",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "DVS-code/GTA6Lens",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "dydrmr/WaitYourTurn",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "edinhograno/DuskDial",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "eeoonf/ViceCarSleep",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Efeumut0/gta6-vice-trainer",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "egorich81O/Poseidon",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "Einsli1/GTA6-Race-Rewind",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Elinchi/GTA6-Ukrainizer-VISE",
+   "category": "Localization and subtitles",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Elw1ngL0ve/GTA6-Tifa",
+   "category": "Appearance and characters",
+   "requires": []
+  },
+  {
+   "repo": "Elw1ngL0ve/GTA6-Tifa-Voice",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "embrayage/Simple-Cinematic-Camera-Mod",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "embrayage/VI-Stance",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "emretascii/gta6-tr-yama",
+   "category": "Localization and subtitles",
+   "requires": []
+  },
+  {
+   "repo": "EraSoftware/TrueFastTravel",
+   "category": "Quality of life",
+   "requires": []
+  },
+  {
+   "repo": "etaif725/CineCam",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "evaildev/DriveHUD",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "Exanety/vice-menu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "extralifemike/gta6-discgolf",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "extralifemike/gta6-rent-mod",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "extralifemike/gta6-texture-swap",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "eyedeuh/Fight-Club-VI",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "eyedeuh/SELECTOR",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "eyedeuh/TAMED",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "eyyun/Cron",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "fbxx0/Protocol-Burnout",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "felizardoneto23-dev/ViceWaves-GTA6",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Feng-hua-A/VISF-VISE-Port-ZH-CN",
+   "category": "Localization and subtitles",
+   "requires": []
+  },
+  {
+   "repo": "ffbw67jz2c-oss/korrektirka",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "FnafguyBE/realistic-guns-by-back2back",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "foxking316/FoxRadio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Fritix8477/leonida-dispatch",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "FunniMonki/AnyShop",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "FunniMonki/CustomHorn",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "FunniMonki/PersonalVehicle",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "GabbyBoss/GTA6-Living-Vice-Mods",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "Galacticlink/Friendzone",
+   "category": "Co-op and multiplayer",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "garrisoneel/vise-manuals",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ge1sterfahrer/keypad-numpad",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Geovannisz/leonida-exchange",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "Ghosty224/Blackline-Private",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ghstace/ghst-trainer",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "githmagl/dear-diary",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Gooreek/VI-DualSense-Audio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "gorys4121/Larp-FFB-mod",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "GrandBirdWatch/enhanced-trucks",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "GreyTheImp/Garage-Lens",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "gta6-snow/gta-6-snow-mod",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "hah346/HitchRide",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "HailLucifer666/Vice-Restoration",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "hech765/GTA6-Local-Radio-Mod",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Hemmer-Zsy/kerosene-nude-plus",
+   "category": "Appearance and characters",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "HUAXIANs/Americas-PC-Menu",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "HukeGIT/ViceWide",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "IamN4m3l3ss/Skyline-Menu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "iDannyMZ/SuperGTA",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "IkBrian/VI-CopBlips",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "IkBrian/VI-Presence",
+   "category": "Utilities and fixes",
+   "requires": []
+  },
+  {
+   "repo": "IkBrian/VI-SeaLevel",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "IkBrian/VI-Trainer",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "iMex6K/ExtendedShops",
+   "category": "Appearance and characters",
+   "requires": []
+  },
+  {
+   "repo": "iMex6K/FlyingCarsGTAVI",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "imkyku/gta-vi-soundcloud-radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "inerthel-agi/gtavi-discord-rpc",
+   "category": "Utilities and fixes",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "inerthel-agi/no-flying-altitude-restrictions",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "isolyrc/Octane",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "ItsMK1/florinida-fr",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "ItsOutlawzs/That-RV-Life",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "ItsReaperGirl/ProneRestored-VI",
+   "category": "Quality of life",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "itzdaimy/Veyron",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "jackonick/redline-menu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "jannes-31/vodka-bink-fix",
+   "category": "Utilities and fixes",
+   "requires": []
+  },
+  {
+   "repo": "jayem1427/pool-plus",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "JCdaLord/crash-for-cash",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "JCdaLord/tennis-anyone",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "jecknaguib-pixel/vi-radio-yandex-music",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "JGtm/Sundial",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "JhonCondor/RadioSubtitles",
+   "category": "Localization and subtitles",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "jinxlover/gta-vi-phone-camera",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "jnsdias/smart-trunk",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Johan0o0/GTA-VI-Deezer-Radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "JoJohanse/insideFM-local-zh",
+   "category": "Localization and subtitles",
+   "requires": [
+    "Veyra"
+   ]
+  },
+  {
+   "repo": "JoJohanse/mandy-total-replace",
+   "category": "Appearance and characters",
+   "requires": []
+  },
+  {
+   "repo": "jokinclown1/gta6-vr-mod",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "Jose76Tron/larp-gore-limit",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "Jose76Tron/larp-ue-unlock",
+   "category": "Utilities and fixes",
+   "requires": []
+  },
+  {
+   "repo": "k1447266100-alt/GtaSub-Native",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Veyra"
+   ]
+  },
+  {
+   "repo": "kadiratesdev/gta6-companion-pets",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "kAly-59/auto-jacket-restore",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "kaueyago/Kaue-Modz-Menu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Keel62155/VIctoryTrainer",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "keiranross/HelpMe",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "keiranross/lightbar",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "keiranross/nofilter",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "keiranross/Ofhorse",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "keiranross/SorryOfficer",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "kekelxd/rydeme-driver",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "KentaroEc/leonida-armor-co",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Kertadz/Carbon-VI",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "kGierek/dynamic-weather-seasons",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "kGierek/enhanced-triggers",
+   "category": "Utilities and fixes",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "kGierek/fire-rate-fix",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "KillianG/gta6-cheat-menu",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "KingofKFCJamal/CodeTap-GTA6",
+   "category": "Quality of life",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "KingofKFCJamal/Dead-Line-GTA6",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "KingofKFCJamal/Fight-Club-GTA6",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "KingofKFCJamal/Modesty-GTA6",
+   "category": "Appearance and characters",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "KingofKFCJamal/Rampages-GTA6",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "KingofKFCJamal/Vehicle-Missions-GTA6",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "kipavy/gta6-wheel",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "kirKotov/gta-vi-yandex-radio",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "KiwiOnGit/VOptimize",
+   "category": "Graphics and weather",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "korpsicle/real-garages-vi",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "Kronik19/radio-subs",
+   "category": "Localization and subtitles",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "KronosQC21/Kronos-True-Traffic",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "kunaiss/GTA-6-Custom-Radio-Station",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "LajlaCode/gta6-spotify-radio",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "lamioIsNew/ViBay",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "larrys-systems/AVIator",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Lavagnou/vicecity-uncrashed-bridge-mod",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "leaveret/leaverets-qol",
+   "category": "Quality of life",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Lechefdev/chiev-vi",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "lehenanfsteven-byte/cops-control-overhaul",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "lethaltoast/FruitBowl",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "lethaltoast/vcOS",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "LimPack1/Spotify-app-mod-GTVI",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "LioK251/GTA6Mods",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Litchy88/VI-Jukebox",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Litchy88/VI-Ringtones",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "lobitomodz/spider-man-web-swing-mod",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "lolelgta/vice-life",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Lorkydey/MangoMenu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "LoronsoDev/gta6-vise-mods",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "LPDFRMOD/LPDFR",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "Lqpv/ManualVI",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "majiclama97531-creator/clerk-shop",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Makedonskiyy/Spofy",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "Manifestival18/final-chapter-mc",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Manixpcshot/radio-iran-fm",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Marayco/GTA6-Director",
+   "category": "Utilities and fixes",
+   "requires": []
+  },
+  {
+   "repo": "marcuslennander-svg/larp-gta6-coop",
+   "category": "Co-op and multiplayer",
+   "requires": []
+  },
+  {
+   "repo": "MariuszM-PL/Vice-Spotify",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "MART1NVNNNN/MTVI",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "maruyamajin/wheel-bridge",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "MasLCH957/GTA6-Custom-Radio-Station-zh-CN",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Mbappinho/gta6-cop-scanner-subtitles",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Megavigore33/CarSlots",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "MenfaMAN/auxvi",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "meowyami/SpiderVI",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "MERCYisHERE/VITrainer",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "mexht/dualsense-input-mod",
+   "category": "Interface and HUD",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "mexht/first-person-mod",
+   "category": "Quality of life",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "michaelpopi1/GTA-VI-Rich-Presence",
+   "category": "Utilities and fixes",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Mickstad/sandbox-mode",
+   "category": "Utilities and fixes",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "mirrox1337/pulse-dash",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "mkslzk/gta6-real-car-names",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "mladikipe/Covenant-GTA6Radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "modders-world/Gta-6-cloth-swap-mod",
+   "category": "Appearance and characters",
+   "requires": []
+  },
+  {
+   "repo": "Modmee/modmee-character-editor",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Modmee/modmee-director",
+   "category": "Utilities and fixes",
+   "requires": []
+  },
+  {
+   "repo": "motixo/gta6-persian-subtitles",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "mpegavi/HearClear",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "MUSIC-MINUO/GTA6-MinuoRadio",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "my-savior/Better-Radio-Releases",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "naufalardh/apocalypsehook",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "naufalardh/tsunamihook",
+   "category": "Graphics and weather",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "NaveeleaL/VItamins",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "neocromicon/BetterMoneyTransfer",
+   "category": "Quality of life",
+   "requires": []
+  },
+  {
+   "repo": "netscaper-74/DriveView",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "nffctov-oss/GTA-VI-custom-radio-deck",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "nilanshpratapanand/gta-vi-flashlight",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "Nitrous-0xide/gta6-larp-trainer",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "noburuboer/gta6-honor-editor",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "noburuboer/gta6-no-honor",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "noburuboer/gta6-no-relationship",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "noburuboer/gta6-relationship-editor",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "noclipfpv/noclip-fpv-drone",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "nocturnalworship5-glitch/gta6-adaptive-fps-guardian",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "nocturnalworship5-glitch/gta6-autopilot-chauffeur",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "nocturnalworship5-glitch/gta6-golden-hour-director",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "NoseeMods/nosee-flash-to-pass",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "NoseeMods/nosee-ink",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "NoseeMods/nosee-mod-menu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "nvianin/GTA-VI-Minimap-Speedometer",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "nvianin/GTA-VI-Radio-Volume",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "nvianin/GTA-VI-YouTube-Music-Radio",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "o0vreine/vodka-gyro-aim",
+   "category": "Utilities and fixes",
+   "requires": []
+  },
+  {
+   "repo": "oakboat/gta6master",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "okone1995/ImpulseTriggersVI",
+   "category": "Utilities and fixes",
+   "requires": []
+  },
+  {
+   "repo": "OptiJuegos/OptiSIX",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "oQualy/QualyExhaustBoost",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ori1202/Gang-Territories",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "outcome/VI-Ultrawide",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "Pa-hub209/pengvin-korea-radio",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "Parkeriscoo/RemoveStore",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "Patasnijak/fish-basket",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "pdkomito/bitvice-gta6",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "pdkomito/hud-manager-gta6",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "PeagaG/gta6-coop-mod",
+   "category": "Co-op and multiplayer",
+   "requires": []
+  },
+  {
+   "repo": "penicius-code/gta6-helmet-key",
+   "category": "Quality of life",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Peron4TheWin/SideMissionMarkers",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "peva3/enrage-vi",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "PEVsufferer/VImenu",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "PhialsBasement/vi-interiors",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "pictoe/vice-living",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Piixell/Palmshift",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "PoiSoNsosal/gta6-checklist",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "Politohh/gta6-real-vehicles-pack",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook",
+    "Kerosene",
+    "OpenSix"
+   ]
+  },
+  {
+   "repo": "PorlocK-BR/More-Save-Slots",
+   "category": "Quality of life",
+   "requires": []
+  },
+  {
+   "repo": "PPDzero-QA/IncreasedStashBagSize-VISE",
+   "category": "Quality of life",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Premium-Slice/FartNPoop",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "PrometheusOW/FairWitness",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "PureDark/PD-GTA6VR",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "pwndr/VODKA-Radio-Mod",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "PyromancerFlange/gta-6-mod-menu",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "PyroXGitHuub/Proxy-Menu",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "qb9c/Grand-Theft-Auto-VI-x-Half-Life-2",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "qub3d2/gta6-radio-wheel",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Rakanrkk/LeonidaSub",
+   "category": "Localization and subtitles",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Veyra"
+   ]
+  },
+  {
+   "repo": "Raxu14/palmline",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "RazerCodes/WardrobeFreedom",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "rdj415/LeonidaTools",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "RealDCLN/glideline",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "realdegrees/GrooveAnywhere",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "realdegrees/KeepHeadphones",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "realdegrees/VolumeTiers",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Relys/GTAMOZA-VI",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Reznov-Swing/GTA6--",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "rileyadams05/GTA-VI-Trainer",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "robin00795/gta6-real-car-logos",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "robin00795/gta6-volumetric-drift-smoke",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "robin00795/gta6-welcome-to-miami",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "Rxdey/radio-subtitles-mod",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook",
+    "Veyra"
+   ]
+  },
+  {
+   "repo": "s14t3r/Magneto",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "s14t3r/Tornado",
+   "category": "Graphics and weather",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "S3RAPH-1M/OpenVault",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "sadvoq/maresia",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "saif8697/DopeMOD",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Salutatorian/our-radio",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "sebastttt/CarControls",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "sebastttt/FlightControls",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "sebastttt/NoVehicleAutoCenter",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "sebastttt/NoVignette",
+   "category": "Graphics and weather",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "seguundo/velocimetro-vice",
+   "category": "Vehicles and driving",
+   "requires": [
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Senescento/VI-DamageReceivedModifier",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "Senooy/Vice64",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "SH1V3R718/EveryoneHatesYou",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "shapowed/GTA-6-Car-Copy",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "shapowed/GTA-6-kerosene-clutch-weapon-fix",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "shiido-dev/g29-vice",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "ShikoMT/OwnWave",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Shoyo99/HeliInvertYAxis",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "SIEMIPIER/Bank-Heist-Mod",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "sifou1234-CLOUD/headlightFlsh",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "sifou1234-CLOUD/SitAnywhere",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "SirReborn/leonida-outfitters",
+   "category": "Appearance and characters",
+   "requires": []
+  },
+  {
+   "repo": "SixEyedVixen/TheBigRadVIo-Mod",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "sjaaksola/DriveHelper",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "sjackp/brians-boatworks-marina",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "sjackp/glove-compartment",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "sjackp/Home-Sweet-Home",
+   "category": "Quality of life",
+   "requires": []
+  },
+  {
+   "repo": "sjackp/Too-Much-Baggage",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "skicarver522/VI-Emotes",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "SkyJinXX/RunAnywhere",
+   "category": "Quality of life",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "SlopCityMods/RadioImporterVI",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "sn7d/Cookie-Trainer",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Sokmony123/GTA6-KhmerSub-Mod-by-MonyX",
+   "category": "Localization and subtitles",
+   "requires": []
+  },
+  {
+   "repo": "spermobak-dev/ViceBox",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "srkoliveira/car-transport",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "ssyst3mfr/leonida-undead",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "ssyst3mfr/leonida-voices",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "ssyst3mfr/lucia-morph",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Sumo1433/SumoNoir-Achievements",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "Sumo1433/vice-harbor-butcher",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "SuperReshui/LeonidaInteractiveMap",
+   "category": "Interface and HUD",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "surakshan08/ViceMenu",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "Suxto/ForzaSpeedoVI",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "Sylvester404/VICEHUSTLING",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "t12lve/Kiffeurs",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "t12lve/ShutterSix",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "tadikwa/twinport",
+   "category": "Co-op and multiplayer",
+   "requires": [
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "tarsus-novictus/gta6-ukrainian-localization",
+   "category": "Localization and subtitles",
+   "requires": []
+  },
+  {
+   "repo": "TechSamsa/Skullmask-gta6",
+   "category": "Appearance and characters",
+   "requires": []
+  },
+  {
+   "repo": "Teej622/Drive-Wheel-Support",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Tetn5/GTA6-Arabic",
+   "category": "Localization and subtitles",
+   "requires": []
+  },
+  {
+   "repo": "TheLinuxChoiceee/MenyooVI",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "THEO1761/gta6-custom-radio",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "TheRealDonJohn69/Aurelia-Sky-Casino",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "TheRealDonJohn69/PilotKeys",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "ThiagoTodeschini/radio-swap-vi",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "thyaguster/gta-vi-controller-icons-mod",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "TjGai/GTA-VI-FaKeU-TV",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "Tokochev23/engine-n-drivetrain-swaps",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Tokochev23/realistic-trunks",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "tomik520i/vodka-gta6-cz",
+   "category": "Localization and subtitles",
+   "requires": []
+  },
+  {
+   "repo": "tomk134/vodka-reflex2-framewarp-public",
+   "category": "Graphics and weather",
+   "requires": []
+  },
+  {
+   "repo": "Trauma-Mama/clean-shaven-jason",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "trevaun23/ViceNET",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "trustxix/gta6-mod-worldsmith",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "ttolerantss/ScooterFam",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "ttolerantss/ViceEditor",
+   "category": "Interface and HUD",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "ttolerantss/ViceFixes",
+   "category": "Quality of life",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "TUE-HOT/gta6-arms-dealer-mod",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "tunczzz/leonida-menu-pc",
+   "category": "Mod menus and trainers",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "tunersix/gta6-web-powers",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "tv7/DeepPockets",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "UnimpressivelyRural/VI-OpenWorld-Radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "UpitoYT/extreme-weather",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "utachiwana/gta6-honest-races",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "utachiwana/gta6-load-where-saved",
+   "category": "Quality of life",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "utachiwana/gta6-nearby-secrets",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "uWaazy/GTAVI-Achievement-Notifier",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "V-de-Vito/Vice-Bundle",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "v3ry/taxi-leonida",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Valenza-dev/painel-do-carro-gta6",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Valenza-dev/tocai-gta6",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Valenza-dev/valenza-store-gta6",
+   "category": "Appearance and characters",
+   "requires": []
+  },
+  {
+   "repo": "VantageXV/glass-car-screen",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Vausito/extended-trunk-outfits",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Vausito/mirror-styles",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Vausito/more-saved-outfits-and-rename",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Vausito/persistent-makeup",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "VertexDev190/dexter",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "vicdum/gta-6-turkce-yama",
+   "category": "Localization and subtitles",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "VideoStarVox/gtavi-netease-radio",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "vinioliveiras/gta6-spotify-radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "VISF-build/VISF",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "Voidlax/Mandom",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "Vorobey1234/gta-6-music-for-every-app",
+   "category": "Audio and radio",
+   "requires": []
+  },
+  {
+   "repo": "vyksav/4PlayersCoop",
+   "category": "Co-op and multiplayer",
+   "requires": [
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "weedude12/vise-halfhp",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "weedude12/vise-lethal",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "weedude12/vodka-carpacks",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "Wennyxxx/ViceFi",
+   "category": "Interface and HUD",
+   "requires": []
+  },
+  {
+   "repo": "weskerhelper/pear-music-radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "WhyGamesStudio/WhyRadio-GTA-VI",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Wilnox23/Tenet-VI",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook",
+    "Kerosene",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "WinterMeat/OverkillVI",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "wqwda44/WorkshopVI-Trainer",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "wrenward/RPCC",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "wShimp/Perpetuity",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "wuruoye/GTA6-Mods",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "XAndromedaXR/leonida-viva",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook",
+    "ScriptHookVI"
+   ]
+  },
+  {
+   "repo": "xkaj40141/Sandevistan-GTA6",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "YeokiNoewChi/larp-bot",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "YeokiNoewChi/vault-sticky-bombs",
+   "category": "Gameplay and scripts",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "yixiaowang-laobo/netease-radio-mod",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Yuskay0/Keep-Hat-And-Glasses-GTA-VI",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Yuskay0/VK-Music-GTA-VI",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "Yuskay0/Wear-Hat-Mask-Glasses-Together-GTA-VI",
+   "category": "Appearance and characters",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "YvHua-debug/gtavi-netease-radio-vodka",
+   "category": "Audio and radio",
+   "requires": [
+    "ViceHook",
+    "Kerosene"
+   ]
+  },
+  {
+   "repo": "ywsav/leonida-air",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "ywsav/redline-suite",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ywsav/twelve-oclock",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "zap1056539/Codigo-Leonida-6.2.1-Estable",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "ZazaTsar/the-contractor",
+   "category": "Gameplay and scripts",
+   "requires": []
+  },
+  {
+   "repo": "ZBGC/Black-White-Menu",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "ZBGC/Real-Apps-VI",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ZBGC/Real-Brands-VI",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ZBGC/Real-Florida-Overhaul",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "ZBGC/Real-iPhone",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ZBGC/Real-Miami-Radio",
+   "category": "Audio and radio",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ZBGC/Real-Miami-Signage",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE",
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "ZBGC/Real-South-Florida",
+   "category": "Graphics and weather",
+   "requires": [
+    "VISE"
+   ]
+  },
+  {
+   "repo": "ZdradaKali/ViceMetric",
+   "category": "Vehicles and driving",
+   "requires": [
+    "ViceHook"
+   ]
+  },
+  {
+   "repo": "Zelbrad/VIda-R34",
+   "category": "Vehicles and driving",
+   "requires": []
+  },
+  {
+   "repo": "zhui-zi/GTA6Trainer",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "Zichun18-fk/gta-native-subs",
+   "category": "Localization and subtitles",
+   "requires": [
+    "Veyra"
+   ]
+  },
+  {
+   "repo": "zPorto/cpVICE",
+   "category": "Mod menus and trainers",
+   "requires": []
+  },
+  {
+   "repo": "ztkedou/TrunkMaster",
+   "category": "Vehicles and driving",
+   "requires": [
+    "VISE",
+    "Kerosene"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+# local GitHub API cache used by tools/build_catalog.py
+.cache/
+
+# working files from the initial discovery pass
+.discovery/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
