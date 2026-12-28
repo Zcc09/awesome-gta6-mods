@@ -41,38 +41,38 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 
 | # | Mod | Category | GitHub stars | Downloads | Version |
 |--:|---|---|--:|--:|---|
-| 1 | [Kerosene](https://github.com/ACDevkit/Kerosene) | Mod menus and trainers | 1,097 | 746,277 | 0.15.0-alpha |
-| 2 | [VI-Emotes](https://github.com/skicarver522/VI-Emotes) | Gameplay and scripts | 370 | 38,042 | 2.0.1 |
-| 3 | [Modmee Character Editor](https://github.com/Modmee/modmee-character-editor) | Appearance and characters | 285 | 87,473 | 0.43.6 |
-| 4 | [4PlayersCoop](https://github.com/vyksav/4PlayersCoop) | Co-op and multiplayer | 196 | 17,681 | 2.1.0 |
-| 5 | [GTA-6-Custom-Radio-Station](https://github.com/kunaiss/GTA-6-Custom-Radio-Station) | Audio and radio | 164 | 133,194 | 2.0.4 |
-| 6 | [Perpetuity](https://github.com/wShimp/Perpetuity) | Gameplay and scripts | 161 | 6,275 | 0.5.16-alpha |
-| 7 | [GrandTheftMenu](https://github.com/APOTHEKKER/GrandTheftMenu) | Mod menus and trainers | 152 | 37,254 | 1.0.1 |
-| 8 | [GTA6 Real Car Logos](https://github.com/robin00795/gta6-real-car-logos) | Vehicles and driving | 126 | 35,017 | 2.2 |
-| 9 | [GTA6 Real Vehicles Pack](https://github.com/Politohh/gta6-real-vehicles-pack) | Vehicles and driving | 96 | 69,024 | 1.0.0-wip |
-| 10 | [GTA6 Tr Yama](https://github.com/emretascii/gta6-tr-yama) | Localization and subtitles | 90 | 36,351 | 1.0.3 |
+| 1 | [Kerosene](https://github.com/ACDevkit/Kerosene) | Mod menus and trainers | 1,098 | 747,209 | 0.15.0-alpha |
+| 2 | [VI-Emotes](https://github.com/skicarver522/VI-Emotes) | Gameplay and scripts | 370 | 38,122 | 2.0.1 |
+| 3 | [Modmee Character Editor](https://github.com/Modmee/modmee-character-editor) | Appearance and characters | 286 | 127,213 | 0.43.6 |
+| 4 | [4PlayersCoop](https://github.com/vyksav/4PlayersCoop) | Co-op and multiplayer | 196 | 17,701 | 2.1.0 |
+| 5 | [GTA-6-Custom-Radio-Station](https://github.com/kunaiss/GTA-6-Custom-Radio-Station) | Audio and radio | 165 | 133,345 | 2.0.4 |
+| 6 | [Perpetuity](https://github.com/wShimp/Perpetuity) | Gameplay and scripts | 161 | 6,290 | 0.5.16-alpha |
+| 7 | [GrandTheftMenu](https://github.com/APOTHEKKER/GrandTheftMenu) | Mod menus and trainers | 154 | 37,352 | 1.0.1 |
+| 8 | [GTA6 Real Car Logos](https://github.com/robin00795/gta6-real-car-logos) | Vehicles and driving | 126 | 35,152 | 2.2 |
+| 9 | [GTA6 Real Vehicles Pack](https://github.com/Politohh/gta6-real-vehicles-pack) | Vehicles and driving | 97 | 69,500 | 1.0.0-wip |
+| 10 | [GTA6 Tr Yama](https://github.com/emretascii/gta6-tr-yama) | Localization and subtitles | 89 | 36,386 | 1.0.3 |
 | 11 | [VODKA Reflex2 Framewarp Public](https://github.com/tomk134/vodka-reflex2-framewarp-public) | Graphics and weather | 89 | 9,352 | 0.7.0-fw5 |
-| 12 | [Nofilter](https://github.com/keiranross/nofilter) | Graphics and weather | 79 | 5,545 | 1.2.0 |
-| 13 | [ViceNET](https://github.com/trevaun23/ViceNET) | Gameplay and scripts | 74 | 7,402 | 2.3.2 |
-| 14 | [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) | Appearance and characters | 72 | 16,055 | 2.3.4-beta1 |
-| 15 | [ExtendedShops](https://github.com/iMex6K/ExtendedShops) | Appearance and characters | 71 | 24,949 | 1.3.4 |
-| 16 | [GTA6 Master](https://github.com/oakboat/gta6master) | Mod menus and trainers | 70 | 11,632 | 2026-11-30 |
-| 17 | [GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) | Audio and radio | 67 | 98,494 | 0.4.0-rc.1 |
-| 18 | [SumoNoir-Achievements](https://github.com/Sumo1433/SumoNoir-Achievements) | Interface and HUD | 66 | 52,410 | 3.2.1 |
-| 19 | [Chiev VI](https://github.com/Lechefdev/chiev-vi) | Mod menus and trainers | 64 | 7,197 | 0.7.6 |
-| 20 | [Leonida-Map-Tracker](https://github.com/dimouch-design/Leonida-Map-Tracker) | Interface and HUD | 63 | 18,768 | 1.47 |
-| 21 | [M0 Mod Menu](https://github.com/AntiDajjal/m0-mod-menu) | Mod menus and trainers | 63 | 56,248 | 3.1.0 |
-| 22 | [LARP-SpotifyRadio](https://github.com/alexguale0508/LARP-SpotifyRadio) | Audio and radio | 61 | 6,692 | 2.0.1 |
-| 23 | [VI-Ultrawide](https://github.com/outcome/VI-Ultrawide) | Graphics and weather | 60 | 32,968 | 0.1.11 |
-| 24 | [VICEHUSTLING](https://github.com/Sylvester404/VICEHUSTLING) | Gameplay and scripts | 59 | 12,553 | 1.7.1 |
-| 25 | [OStimGTA](https://github.com/charleskleinman/OStimGTA) | Gameplay and scripts | 50 | 34,696 | 5.7.0.5 |
+| 12 | [Nofilter](https://github.com/keiranross/nofilter) | Graphics and weather | 79 | 5,552 | 1.2.0 |
+| 13 | [ViceNET](https://github.com/trevaun23/ViceNET) | Gameplay and scripts | 74 | 7,409 | 2.3.2 |
+| 14 | [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) | Appearance and characters | 73 | 16,107 | 2.3.4-beta1 |
+| 15 | [ExtendedShops](https://github.com/iMex6K/ExtendedShops) | Appearance and characters | 71 | 25,030 | 1.3.4 |
+| 16 | [GTA6 Master](https://github.com/oakboat/gta6master) | Mod menus and trainers | 70 | 11,637 | 2026-11-30 |
+| 17 | [GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) | Audio and radio | 68 | 98,692 | 0.4.0-rc.1 |
+| 18 | [SumoNoir-Achievements](https://github.com/Sumo1433/SumoNoir-Achievements) | Interface and HUD | 66 | 52,489 | 3.2.1 |
+| 19 | [Chiev VI](https://github.com/Lechefdev/chiev-vi) | Mod menus and trainers | 64 | 7,198 | 0.7.6 |
+| 20 | [Leonida-Map-Tracker](https://github.com/dimouch-design/Leonida-Map-Tracker) | Interface and HUD | 63 | 18,828 | 1.47 |
+| 21 | [M0 Mod Menu](https://github.com/AntiDajjal/m0-mod-menu) | Mod menus and trainers | 63 | 56,286 | 3.1.0 |
+| 22 | [LARP-SpotifyRadio](https://github.com/alexguale0508/LARP-SpotifyRadio) | Audio and radio | 61 | 6,693 | 2.0.1 |
+| 23 | [VI-Ultrawide](https://github.com/outcome/VI-Ultrawide) | Graphics and weather | 60 | 32,969 | 0.1.11 |
+| 24 | [VICEHUSTLING](https://github.com/Sylvester404/VICEHUSTLING) | Gameplay and scripts | 59 | 12,573 | 1.7.1 |
+| 25 | [OStimGTA](https://github.com/charleskleinman/OStimGTA) | Gameplay and scripts | 50 | 35,012 | 5.7.0.6 |
 
 ---
 
 ## Mod menus and trainers
 
-- [Kerosene](https://github.com/ACDevkit/Kerosene) — Free, open-source mod menu and trainer for GTA VI story mode, built on ViceHook <sub>v0.15.0-alpha · ★ 1097 · needs ViceHook, ScriptHookVI</sub>
-- [GrandTheftMenu](https://github.com/APOTHEKKER/GrandTheftMenu) — 🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT - for PS5 & PC (XBOX)! — [386+ FEATURES!] <sub>v1.0.1 · ★ 152</sub>
+- [Kerosene](https://github.com/ACDevkit/Kerosene) — Free, open-source mod menu and trainer for GTA VI story mode, built on ViceHook <sub>v0.15.0-alpha · ★ 1098 · needs ViceHook, ScriptHookVI</sub>
+- [GrandTheftMenu](https://github.com/APOTHEKKER/GrandTheftMenu) — 🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT - for PS5 & PC (XBOX)! — [386+ FEATURES!] <sub>v1.0.1 · ★ 154</sub>
 - [GTA6 Master](https://github.com/oakboat/gta6master) — Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports VIctory with Scarlett 1.0.2.1. <sub>v2026-11-30 · ★ 70</sub>
 - [Chiev VI](https://github.com/Lechefdev/chiev-vi) — Open-source story-mode trainer for ScriptHook VI: vehicle spawner, weapons, outfits, teleport, no-clip. Menu in 6 languages. GPL-3.0. <sub>v0.7.6 · ★ 64</sub>
 - [M0 Mod Menu](https://github.com/AntiDajjal/m0-mod-menu) — M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & AMDNR… <sub>v3.1.0 · ★ 63</sub>
@@ -136,7 +136,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [Perpetuity](https://github.com/wShimp/Perpetuity) — Perpetuity 0.5.9 Alpha for GTA VI Story Mode. Persistent rivals, 38 capturable bases, gang raids, crew management and 50 John Dog contracts. <sub>v0.5.16-alpha · ★ 161</sub>
 - [ViceNET](https://github.com/trevaun23/ViceNET) — NPCs in GTA that talk, remember, react and act. <sub>v2.3.2 · ★ 74 · needs VISE, ViceHook</sub>
 - [VICEHUSTLING](https://github.com/Sylvester404/VICEHUSTLING) — VICEHUSTLING turns GTA VI into a full street dealing career. Buy from the Plug, take orders by text and meet customers at drop-offs. Cook crack and meth, grow weed, run… <sub>v1.7.1 · ★ 59</sub>
-- [OStimGTA](https://github.com/charleskleinman/OStimGTA) — Multi-actor synchronized skeleton animation & pose framework for GTA VI (VODKA / ViceHook) <sub>v5.7.0.5 · ★ 50 · needs VISE, ViceHook, Kerosene</sub>
+- [OStimGTA](https://github.com/charleskleinman/OStimGTA) — Multi-actor synchronized skeleton animation & pose framework for GTA VI (VODKA / ViceHook) <sub>v5.7.0.6 · ★ 50 · needs VISE, ViceHook, Kerosene</sub>
 - [GTA6 Rent Mod](https://github.com/extralifemike/gta6-rent-mod) — GTA VI story mode: buy shops and houses, collect rent (VISE script) <sub>v1.0 · ★ 48 · needs VISE</sub>
 - [Fight-Club-VI](https://github.com/eyedeuh/Fight-Club-VI) — Underground fight clubs for GTA VI. Three venues, nightly fight cards, a crowd, a title belt & seasons. No menus. <sub>v0.6.0-beta · ★ 47 · needs VISE, ViceHook, Kerosene</sub>
 - [GTA-6-Webshooters](https://github.com/dreddsy/GTA-6-Webshooters) — spider-man webshooters mod for gta 6. <sub>v1.0.5 · ★ 46</sub>
@@ -149,10 +149,10 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [HelpMe](https://github.com/keiranross/HelpMe) — Call 911 from the phone in GTA VI: police, fire or an ambulance come to you and deal with what's going on. A Luau script for VISE. <sub>v1.1.0 · ★ 23 · needs VISE</sub>
 - [Leonida Undead](https://github.com/ssyst3mfr/leonida-undead) — Zombie wave mode for GTA VI story mode — rounds, shop, 3D mystery box, power-ups. Mode zombie pour GTA VI. <sub>v1.8.0 · ★ 23 · needs ViceHook</sub>
 - [Real Garages VI](https://github.com/korpsicle/real-garages-vi) — Expanded garages for GTA VI, run in game by Sunshine Storage & Registry. Form a company with a lawyer, buy lots from a phone app, register your vehicles there, and they… <sub>v0.23.0 · ★ 21</sub>
+- [VIronMan](https://github.com/ApolloVulpez/VIronMan) — Iron Man suit for GTA VI 1.0.2.1. <sub>v0.2.2 · ★ 21 · needs VISE</sub>
 - [GTA-6-Emotes](https://github.com/dreddsy/GTA-6-Emotes) — emote wheel mod for gta 6 compatible with any launchers support that support Vise/Vicehook <sub>v1.1.0 · ★ 20 · needs VISE</sub>
 - [GTA6 No Honor](https://github.com/noburuboer/gta6-no-honor) — No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup. <sub>v1.1.1 · ★ 19 · needs VISE</sub>
-- [VIronMan](https://github.com/ApolloVulpez/VIronMan) — Iron Man suit for GTA VI 1.0.2.1. <sub>v0.2.2 · ★ 19 · needs VISE</sub>
-- [SuperGTA](https://github.com/iDannyMZ/SuperGTA) — SuperGTA by DannyMZ: a single-player superhero mod for GTA VI (VISE). Support: ko-fi.com/dannymz <sub>v1.2.13 · ★ 17 · needs VISE, ViceHook</sub>
+- [SuperGTA](https://github.com/iDannyMZ/SuperGTA) — SuperGTA by DannyMZ: a single-player superhero mod for GTA VI (VISE). Support: ko-fi.com/dannymz <sub>v1.2.13 · ★ 18 · needs VISE, ViceHook</sub>
 - [Taxi Leonida](https://github.com/v3ry/taxi-leonida) — Story-mode taxi missions for GTA VI, powered by VISE <sub>v1.9.0 · ★ 15 · needs VISE</sub>
 - [SorryOfficer](https://github.com/keiranross/SorryOfficer) — Police in GTA VI pull you over for speeding and running red lights. A Luau script for VISE. <sub>v1.3.1 · ★ 14 · needs VISE</sub>
 - [Dear Diary](https://github.com/githmagl/dear-diary) — GTA VI mod: Rockstar's hidden mission replay switched back on, with checkpoints. Save mid-mission and resume. Kerosene and PengVIn. <sub>v3.8.2 · ★ 13 · needs ViceHook, Kerosene</sub>
@@ -192,7 +192,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [RPCC](https://github.com/wrenward/RPCC) — Realism Persistence and Cohesion Compilation (RPCC) — modular GTA VI offline story-mode gameplay experiments for VISE. <sub>vrpcc-2026.12.22-preview · ★ 3 · needs VISE</sub>
 - [Surfnida](https://github.com/xuzxultue/Surfnida) — Real surfing for GTA VI on PC: big breaking waves, real riding and tricks. Free single player mod for VISE. Beta. <sub>v0.84 · ★ 3 · needs VISE</sub>
 - [VISF](https://github.com/VISF-build/VISF) — Install VISF (VI Sex Framework) - WIP native paired-animation & intimacy framework for GTA 6 on LarpCity (LARP) <sub>vVISF · ★ 3</sub>
-- [VItamins](https://github.com/NaveeleaL/VItamins) — Small mods for GTA VI story mode <sub>vmerge-da-bags-v1.1.0 · ★ 3 · needs VISE, ViceHook</sub>
+- [VItamins](https://github.com/NaveeleaL/VItamins) — Small mods for GTA VI story mode <sub>vrunning-on-fumes-v1.0.3 · ★ 3 · needs VISE, ViceHook</sub>
 - [GTA6 Companion Pets](https://github.com/kadiratesdev/gta6-companion-pets) — Chop-style dog & cat companion mod for GTA VI PC builds (VISE / Luau): commands, feeding, attack targets. TR/EN. <sub>v1.0.4 · ★ 2 · needs VISE</sub>
 - [GTA6 Discgolf](https://github.com/extralifemike/gta6-discgolf) — Disc golf for GTA VI: a 9-hole course, 7 discs with real(ish) flight numbers, a bag, putting meter and a phone app with scorecard and map. Built on the VISE script… <sub>v0.1.0 · ★ 2 · needs VISE</sub>
 - [GTA6 Relationship Editor](https://github.com/noburuboer/gta6-relationship-editor) — Relationship Editor: pick Jason and Lucia's relationship in the menu. A VISE mod for GTA VI - any PC port runner, one-click Easy Setup. <sub>v1.0.1 · ★ 2 · needs VISE</sub>
@@ -278,8 +278,8 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 
 ## Appearance and characters
 
-- [Modmee Character Editor](https://github.com/Modmee/modmee-character-editor) — In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin. <sub>v0.43.6 · ★ 285 · needs VISE, Kerosene</sub>
-- [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) — Leonida Outfitters (formerly Wardrobe Studio): NPC clothes, a salon and tattoos for Jason and Lucia in GTA VI story mode. Free in your pause menu, or bought in stores. <sub>v2.3.4-beta1 · ★ 72</sub>
+- [Modmee Character Editor](https://github.com/Modmee/modmee-character-editor) — In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin. <sub>v0.43.6 · ★ 286 · needs VISE, Kerosene</sub>
+- [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) — Leonida Outfitters (formerly Wardrobe Studio): NPC clothes, a salon and tattoos for Jason and Lucia in GTA VI story mode. Free in your pause menu, or bought in stores. <sub>v2.3.4-beta1 · ★ 73</sub>
 - [ExtendedShops](https://github.com/iMex6K/ExtendedShops) — Play GTA VI with the styles and clothes of its NPCs: over 5,000 hairstyles, tattoos, piercings, nails, make-up and grillz and 27,800+ pieces of clothing in the game's… <sub>v1.3.4 · ★ 71</sub>
 - [Vice Living](https://github.com/pictoe/vice-living) — Vice Living (homes, furniture, cars and businesses from the game's phone) and a Character Creator, two GTA VI mods <sub>v1.24 · ★ 35 · needs VISE, ViceHook, Kerosene</sub>
 - [Mandy Total Replace](https://github.com/JoJohanse/mandy-total-replace) — Mandy Love total voice replacement for GTA VI - Lucia lines revoiced as Mandy, model + voice swap, one-click installer <sub>v2.1.0 · ★ 28</sub>
@@ -321,7 +321,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 ## Vehicles and driving
 
 - [GTA6 Real Car Logos](https://github.com/robin00795/gta6-real-car-logos) — Real car badges and real vehicle names for GTA VI (Xbox 1.0.2.1). No game file is modified. <sub>v2.2 · ★ 126</sub>
-- [GTA6 Real Vehicles Pack](https://github.com/Politohh/gta6-real-vehicles-pack) — WIP 157 real-world vehicle replacement pack for GTA VI (Vodka + OpenSix Lite + Kerosene) with 1-click installer <sub>v1.0.0-wip · ★ 96 · needs ViceHook, Kerosene, OpenSix</sub>
+- [GTA6 Real Vehicles Pack](https://github.com/Politohh/gta6-real-vehicles-pack) — WIP 157 real-world vehicle replacement pack for GTA VI (Vodka + OpenSix Lite + Kerosene) with 1-click installer <sub>v1.0.0-wip · ★ 97 · needs ViceHook, Kerosene, OpenSix</sub>
 - [Noclip Fpv Drone](https://github.com/noclipfpv/noclip-fpv-drone) — GTA VI - larp FPV Drone Mod <sub>v1.0.1 · ★ 19</sub>
 - [Brians Boatworks Marina](https://github.com/sjackp/brians-boatworks-marina) — Brian's Boatworks & Marina brings boat ownership and customization to GTA VI. Register, repair, customize, store, sell and request boats through the game's own shop and… <sub>v2.0.2 · ★ 18 · needs VISE, ViceHook, Kerosene</sub>
 - [Larp-FFB-mod](https://github.com/gorys4121/Larp-FFB-mod) — Universal DirectInput steering wheel, analog pedals, H-shifter/handbrake, physics FFB, realistic clutch/gearbox, dynamic & first-person DriveCam, and sim HUD mod for… <sub>v3.1.0 · ★ 18</sub>
@@ -422,8 +422,8 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 
 ## Audio and radio
 
-- [GTA-6-Custom-Radio-Station](https://github.com/kunaiss/GTA-6-Custom-Radio-Station) — Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever… <sub>v2.0.4 · ★ 164 · needs VISE, ViceHook, Kerosene</sub>
-- [GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) — Your Spotify as a real station on GTA VI's radio wheel, played through the game's own audio <sub>v0.4.0-rc.1 · ★ 67</sub>
+- [GTA-6-Custom-Radio-Station](https://github.com/kunaiss/GTA-6-Custom-Radio-Station) — Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever… <sub>v2.0.4 · ★ 165 · needs VISE, ViceHook, Kerosene</sub>
+- [GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) — Your Spotify as a real station on GTA VI's radio wheel, played through the game's own audio <sub>v0.4.0-rc.1 · ★ 68</sub>
 - [LARP-SpotifyRadio](https://github.com/alexguale0508/LARP-SpotifyRadio) — An immersive in-game radio mod featuring Spotify, YouTube Music, local music, real-time native metadata, spatial audio, headphones and portable radios. Supports… <sub>v2.0.1 · ★ 61 · needs VISE, ViceHook</sub>
 - [Realistic Guns By Back2back](https://github.com/FnafguyBE/realistic-guns-by-back2back) — Dynamic gun sounds and real weapon names for GTA VI. Requires VISE. <sub>v11.23 · ★ 18 · needs VISE</sub>
 - [GTA6-Local-Radio-Mod](https://github.com/hech765/GTA6-Local-Radio-Mod) — Multi-station custom radio mod (.asi) for GTA VI 1.0.2.1 PC runners (VODKA, LMB, Anachronic, Larp, VISE) — local audio files + zero-server Spotify, Apple Music, YouTube… <sub>v1.3.0 · ★ 14 · needs VISE</sub>
@@ -588,7 +588,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 
 ## Localization and subtitles
 
-- [GTA6 Tr Yama](https://github.com/emretascii/gta6-tr-yama) — GTA VI PC - Türkçe Yama <sub>v1.0.3 · ★ 90</sub>
+- [GTA6 Tr Yama](https://github.com/emretascii/gta6-tr-yama) — GTA VI PC - Türkçe Yama <sub>v1.0.3 · ★ 89</sub>
 - [LeonidaSub](https://github.com/Rakanrkk/LeonidaSub) — Real-time 4-channel in-game subtitles & police dispatch HUD for GTA VI (1.0.2.1) — car radio, scrolling lyrics, 144 Hz pedestrian overhead captions & tactical card. 15… <sub>v1.2.0 · ★ 25 · needs VISE, ViceHook, Veyra</sub>
 - [GTA 6 Turkce Yama](https://github.com/vicdum/gta-6-turkce-yama) — GTA 6 Türkçe Yama (%100) — Windows + Linux PengVIn (ilk yerel ABI v1 .so) için ücretsiz, açık kaynaklı Türkçe altyazı ve menü · 450.175 satır (PortWatch, PengVIn… <sub>v1.1.2 · ★ 15 · needs ViceHook</sub>
 - [insideFM-local-zh](https://github.com/JoJohanse/insideFM-local-zh) — GTA VI real-time bilingual subtitle overlay as a VODKA ASI mod. portwatch-verify-l4lbqujcpcv2 <sub>v1.2.1 · ★ 12 · needs Veyra</sub>
@@ -610,7 +610,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 
 - [4PlayersCoop](https://github.com/vyksav/4PlayersCoop) — 2-4 Player Local Co-op Mod for GTA VI <sub>v2.1.0 · ★ 196 · needs ScriptHookVI</sub>
 - [Friendzone](https://github.com/Galacticlink/Friendzone) — Local co-op and split-screen mod for GTA VI. Play story mode with a second player, shared or split-screen cameras, cheats, flying cars, and more. <sub>v1.3.6 · ★ 18 · needs VISE, ViceHook, Kerosene, ScriptHookVI</sub>
-- [Twinport](https://github.com/tadikwa/twinport) — Co-op mod for GTA VI on VODKA 0.9.0: shared camera, split screen, and Remote Play from a single running game. <sub>v1.0.0 · ★ 17 · needs Kerosene, ScriptHookVI</sub>
+- [Twinport](https://github.com/tadikwa/twinport) — Co-op mod for GTA VI on VODKA 0.9.0: shared camera, split screen, and Remote Play from a single running game. <sub>v1.0.0-rc2 · ★ 17 · needs Kerosene, ScriptHookVI</sub>
 - [LARP GTA6 Coop](https://github.com/marcuslennander-svg/larp-gta6-coop) — GTA VI (larp) 2-Player Online Co-op Mod & Auto-Launcher (NVIDIA & AMD) <sub>v4.3.2 · ★ 15</sub>
 - [Duomp](https://github.com/Brody987/duomp) — Play GTA 6 with a friend. Same world, join with a code, no port forwarding, no logs. <sub>v0.4.8 · ★ 6</sub>
 - [GTA6 Coop Mod](https://github.com/PeagaG/gta6-coop-mod) — GTA VI Co-op Mod Universal (build 1.0.2.1 / LarpCity) - Menu F5 Salas, Transicao no Ceu, Locomocao/Acoes Nativas e Voz <sub>v1.4.10 · ★ 0</sub>

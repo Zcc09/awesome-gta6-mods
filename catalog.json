@@ -31,7 +31,7 @@
    "file_name": "Kerosene-0.15.0-alpha-larp.zip",
    "sha256": "480609eb6048bfa68319c38ed4b0310e8ff0346d68ae27d82520bc67fb3f90bc",
    "size": 12251134,
-   "downloads": 746277,
+   "downloads": 747209,
    "versions": [
     {
      "version": "0.15.0-alpha",
@@ -242,7 +242,7 @@
    "file_name": "VI-Emotes-v2.0.1.zip",
    "sha256": "7812e1754d6a95b3b2e4d2173a0cd0e122dea43dd109e8db102c2d680005c652",
    "size": 594091764,
-   "downloads": 38042,
+   "downloads": 38122,
    "versions": [
     {
      "version": "2.0.1",
@@ -384,7 +384,7 @@
    "file_name": "ModmeeCharacterEditor-0.43.6-Universal.zip",
    "sha256": "1b01780a5e749141e1063104aa8e271ea7e77f820034d5e4eb028a6522d79c36",
    "size": 6154669,
-   "downloads": 87473,
+   "downloads": 127213,
    "versions": [
     {
      "version": "0.43.6",
@@ -580,7 +580,7 @@
    "file_name": "4PlayersCoop-v2.1.0-Windows-x64.zip",
    "sha256": "8114e586ea4ec60aeb16937b2a7553a81edc4012206e6777b76284b6cc971d31",
    "size": 11738240,
-   "downloads": 17681,
+   "downloads": 17701,
    "versions": [
     {
      "version": "2.1.0",
@@ -686,7 +686,7 @@
    "file_name": "GTA6-Custom-Radio.zip",
    "sha256": "6820d2230acfd2649d3ee6687d415e18fb4ab9a56b3579170aaf3ed2aa0f1172",
    "size": 1934366,
-   "downloads": 133194,
+   "downloads": 133345,
    "versions": [
     {
      "version": "2.0.4",
@@ -807,7 +807,7 @@
    "file_name": "Perpetuity-0.5.16-Alpha-Windows.zip",
    "sha256": "bcad1b313df85c0b39102858d4ee651dac066ef58024578fedcf0044767a5502",
    "size": 4370519,
-   "downloads": 6275,
+   "downloads": 6290,
    "versions": [
     {
      "version": "0.5.16-alpha",
@@ -919,7 +919,7 @@
    "file_name": "GTM_v1.0.1_PC-XBOX.zip",
    "sha256": "378b23f37a6392df64e06dc5d1f4fa1897be6c059734262cf765d1439b0592c3",
    "size": 36505313,
-   "downloads": 37254,
+   "downloads": 37352,
    "versions": [
     {
      "version": "1.0.1",
@@ -1111,7 +1111,7 @@
    "file_name": "Welcome-to-Miami-1.2.zip",
    "sha256": "8e989a4fa7325cd8235b08a12828c84ec70b566041f42eb167f7b14be598f18f",
    "size": 603510079,
-   "downloads": 35017,
+   "downloads": 35152,
    "versions": [
     {
      "version": "2.2",
@@ -1245,7 +1245,7 @@
    "file_name": "pack-extras.zip",
    "sha256": "edc24d148e3fe94e4ded4d342ab831c5e22de7dc30016b6b9e344034c1a59424",
    "size": 128973936,
-   "downloads": 69024,
+   "downloads": 69500,
    "versions": [
     {
      "version": "1.0.0-wip",
@@ -1276,7 +1276,7 @@
    "file_name": "GTA6-TR-Yama.zip",
    "sha256": "c7c25549b1b0dc5917d191f82fa35726c4a54064b695a2c9d41b0784c7615982",
    "size": 12543895,
-   "downloads": 36351,
+   "downloads": 36386,
    "versions": [
     {
      "version": "1.0.3",
@@ -1407,7 +1407,7 @@
    "file_name": "nofilter.luau",
    "sha256": "6e7ef3c4aba4f4e163f59cda0ee1a5ab49bef0a8e571a582aec1d8a4f8ce3494",
    "size": 12949,
-   "downloads": 5545,
+   "downloads": 5552,
    "versions": [
     {
      "version": "1.2.0",
@@ -1471,7 +1471,7 @@
    "file_name": "ViceNet-2.3.2-vise.zip",
    "sha256": "abb5ef03aa03c9afa7c6fac0454ebf39a1ff1b8e15951dbb13e92c24b6d1a916",
    "size": 16605474,
-   "downloads": 7402,
+   "downloads": 7409,
    "versions": [
     {
      "version": "2.3.2",
@@ -1591,7 +1591,7 @@
    "file_name": "leonida-outfitters-2.3.4-beta1.zip",
    "sha256": "b7c7590f8b229a79d47ac04da330c35269bc69abecc56af5053b4179978a8047",
    "size": 809268,
-   "downloads": 16055,
+   "downloads": 16107,
    "versions": [
     {
      "version": "2.3.4-beta1",
@@ -1654,16 +1654,6 @@
      "changelog": "A small update with two important fixes. Everything else is the same as in 2.1.0. Fixed - In both Immersive versions, clothes you wear indoors now become yours for free, so you can save the outfit. Before, saving could stop with a message that some of the clothes don't belong…"
     },
     {
-     "version": "2.1.0",
-     "variant": "leonida-outfitters",
-     "download_url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.1.0/leonida-outfitters-2.1.0.zip",
-     "file_name": "leonida-outfitters-2.1.0.zip",
-     "sha256": "d4acfefd623232cb6db00952303b2ce9f6ab727d749d91a308f4bc4e1018ce0d",
-     "size": 50088350,
-     "updated_at": "2026-12-23",
-     "changelog": "2.1 is the big clothes update. New bags, hundreds of new outfits, tiles that show the real piece, and a third version to choose from. It also works together with mods that change the same game files. The big ones - A third version: Immersive + Pause Menu. Everything from…"
-    },
-    {
      "version": "2.1.1-beta.1",
      "variant": "leonida-outfitters-2.1-test1",
      "download_url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.1.1-beta.1/leonida-outfitters-2.1-test1.zip",
@@ -1672,6 +1662,16 @@
      "size": 622976,
      "updated_at": "2026-12-23",
      "changelog": "Test version for the two Immersive versions. It replaces one file of 2.1.0, which you need to have installed already. Everyone else: stay on 2.1.0. We have not run this in the game ourselves yet. Please tell us how it goes. Fixed - Immersive versions: saving an outfit could…"
+    },
+    {
+     "version": "2.1.0",
+     "variant": "leonida-outfitters",
+     "download_url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.1.0/leonida-outfitters-2.1.0.zip",
+     "file_name": "leonida-outfitters-2.1.0.zip",
+     "sha256": "d4acfefd623232cb6db00952303b2ce9f6ab727d749d91a308f4bc4e1018ce0d",
+     "size": 50088350,
+     "updated_at": "2026-12-23",
+     "changelog": "2.1 is the big clothes update. New bags, hundreds of new outfits, tiles that show the real piece, and a third version to choose from. It also works together with mods that change the same game files. The big ones - A third version: Immersive + Pause Menu. Everything from…"
     },
     {
      "version": "2.0.0",
@@ -1711,7 +1711,7 @@
    "file_name": "ExtendedShops-1.3.4.zip",
    "sha256": "4b41f1b96f8d7eb04132e4158f0318c85a897e5f5390ca669e3ea8de1ddcf240",
    "size": 20918396,
-   "downloads": 24949,
+   "downloads": 25030,
    "versions": [
     {
      "version": "1.3.4",
@@ -1787,7 +1787,7 @@
    "file_name": "gta6master-2026-11-30-x64.zip",
    "sha256": "090db5ba9e6e27ea98423d1a1768f460b91e5bb302cd5022d2c637f2995d4238",
    "size": 1075672,
-   "downloads": 11632,
+   "downloads": 11637,
    "versions": [
     {
      "version": "2026-11-30",
@@ -1818,7 +1818,7 @@
    "file_name": "vi_radio.zip",
    "sha256": "c931c38621788ffa40ba49ec27f62f976ac2de5584cec55b8b7654a6dfd4f340",
    "size": 641338,
-   "downloads": 98494,
+   "downloads": 98692,
    "versions": [
     {
      "version": "0.4.0-rc.1",
@@ -2126,7 +2126,7 @@
    "file_name": "SumoNoir-Achievements-3.2.1.zip",
    "sha256": "9b4b2c937ef1bf7c9746c147a6390e70aee90b0f613344a60c8c79852fa7a361",
    "size": 2223222,
-   "downloads": 52410,
+   "downloads": 52489,
    "versions": [
     {
      "version": "3.2.1",
@@ -2284,7 +2284,7 @@
    "file_name": "Chiev-VI-v0.7.6.zip",
    "sha256": "9cfd19f04d186cda39bad9161d1a97296d1f063163375629090809ca5b3fc20e",
    "size": 4992636,
-   "downloads": 7197,
+   "downloads": 7198,
    "versions": [
     {
      "version": "0.7.6",
@@ -2417,7 +2417,7 @@
    "file_name": "Leonida-Map-Tracker-1.47.zip",
    "sha256": "aea5427aaf2aeecb5c7891e0a143d1d8a8b05dcffcd1e3d6d67a74c729839aad",
    "size": 5548080,
-   "downloads": 18768,
+   "downloads": 18828,
    "versions": [
     {
      "version": "1.47",
@@ -2549,7 +2549,7 @@
    "file_name": "M0-Mod-Menu-v3.1.0-Manual-Windows-x64.zip",
    "sha256": "9714f6ee322b96975d813d146251d6c2d64e4a4a38219e41f4f3cb80bb730c6b",
    "size": 2927390,
-   "downloads": 56248,
+   "downloads": 56286,
    "versions": [
     {
      "version": "3.1.0",
@@ -2674,7 +2674,7 @@
    "file_name": "SpotifyRadio-v2.0.1.zip",
    "sha256": "d89d673cb55c4557300dbf814a05a7acf0de07f313226613d91ab9c73478c7c0",
    "size": 42874652,
-   "downloads": 6692,
+   "downloads": 6693,
    "versions": [
     {
      "version": "2.0.1",
@@ -2745,7 +2745,7 @@
    "file_name": "dxgi.dll",
    "sha256": "51cd1d4b0b2140ff4dd130c1549ba71dad56b3d608a26dc05ec3deebcd61d289",
    "size": 433152,
-   "downloads": 32968,
+   "downloads": 32969,
    "versions": [
     {
      "version": "0.1.11",
@@ -2865,7 +2865,7 @@
    "file_name": "VICEHUSTLING-1.7.1.zip",
    "sha256": "9edf23c8de5bcdf195f3daa0f4d4438d416889b17a3dad953749b5e62a300fac",
    "size": 1402654,
-   "downloads": 12553,
+   "downloads": 12573,
    "versions": [
     {
      "version": "1.7.1",
@@ -2973,7 +2973,7 @@
    "id": "charleskleinman--ostimgta",
    "title": "OStimGTA",
    "author": "charleskleinman",
-   "version": "5.7.0.5",
+   "version": "5.7.0.6",
    "summary": "Multi-actor synchronized skeleton animation & pose framework for GTA VI (VODKA / ViceHook)",
    "description": "Multi-actor synchronized skeleton animation & pose framework for GTA VI (VODKA / ViceHook)",
    "categories": [
@@ -2995,12 +2995,40 @@
    "license": "GPL-3.0",
    "homepage": "https://github.com/charleskleinman/OStimGTA",
    "updated_at": "2026-12-28",
-   "download_url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.7.0.5/OStimGTA_v5.7.0.5.zip",
-   "file_name": "OStimGTA_v5.7.0.5.zip",
-   "sha256": "be08be877c6167f14962820da8da896d393eebf757714ee71b4b2add70f2ba80",
-   "size": 35625729,
-   "downloads": 34696,
+   "download_url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.7.0.6/OStimGTA_v5.7.0.6.zip",
+   "file_name": "OStimGTA_v5.7.0.6.zip",
+   "sha256": "8fe09503604e953e1dedd4e20bab06b171a03a6fa488be7b176efea4caa7bf68",
+   "size": 35633625,
+   "downloads": 35012,
    "versions": [
+    {
+     "version": "5.7.0.6",
+     "variant": "OStimGTA_v",
+     "download_url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.7.0.6/OStimGTA_v5.7.0.6.zip",
+     "file_name": "OStimGTA_v5.7.0.6.zip",
+     "sha256": "8fe09503604e953e1dedd4e20bab06b171a03a6fa488be7b176efea4caa7bf68",
+     "size": 35633625,
+     "updated_at": "2026-12-28",
+     "changelog": "OStimGTA v5.7.0.6 — Cyrillic Audio Paths, D3D12 HDR/AMD Fixes, PAD Menu Suppression & Smart Installer Folder Detection ♥ Support development (Tribute): International (EN) · Карты РФ (RU) What's New (EN) - Cyrillic / Non-ASCII Audio & Voice Pack Path Fix (audioengine.h): Fixed…"
+    },
+    {
+     "version": "5.7.0.6",
+     "variant": "OStimGTA",
+     "download_url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.7.0.6/OStimGTA.asi",
+     "file_name": "OStimGTA.asi",
+     "sha256": "7671b852375832fab913d1e16489074567c0662da9f1bcc5fcf68febfcdc209e",
+     "size": 4513792,
+     "updated_at": "2026-12-28"
+    },
+    {
+     "version": "5.7.0.6",
+     "variant": "OStimGTA_PengVIn_v",
+     "download_url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.7.0.6/OStimGTA_PengVIn_v5.7.0.6.zip",
+     "file_name": "OStimGTA_PengVIn_v5.7.0.6.zip",
+     "sha256": "a343162e3d95147d19b0c679ad7cdbc914ed9824053c5d27a64e1b4cfc50f845",
+     "size": 1387910,
+     "updated_at": "2026-12-28"
+    },
     {
      "version": "5.7.0.5",
      "variant": "OStimGTA_v",
@@ -3252,34 +3280,6 @@
      "sha256": "d3a299bdf5f555a11fa2991ddb31dd922faad22d5f526cb65356c753032a9b27",
      "size": 1284979,
      "updated_at": "2026-12-27"
-    },
-    {
-     "version": "5.5.0",
-     "variant": "OStimGTA_v",
-     "download_url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.5.0/OStimGTA_v5.5.0.zip",
-     "file_name": "OStimGTA_v5.5.0.zip",
-     "sha256": "f7f1c247d29768b591338dd8c3e7dec873328c1c7412701da7fa2cb7f14e1e80",
-     "size": 35442273,
-     "updated_at": "2026-12-27",
-     "changelog": "OStimGTA v5.5.0 What's New (EN) - OCum v7.19 — D3D12 Pre-DoF Linear HDR Fluid Renderer: Real-time ballistic 3D streams, bone-locked droplets and rivulets across 13 anatomical zones (with live mouth-open lip tracking), floor puddles, vaginal & anal creampie with viscoelastic…"
-    },
-    {
-     "version": "5.5.0",
-     "variant": "OStimGTA",
-     "download_url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.5.0/OStimGTA.asi",
-     "file_name": "OStimGTA.asi",
-     "sha256": "340028e8890ac251f0d8f427e553f489b9b7c2741c23d1329b22274661da0a21",
-     "size": 4134912,
-     "updated_at": "2026-12-27"
-    },
-    {
-     "version": "5.5.0",
-     "variant": "OStimGTA_PengVIn_v",
-     "download_url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.5.0/OStimGTA_PengVIn_v5.5.0.zip",
-     "file_name": "OStimGTA_PengVIn_v5.5.0.zip",
-     "sha256": "c5a952752a5d594f9487721dd666f2ffc6859a16483d43764f4e7cb893ee6c02",
-     "size": 1311347,
-     "updated_at": "2026-12-27"
     }
    ]
   },
@@ -3302,7 +3302,7 @@
    "file_name": "gta6-rent-mod-v1.0.zip",
    "sha256": "1646599a5fae9300ea7ceab8a930bfb935dbdbb382e1086e68087751fe81e76a",
    "size": 189397,
-   "downloads": 2702,
+   "downloads": 2711,
    "versions": [
     {
      "version": "1.0",
@@ -3348,7 +3348,7 @@
    "file_name": "FightClub-VI-0.6.0-beta.zip",
    "sha256": "3fd2367e61fcdf6105b40c746c349d84d84276a60d6ec59868a6eea5ce13bbdb",
    "size": 5879230,
-   "downloads": 8112,
+   "downloads": 8124,
    "versions": [
     {
      "version": "0.6.0-beta",
@@ -3418,7 +3418,7 @@
    "file_name": "ghst-previews.zip",
    "sha256": "0e118d756ab8c044e7d08a90345a5239262b3d622b92e243be81e8f12ddb3cf4",
    "size": 5863253,
-   "downloads": 5742,
+   "downloads": 5746,
    "versions": [
     {
      "version": "0.5.9",
@@ -3701,7 +3701,7 @@
    "file_name": "WebShooters-GTA6.zip",
    "sha256": "8e604de608547ae2226229dd6f2f5145e2d89f4ae68284e2fb9bfb3b3f0810fd",
    "size": 60016611,
-   "downloads": 3941,
+   "downloads": 3943,
    "versions": [
     {
      "version": "1.0.5",
@@ -3732,7 +3732,7 @@
    "file_name": "Optimizacion.GTA.6.OptiJuegos.zip",
    "sha256": "2f5a004d593d4716d3678f4c7a060b2d6fb9d8ff2f6d627ab540b8e0b80c33a5",
    "size": 285658,
-   "downloads": 5069,
+   "downloads": 5071,
    "versions": [
     {
      "version": "1.1",
@@ -3773,7 +3773,7 @@
    "file_name": "evail-drivehud-v2.2.1.zip",
    "sha256": "d6c72d19781ccc26d81f879a84feaa58e782c537fb266bd94e6a251ee89c44c4",
    "size": 740287,
-   "downloads": 8396,
+   "downloads": 8412,
    "versions": [
     {
      "version": "2.2.1",
@@ -3893,7 +3893,7 @@
    "file_name": "Leonida-Exchange-1.4.1-win64.zip",
    "sha256": "8d19778e69d40ace164dc1fcf474b658be1c7621499c553a77fc24f873bf1424",
    "size": 43208931,
-   "downloads": 36782,
+   "downloads": 36861,
    "versions": [
     {
      "version": "1.4.1",
@@ -4030,7 +4030,7 @@
    "file_name": "gta6-discord-rpc-windows-x64.zip",
    "sha256": "045eda73d05a5d9ee9d25c1321576f2d35b5e0a667d646d84f2aae0f5ddbec71",
    "size": 13820540,
-   "downloads": 9130,
+   "downloads": 9140,
    "versions": [
     {
      "version": "1.3.0",
@@ -4172,7 +4172,7 @@
    "file_name": "ViceLiving.zip",
    "sha256": "3adbb45bbd46f10f016ae309955c6763ebd944a56994c6079d246d842b10f7c0",
    "size": 330793811,
-   "downloads": 22395,
+   "downloads": 22471,
    "versions": [
     {
      "version": "1.24",
@@ -4473,7 +4473,7 @@
    "file_name": "kerosene-interiors-patch.zip",
    "sha256": "0daf5e1f543424788baece331592f39a2f6e381c5dc9c8989f30f1b619f121a1",
    "size": 132313,
-   "downloads": 519,
+   "downloads": 526,
    "versions": [
     {
      "version": "0.7.1",
@@ -4665,7 +4665,7 @@
    "file_name": "Florinida-FR-1.0.0.zip",
    "sha256": "aa69c971ef2dd64b1ee9f22d9d7a7856b592841337f48eaa549cc810c2c0ba23",
    "size": 91211140,
-   "downloads": 8904,
+   "downloads": 8925,
    "versions": [
     {
      "version": "1.0.0",
@@ -4781,7 +4781,7 @@
    "file_name": "Rewind-v0.8.7.zip",
    "sha256": "726ce9bb0cc44fb3609d089ea858487aa82ea455f963d64089330369c0d828ba",
    "size": 418107,
-   "downloads": 360,
+   "downloads": 364,
    "versions": [
     {
      "version": "0.8.7",
@@ -4811,7 +4811,7 @@
    "file_name": "mandy-total-2.1.0.zip",
    "sha256": "4399233f4536f0f946fab054a3739c50b59814caa7a84e374bf773f09aa4d168",
    "size": 933879097,
-   "downloads": 2853,
+   "downloads": 2859,
    "versions": [
     {
      "version": "2.1.0",
@@ -4885,7 +4885,7 @@
    "file_name": "LeonidaVoices-v1.11.1-NVIDIA.zip",
    "sha256": "bad0165d01347bb238e64866dc8dfc6e70d7346b6b0952af9e56b4ce066edc32",
    "size": 2590248,
-   "downloads": 5948,
+   "downloads": 5961,
    "versions": [
     {
      "version": "1.11.1",
@@ -5085,7 +5085,7 @@
    "file_name": "The-Contractor-by-ZazaTsar-v2.0-beta.9.1.zip",
    "sha256": "509a2228dcb6d661bc542be662a594b5cd29f10325572f9f4d9d493ba96b41ad",
    "size": 4112582,
-   "downloads": 5684,
+   "downloads": 5701,
    "versions": [
     {
      "version": "2.0-beta.9.1",
@@ -5223,7 +5223,7 @@
    "file_name": "LeonidaSub-windows-x64.zip",
    "sha256": "1422c00c53b066265bf693a5f6c9887fee03361ffa25e4a3d2624669e88f6faa",
    "size": 4695554,
-   "downloads": 6898,
+   "downloads": 6957,
    "versions": [
     {
      "version": "1.2.0",
@@ -5384,7 +5384,7 @@
    "file_name": "Real-Florida-Overhaul-v3.2.1.zip",
    "sha256": "c9c4c47715dcf18ea1a48f079147451534790836df5392dd66956211643e9deb",
    "size": 1615930548,
-   "downloads": 6584,
+   "downloads": 6629,
    "versions": [
     {
      "version": "3.2.1",
@@ -5609,7 +5609,7 @@
    "file_name": "BankHeistMod-1.1.0.zip",
    "sha256": "a15647b58bbe098ef8dbb07c4d4fada5b5ea7e7275f793cf43cb2a71a71d884a",
    "size": 8246675,
-   "downloads": 8563,
+   "downloads": 8607,
    "versions": [
     {
      "version": "1.1.0",
@@ -5740,7 +5740,7 @@
    "file_name": "HelpMe-1.1.0.zip",
    "sha256": "1bd67ba55509c2e5dbb4adff1ddaa149640eec60ee99ce4ebdc9194b80655d28",
    "size": 165289,
-   "downloads": 4863,
+   "downloads": 4879,
    "versions": [
     {
      "version": "1.1.0",
@@ -5792,7 +5792,7 @@
    "file_name": "LeonidaUndead-v1.8.0.zip",
    "sha256": "5a0c89def71b42b6e195f6d05594f23d048b971f2dae8710e7908e40d487ec1d",
    "size": 24703006,
-   "downloads": 6099,
+   "downloads": 6109,
    "versions": [
     {
      "version": "1.8.0",
@@ -5916,7 +5916,7 @@
    "file_name": "Mandys-ReLove-1.5.1-Windows.zip",
    "sha256": "8add0003be0eeeb92e6f16140474137ad2367203161bbbbcfbecc44bce7c50d3",
    "size": 1468438,
-   "downloads": 6994,
+   "downloads": 7020,
    "versions": [
     {
      "version": "1.5.1",
@@ -6091,7 +6091,7 @@
    "file_name": "real-garages-vi-0.23.0.zip",
    "sha256": "07cc1fb041d11c2c32e0daffdc3b8099cadf95e2d141f22e772573fada94041c",
    "size": 2140558,
-   "downloads": 13565,
+   "downloads": 13595,
    "versions": [
     {
      "version": "0.23.0",
@@ -6196,6 +6196,79 @@
    ]
   },
   {
+   "id": "apollovulpez--vironman",
+   "title": "VIronMan",
+   "author": "ApolloVulpez",
+   "version": "0.2.2",
+   "summary": "Iron Man suit for GTA VI 1.0.2.1.",
+   "description": "Iron Man suit for GTA VI 1.0.2.1.",
+   "categories": [
+    "Gameplay and scripts"
+   ],
+   "requires": [
+    "VISE"
+   ],
+   "homepage": "https://github.com/ApolloVulpez/VIronMan",
+   "updated_at": "2026-12-27",
+   "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.2.2/VIronMan-0.2.2.zip",
+   "file_name": "VIronMan-0.2.2.zip",
+   "sha256": "7dbf848f71c6b8bf931ae8c7c2b10fd0281b3565c140631be42d887195d2627d",
+   "size": 18557954,
+   "downloads": 2458,
+   "versions": [
+    {
+     "version": "0.2.2",
+     "variant": "VIronMan",
+     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.2.2/VIronMan-0.2.2.zip",
+     "file_name": "VIronMan-0.2.2.zip",
+     "sha256": "7dbf848f71c6b8bf931ae8c7c2b10fd0281b3565c140631be42d887195d2627d",
+     "size": 18557954,
+     "updated_at": "2026-12-27",
+     "changelog": "Whats New The suit can now be taken off at any time, also while flying or falling. Parachutes no longer open while the suit is on, and the parachute on your back is hidden. Fixes Fix for the arc reactor missing from the weapon wheel when another plugin changes the same game…"
+    },
+    {
+     "version": "0.2.1",
+     "variant": "VIronMan",
+     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.2.1/VIronMan-0.2.1.zip",
+     "file_name": "VIronMan-0.2.1.zip",
+     "sha256": "17990737e7e03cd0837bd4b39f76ac76b20463d414c0a2f958c92ea414786677",
+     "size": 18539815,
+     "updated_at": "2026-12-27",
+     "changelog": "Fixes Fix for black screen with DLSS Frame Generation. (1)"
+    },
+    {
+     "version": "0.2.0",
+     "variant": "VIronMan",
+     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.2.0/VIronMan-0.2.0.zip",
+     "file_name": "VIronMan-0.2.0.zip",
+     "sha256": "adfad4f50bf33b6a61e2007474c5eb95e186883887d3e1076d9796a0fc485f62",
+     "size": 18539682,
+     "updated_at": "2026-12-27",
+     "changelog": "Whats New Lucia has her own suit. Same Mark 85, formed to her height and proportions. The mod sees who you are playing and uses the right one. New arc reactor. New model and new weapon wheel icon. It sits flush on the chest of both characters. Fixes Arc reactor no longer goes…"
+    },
+    {
+     "version": "0.1.1",
+     "variant": "VIronMan",
+     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.1.1/VIronMan-0.1.1.zip",
+     "file_name": "VIronMan-0.1.1.zip",
+     "sha256": "dacaa6988c33f6422b36025793b4876c1da3ba63e92159a5165a0317c6f320ac",
+     "size": 15427989,
+     "updated_at": "2026-12-26",
+     "changelog": "Whats New Fix for failed rendering with no frame gen. Possible fix for using other frame gens other than FSR. Such as DLSS or XeSS"
+    },
+    {
+     "version": "0.1.0",
+     "variant": "VIronMan",
+     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.1.0/VIronMan-0.1.0.zip",
+     "file_name": "VIronMan-0.1.0.zip",
+     "sha256": "c2578ef93754160f7d3d36d7b26dc149e605343a0b7cda1012dd58464575ac2d",
+     "size": 15401993,
+     "updated_at": "2026-12-25",
+     "changelog": "Initial release 0.1.0. Features - Arc reactor. A real item in the game's weapon wheel, in the slot with the binoculars and the fishing rod. - Nanotech suit. Jason taps the reactor and the Mark 85 forms around him. - Flight. Hover, cruise, boost, overdrive and supersonic, with a…"
+    }
+   ]
+  },
+  {
    "id": "dreddsy--gta-6-emotes",
    "title": "GTA-6-Emotes",
    "author": "dreddsy",
@@ -6260,7 +6333,7 @@
    "file_name": "NoHonor-1.1.1-EasySetup.zip",
    "sha256": "45293c818af71cfc1df19a5c88a853b3822400e9f3fd189e6a9ab48a4cee1ad3",
    "size": 22414,
-   "downloads": 19528,
+   "downloads": 19580,
    "versions": [
     {
      "version": "1.1.1",
@@ -6362,79 +6435,6 @@
    ]
   },
   {
-   "id": "apollovulpez--vironman",
-   "title": "VIronMan",
-   "author": "ApolloVulpez",
-   "version": "0.2.2",
-   "summary": "Iron Man suit for GTA VI 1.0.2.1.",
-   "description": "Iron Man suit for GTA VI 1.0.2.1.",
-   "categories": [
-    "Gameplay and scripts"
-   ],
-   "requires": [
-    "VISE"
-   ],
-   "homepage": "https://github.com/ApolloVulpez/VIronMan",
-   "updated_at": "2026-12-27",
-   "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.2.2/VIronMan-0.2.2.zip",
-   "file_name": "VIronMan-0.2.2.zip",
-   "sha256": "7dbf848f71c6b8bf931ae8c7c2b10fd0281b3565c140631be42d887195d2627d",
-   "size": 18557954,
-   "downloads": 2340,
-   "versions": [
-    {
-     "version": "0.2.2",
-     "variant": "VIronMan",
-     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.2.2/VIronMan-0.2.2.zip",
-     "file_name": "VIronMan-0.2.2.zip",
-     "sha256": "7dbf848f71c6b8bf931ae8c7c2b10fd0281b3565c140631be42d887195d2627d",
-     "size": 18557954,
-     "updated_at": "2026-12-27",
-     "changelog": "Whats New The suit can now be taken off at any time, also while flying or falling. Parachutes no longer open while the suit is on, and the parachute on your back is hidden. Fixes Fix for the arc reactor missing from the weapon wheel when another plugin changes the same game…"
-    },
-    {
-     "version": "0.2.1",
-     "variant": "VIronMan",
-     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.2.1/VIronMan-0.2.1.zip",
-     "file_name": "VIronMan-0.2.1.zip",
-     "sha256": "17990737e7e03cd0837bd4b39f76ac76b20463d414c0a2f958c92ea414786677",
-     "size": 18539815,
-     "updated_at": "2026-12-27",
-     "changelog": "Fixes Fix for black screen with DLSS Frame Generation. (1)"
-    },
-    {
-     "version": "0.2.0",
-     "variant": "VIronMan",
-     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.2.0/VIronMan-0.2.0.zip",
-     "file_name": "VIronMan-0.2.0.zip",
-     "sha256": "adfad4f50bf33b6a61e2007474c5eb95e186883887d3e1076d9796a0fc485f62",
-     "size": 18539682,
-     "updated_at": "2026-12-27",
-     "changelog": "Whats New Lucia has her own suit. Same Mark 85, formed to her height and proportions. The mod sees who you are playing and uses the right one. New arc reactor. New model and new weapon wheel icon. It sits flush on the chest of both characters. Fixes Arc reactor no longer goes…"
-    },
-    {
-     "version": "0.1.1",
-     "variant": "VIronMan",
-     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.1.1/VIronMan-0.1.1.zip",
-     "file_name": "VIronMan-0.1.1.zip",
-     "sha256": "dacaa6988c33f6422b36025793b4876c1da3ba63e92159a5165a0317c6f320ac",
-     "size": 15427989,
-     "updated_at": "2026-12-26",
-     "changelog": "Whats New Fix for failed rendering with no frame gen. Possible fix for using other frame gens other than FSR. Such as DLSS or XeSS"
-    },
-    {
-     "version": "0.1.0",
-     "variant": "VIronMan",
-     "download_url": "https://github.com/ApolloVulpez/VIronMan/releases/download/v0.1.0/VIronMan-0.1.0.zip",
-     "file_name": "VIronMan-0.1.0.zip",
-     "sha256": "c2578ef93754160f7d3d36d7b26dc149e605343a0b7cda1012dd58464575ac2d",
-     "size": 15401993,
-     "updated_at": "2026-12-25",
-     "changelog": "Initial release 0.1.0. Features - Arc reactor. A real item in the game's weapon wheel, in the slot with the binoculars and the fishing rod. - Nanotech suit. Jason taps the reactor and the Mark 85 forms around him. - Flight. Hover, cruise, boost, overdrive and supersonic, with a…"
-    }
-   ]
-  },
-  {
    "id": "sjackp--brians-boatworks-marina",
    "title": "Brians Boatworks Marina",
    "author": "sjackp",
@@ -6462,7 +6462,7 @@
    "file_name": "Brians-Boatworks-and-Marina-v2.0.2.zip",
    "sha256": "07ab7565e98d3f55d73e631dd198599e52b8b71a5f4a05889069cb65b6b7a327",
    "size": 940739,
-   "downloads": 3244,
+   "downloads": 3255,
    "versions": [
     {
      "version": "2.0.2",
@@ -6607,7 +6607,7 @@
    "file_name": "Friendzone-v1.3.6-win64.zip",
    "sha256": "a412ff3bd18b16964516fc6cf1f63bea4c93544070b5041344ddb55df45f561f",
    "size": 15387786,
-   "downloads": 2700,
+   "downloads": 2704,
    "versions": [
     {
      "version": "1.3.6",
@@ -6699,7 +6699,7 @@
    "file_name": "EnhancedGore-1.5.0.zip",
    "sha256": "83795737196b138f9f3fd29be3d1d2d3401cd60c4af2c0f609144bee4ffeec5c",
    "size": 13194025,
-   "downloads": 3216,
+   "downloads": 3256,
    "versions": [
     {
      "version": "1.5.0",
@@ -6820,7 +6820,7 @@
    "file_name": "WheelFFB-v3.1.0.zip",
    "sha256": "4d4d68633788edc77fa8be62a0e8b0d54807af58a9186ab926d8f065720b24e7",
    "size": 371620,
-   "downloads": 1048,
+   "downloads": 1049,
    "versions": [
     {
      "version": "3.1.0",
@@ -6913,7 +6913,7 @@
    "file_name": "Realistic_Guns_v11.23_NO_INSTALLER_by_Back2Back.zip",
    "sha256": "ce1e08d2b55127d82b56ce5b8c72b5e5554180a7ea99414d29f2b96d7b255005",
    "size": 379927208,
-   "downloads": 850,
+   "downloads": 862,
    "versions": [
     {
      "version": "11.23",
@@ -7023,57 +7023,6 @@
    ]
   },
   {
-   "id": "lavagnou--vicecity-uncrashed-bridge-mod",
-   "title": "Vice City Uncrashed Bridge Mod",
-   "author": "Lavagnou",
-   "version": "0.2.1",
-   "summary": "Fly the Uncrashed FPV drone in GTA VI (larp): a bridge mod that runs your own Uncrashed alongside GTA. Vibe-coded with Claude Opus 5.5.",
-   "description": "Fly the Uncrashed FPV drone in GTA VI (larp): a bridge mod that runs your own Uncrashed alongside GTA. Vibe-coded with Claude Opus 5.5.",
-   "categories": [
-    "Vehicles and driving"
-   ],
-   "license": "GPL-3.0",
-   "homepage": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod",
-   "updated_at": "2026-12-12",
-   "download_url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.2.1/vicecity-uncrashed-bridge-mod-0.2.1.zip",
-   "file_name": "vicecity-uncrashed-bridge-mod-0.2.1.zip",
-   "sha256": "382ea83f3c8c283edcf54e487f4a19f371c4b99ca62b99c365697ccc281e98d4",
-   "size": 4206137,
-   "downloads": 201,
-   "versions": [
-    {
-     "version": "0.2.1",
-     "variant": "vicecity-uncrashed-bridge-mod",
-     "download_url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.2.1/vicecity-uncrashed-bridge-mod-0.2.1.zip",
-     "file_name": "vicecity-uncrashed-bridge-mod-0.2.1.zip",
-     "sha256": "382ea83f3c8c283edcf54e487f4a19f371c4b99ca62b99c365697ccc281e98d4",
-     "size": 4206137,
-     "updated_at": "2026-12-12",
-     "changelog": "A fix for GTA's HUD, which could stay missing after a flight. Vibe-coded project, written entirely by Claude Opus 5.5. Full of bugs, lightly tested: back up your GTA save files first. Updates of Uncrashed or larp will probably break it. You need your own copy of Uncrashed on…"
-    },
-    {
-     "version": "0.2.0",
-     "variant": "vicecity-uncrashed-bridge-mod",
-     "download_url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.2.0/vicecity-uncrashed-bridge-mod-0.2.0.zip",
-     "file_name": "vicecity-uncrashed-bridge-mod-0.2.0.zip",
-     "sha256": "34b4e77271a2ef7c24902cc928a0b7f58b88fbfc0b7b1358e773a18b1e1df88d",
-     "size": 4090135,
-     "updated_at": "2026-12-12",
-     "changelog": "Your character now stays where you took off, GTA loads the city around the drone so you can fly across the whole map, GTA's HUD and autosaves are off while you fly, and the menu has a new Updates tab. Vibe-coded project, written entirely by Claude Opus 5.5. Full of bugs…"
-    },
-    {
-     "version": "0.1.0",
-     "variant": "vicecity-uncrashed-bridge-mod",
-     "download_url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.1.0/vicecity-uncrashed-bridge-mod-0.1.0.zip",
-     "file_name": "vicecity-uncrashed-bridge-mod-0.1.0.zip",
-     "sha256": "9dc228ade8808d53caf72635aadb81d0012c5ea4007b45c36f2bd1d992edd5b0",
-     "size": 4196340,
-     "updated_at": "2026-12-08",
-     "changelog": "First public version of the Vice City Uncrashed Bridge Mod: fly the Uncrashed FPV drone in GTA VI (larp). Vibe-coded project, written entirely by Claude Opus 5.5. Full of bugs, lightly tested: back up your GTA save files first. Updates of Uncrashed or larp will probably break…"
-    }
-   ]
-  },
-  {
    "id": "idannymz--supergta",
    "title": "SuperGTA",
    "author": "iDannyMZ",
@@ -7093,7 +7042,7 @@
    "file_name": "SuperGTA-v1.2.13-by-DannyMZ-without-VISE.zip",
    "sha256": "a1f3694a8ddcd9c99aa58c5228c594d3c5dd7f97e7a3b052cb1cf473d38d7092",
    "size": 12089200,
-   "downloads": 8052,
+   "downloads": 8150,
    "versions": [
     {
      "version": "1.2.13",
@@ -7225,10 +7174,61 @@
    ]
   },
   {
+   "id": "lavagnou--vicecity-uncrashed-bridge-mod",
+   "title": "Vice City Uncrashed Bridge Mod",
+   "author": "Lavagnou",
+   "version": "0.2.1",
+   "summary": "Fly the Uncrashed FPV drone in GTA VI (larp): a bridge mod that runs your own Uncrashed alongside GTA. Vibe-coded with Claude Opus 5.5.",
+   "description": "Fly the Uncrashed FPV drone in GTA VI (larp): a bridge mod that runs your own Uncrashed alongside GTA. Vibe-coded with Claude Opus 5.5.",
+   "categories": [
+    "Vehicles and driving"
+   ],
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod",
+   "updated_at": "2026-12-12",
+   "download_url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.2.1/vicecity-uncrashed-bridge-mod-0.2.1.zip",
+   "file_name": "vicecity-uncrashed-bridge-mod-0.2.1.zip",
+   "sha256": "382ea83f3c8c283edcf54e487f4a19f371c4b99ca62b99c365697ccc281e98d4",
+   "size": 4206137,
+   "downloads": 201,
+   "versions": [
+    {
+     "version": "0.2.1",
+     "variant": "vicecity-uncrashed-bridge-mod",
+     "download_url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.2.1/vicecity-uncrashed-bridge-mod-0.2.1.zip",
+     "file_name": "vicecity-uncrashed-bridge-mod-0.2.1.zip",
+     "sha256": "382ea83f3c8c283edcf54e487f4a19f371c4b99ca62b99c365697ccc281e98d4",
+     "size": 4206137,
+     "updated_at": "2026-12-12",
+     "changelog": "A fix for GTA's HUD, which could stay missing after a flight. Vibe-coded project, written entirely by Claude Opus 5.5. Full of bugs, lightly tested: back up your GTA save files first. Updates of Uncrashed or larp will probably break it. You need your own copy of Uncrashed on…"
+    },
+    {
+     "version": "0.2.0",
+     "variant": "vicecity-uncrashed-bridge-mod",
+     "download_url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.2.0/vicecity-uncrashed-bridge-mod-0.2.0.zip",
+     "file_name": "vicecity-uncrashed-bridge-mod-0.2.0.zip",
+     "sha256": "34b4e77271a2ef7c24902cc928a0b7f58b88fbfc0b7b1358e773a18b1e1df88d",
+     "size": 4090135,
+     "updated_at": "2026-12-12",
+     "changelog": "Your character now stays where you took off, GTA loads the city around the drone so you can fly across the whole map, GTA's HUD and autosaves are off while you fly, and the menu has a new Updates tab. Vibe-coded project, written entirely by Claude Opus 5.5. Full of bugs…"
+    },
+    {
+     "version": "0.1.0",
+     "variant": "vicecity-uncrashed-bridge-mod",
+     "download_url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.1.0/vicecity-uncrashed-bridge-mod-0.1.0.zip",
+     "file_name": "vicecity-uncrashed-bridge-mod-0.1.0.zip",
+     "sha256": "9dc228ade8808d53caf72635aadb81d0012c5ea4007b45c36f2bd1d992edd5b0",
+     "size": 4196340,
+     "updated_at": "2026-12-08",
+     "changelog": "First public version of the Vice City Uncrashed Bridge Mod: fly the Uncrashed FPV drone in GTA VI (larp). Vibe-coded project, written entirely by Claude Opus 5.5. Full of bugs, lightly tested: back up your GTA save files first. Updates of Uncrashed or larp will probably break…"
+    }
+   ]
+  },
+  {
    "id": "tadikwa--twinport",
    "title": "Twinport",
    "author": "tadikwa",
-   "version": "1.0.0",
+   "version": "1.0.0-rc2",
    "summary": "Co-op mod for GTA VI on VODKA 0.9.0: shared camera, split screen, and Remote Play from a single running game.",
    "description": "Co-op mod for GTA VI on VODKA 0.9.0: shared camera, split screen, and Remote Play from a single running game.",
    "categories": [
@@ -7253,31 +7253,12 @@
    "license": "MIT",
    "homepage": "https://github.com/tadikwa/twinport",
    "updated_at": "2026-12-22",
-   "download_url": "https://github.com/tadikwa/twinport/releases/download/v1.0.0/TwinPort-1.0.0-win64.zip",
-   "file_name": "TwinPort-1.0.0-win64.zip",
-   "sha256": "f2b0885eb98d832ff64a5bc7aa5861f16689da3e340da232afce6de71e145650",
-   "size": 69985182,
-   "downloads": 2621,
+   "download_url": "https://github.com/tadikwa/twinport/releases/download/v1.0.0-rc2/TwinPort-Remote-Client-0.9.0-win64.zip",
+   "file_name": "TwinPort-Remote-Client-0.9.0-win64.zip",
+   "sha256": "ccfb036256a1700145510647424ea025009454a89631221e8b28588d49cf7878",
+   "size": 55072205,
+   "downloads": 2622,
    "versions": [
-    {
-     "version": "1.0.0",
-     "variant": "TwinPort-win64",
-     "download_url": "https://github.com/tadikwa/twinport/releases/download/v1.0.0/TwinPort-1.0.0-win64.zip",
-     "file_name": "TwinPort-1.0.0-win64.zip",
-     "sha256": "f2b0885eb98d832ff64a5bc7aa5861f16689da3e340da232afce6de71e145650",
-     "size": 69985182,
-     "updated_at": "2026-12-22",
-     "changelog": "The first stable version of TwinPort, for VODKA 0.9.0. Play GTA VI together: up to four players on one screen, two in split screen, or with a friend on another PC. One PC runs the game. Download — — For whom — — — -- — -- — -- — — TwinPort-1.0.0-win64.zip — The PC that runs the…"
-    },
-    {
-     "version": "1.0.0",
-     "variant": "TwinPort-Remote-Client-0.9.0-win64",
-     "download_url": "https://github.com/tadikwa/twinport/releases/download/v1.0.0/TwinPort-Remote-Client-0.9.0-win64.zip",
-     "file_name": "TwinPort-Remote-Client-0.9.0-win64.zip",
-     "sha256": "ccfb036256a1700145510647424ea025009454a89631221e8b28588d49cf7878",
-     "size": 55072205,
-     "updated_at": "2026-12-22"
-    },
     {
      "version": "1.0.0-rc2",
      "variant": "TwinPort-Remote-Client-0.9.0-win64",
@@ -7295,6 +7276,25 @@
      "file_name": "TwinPort-1.0.0-rc2-win64.zip",
      "sha256": "6f467d0243e986af8c0138ac1fc7bb7d9c567d79ccf3bdfb34f15b17b49bdce7",
      "size": 68899457,
+     "updated_at": "2026-12-22"
+    },
+    {
+     "version": "1.0.0",
+     "variant": "TwinPort-win64",
+     "download_url": "https://github.com/tadikwa/twinport/releases/download/v1.0.0/TwinPort-1.0.0-win64.zip",
+     "file_name": "TwinPort-1.0.0-win64.zip",
+     "sha256": "f2b0885eb98d832ff64a5bc7aa5861f16689da3e340da232afce6de71e145650",
+     "size": 69985182,
+     "updated_at": "2026-12-22",
+     "changelog": "The first stable version of TwinPort, for VODKA 0.9.0. Play GTA VI together: up to four players on one screen, two in split screen, or with a friend on another PC. One PC runs the game. Download — — For whom — — — -- — -- — -- — — TwinPort-1.0.0-win64.zip — The PC that runs the…"
+    },
+    {
+     "version": "1.0.0",
+     "variant": "TwinPort-Remote-Client-0.9.0-win64",
+     "download_url": "https://github.com/tadikwa/twinport/releases/download/v1.0.0/TwinPort-Remote-Client-0.9.0-win64.zip",
+     "file_name": "TwinPort-Remote-Client-0.9.0-win64.zip",
+     "sha256": "ccfb036256a1700145510647424ea025009454a89631221e8b28588d49cf7878",
+     "size": 55072205,
      "updated_at": "2026-12-22"
     },
     {
@@ -7441,7 +7441,7 @@
    "file_name": "ViceEditor.asi",
    "sha256": "82157b1c6de039d312593d959fc4bc960de563ee4a3912a966bee8c0c681ca19",
    "size": 1566720,
-   "downloads": 477,
+   "downloads": 486,
    "versions": [
     {
      "version": "0.1.4",
@@ -7517,7 +7517,7 @@
    "file_name": "EnhancedTriggers-0.3.0.zip",
    "sha256": "66060899ed44731d3d1a49f9d49265047663bb3769be4e029b6282c2263cf4ca",
    "size": 1104819,
-   "downloads": 1528,
+   "downloads": 1530,
    "versions": [
     {
      "version": "0.3.0",
@@ -7703,7 +7703,7 @@
    "file_name": "gta6trainer-x64.zip",
    "sha256": "28ca58f4e1025ec0d38935210a09439eb13fe8e828a75fc8dc9c0ab7a530bd23",
    "size": 2528714,
-   "downloads": 3944,
+   "downloads": 3979,
    "versions": [
     {
      "version": "2026-12-27.2",
@@ -7773,7 +7773,7 @@
    "file_name": "GTA6-Tifa-VODKA.zip",
    "sha256": "cd533c8afba3c0724b37f9065c4f2f6a2f185d88ac3b91e8c94d1a20c749ea4d",
    "size": 170292338,
-   "downloads": 10156,
+   "downloads": 10180,
    "versions": [
     {
      "version": "2.1.19-pc",
@@ -7909,7 +7909,7 @@
    "file_name": "GTA6-Turkce-Yama.zip",
    "sha256": "ebdf44db2002ea0a1fa0711b32e45fbc15efd20a3a06a2509b5e13d7e69732de",
    "size": 13566325,
-   "downloads": 3053,
+   "downloads": 3054,
    "versions": [
     {
      "version": "1.1.2",
@@ -8241,7 +8241,7 @@
    "file_name": "More-Saved-Outfits-and-Rename-1.2.0.zip",
    "sha256": "2571c76aa6b74246adf9c183c5281f23a5a551541b72ef2d13e48de4b443921d",
    "size": 195128,
-   "downloads": 3624,
+   "downloads": 3633,
    "versions": [
     {
      "version": "1.2.0",
@@ -8315,7 +8315,7 @@
    "file_name": "ProneRestored-0.1.3.zip",
    "sha256": "01345ef34dd103b0a3606d92dccf63af60c4ede3c38eabb0e06cb60b94175d44",
    "size": 118016,
-   "downloads": 1677,
+   "downloads": 1678,
    "versions": [
     {
      "version": "0.1.3",
@@ -8359,7 +8359,7 @@
    "file_name": "Taxi-Leonida-v1.9.0.zip",
    "sha256": "8f6fef4c52db4311fb8bfeff23248d7a499cd66bc2ae772c4d14828971c6acec",
    "size": 4136775,
-   "downloads": 3681,
+   "downloads": 3685,
    "versions": [
     {
      "version": "1.9.0",
@@ -8482,7 +8482,7 @@
    "file_name": "Agiis-Euphoria-v7.8.0-beta.zip",
    "sha256": "514762fd670272fada92b1e8866678bc25498ccaff403fa718b113bf899f86c4",
    "size": 357701,
-   "downloads": 5481,
+   "downloads": 5496,
    "versions": [
     {
      "version": "7.8.0-beta",
@@ -8607,7 +8607,7 @@
    "file_name": "DynamicWeatherSeasons-0.9.5.zip",
    "sha256": "e8f14b1584678bf3d974d7c8208ccf2e740132b0ab482c5f7bacffc673350c5b",
    "size": 4819493,
-   "downloads": 3188,
+   "downloads": 3205,
    "versions": [
     {
      "version": "0.9.5",
@@ -8728,7 +8728,7 @@
    "file_name": "GTA-VI-Controller-Icons-v0.8.11-Windows-x64.zip",
    "sha256": "1940c962394049ecb85ee4cd7a93441e8bb074bd4a9d94f40cf64127f6fd2598",
    "size": 4398405,
-   "downloads": 3363,
+   "downloads": 3367,
    "versions": [
     {
      "version": "0.8.11",
@@ -8842,7 +8842,7 @@
    "file_name": "gta6_wheel.dll",
    "sha256": "cdff351d7871d379e7c360bc794cd4d645183f6cf1e2ce860b9d2082a34004e1",
    "size": 1323008,
-   "downloads": 2108,
+   "downloads": 2111,
    "versions": [
     {
      "version": "0.9.1",
@@ -8975,7 +8975,7 @@
    "file_name": "GTA6-Director-0.2.8-win-x64.zip",
    "sha256": "b7512d2fe60efc77c968f0fcd1e8e4f65927692ae6e892c6c3217b1922dca376",
    "size": 5928032,
-   "downloads": 284,
+   "downloads": 289,
    "versions": [
     {
      "version": "0.2.8",
@@ -9109,7 +9109,7 @@
    "file_name": "GTA6-Local-Radio.zip",
    "sha256": "7a5ddf53b8864dd088191f63ef398b069910159fbbcbe788a0b72db2f60b0205",
    "size": 1292430,
-   "downloads": 862,
+   "downloads": 886,
    "versions": [
     {
      "version": "1.3.0",
@@ -9267,7 +9267,7 @@
    "file_name": "LeonidaInteractiveMap-v1.0.0-Standalone.zip",
    "sha256": "82fbced8a4b1be555a5a09a6281c201ee8ab13f0af4555770505f29210f2b248",
    "size": 3005264,
-   "downloads": 2889,
+   "downloads": 2897,
    "versions": [
     {
      "version": "1.0.0",
@@ -9317,7 +9317,7 @@
    "file_name": "sorryofficer.luau",
    "sha256": "5334f9b63d0ef4ef11836b89ca18b7af01ec395c2a5c3ca2df00a394530708a6",
    "size": 180028,
-   "downloads": 3786,
+   "downloads": 3795,
    "versions": [
     {
      "version": "1.3.1",
@@ -9420,7 +9420,7 @@
    "file_name": "HudMeters-1.3.0.zip",
    "sha256": "68b0557050579910f03250db0591027d5f84d0b01dc0dfb3d568180f75eccdcf",
    "size": 3731137,
-   "downloads": 4003,
+   "downloads": 4007,
    "versions": [
     {
      "version": "1.3.0",
@@ -9512,7 +9512,7 @@
    "file_name": "VImenu-v1.2.2-win64.zip",
    "sha256": "c63da97d56bda4651dc261c3b7d446a6fa2e3b65c34022913cb96caa8184a57f",
    "size": 766710,
-   "downloads": 6701,
+   "downloads": 6704,
    "versions": [
     {
      "version": "1.2.2",
@@ -9655,7 +9655,7 @@
    "file_name": "DearDiary-3.8.2-Kerosene.zip",
    "sha256": "84bbcdaee16dc183f83462839112b55a82b6e132aafc26589a6e58645794ddf9",
    "size": 1254588,
-   "downloads": 445,
+   "downloads": 458,
    "versions": [
     {
      "version": "3.8.2",
@@ -9714,7 +9714,7 @@
    "file_name": "FruitBowl-v1.2.6.zip",
    "sha256": "065a42113900fa23f7d910d08e7aeb9480f7b65ba989661d5ef1d8ff0b0539de",
    "size": 1411602,
-   "downloads": 2218,
+   "downloads": 2224,
    "versions": [
     {
      "version": "1.2.6",
@@ -9840,7 +9840,7 @@
    "file_name": "LeonidaPatrol-1.1.6-FR.3.27-6Mods.zip",
    "sha256": "d677a6f65068014f89930f92fbc44f72f2767feb1880c54b9242f37741619819",
    "size": 18972549,
-   "downloads": 2986,
+   "downloads": 2997,
    "versions": [
     {
      "version": "1.1.6-fr.3.27",
@@ -9874,7 +9874,7 @@
    "file_name": "MangoMenu-1.1.0-beta.28-win64.zip",
    "sha256": "735646e1d79fbfce7a2fc69de750bf5226545ef937cdafbb09080e86faf0a9d9",
    "size": 19712358,
-   "downloads": 4317,
+   "downloads": 4327,
    "versions": [
     {
      "version": "1.1.0-beta.28",
@@ -10005,7 +10005,7 @@
    "file_name": "Mirror-Styles-1.0.3.zip",
    "sha256": "c01299e36a3d94ccdff1b3e86c6b34a03c03d569c45a5bc85ff4001b1083ee36",
    "size": 148692,
-   "downloads": 4312,
+   "downloads": 4323,
    "versions": [
     {
      "version": "1.0.3",
@@ -10077,7 +10077,7 @@
    "file_name": "TAMED-0.7.54-beta.zip",
    "sha256": "ee04f5640249d26e8e58bc955a0f672bc1b5a9ac5771e404724529fa7d9cf3c6",
    "size": 2307525,
-   "downloads": 1552,
+   "downloads": 1553,
    "versions": [
     {
      "version": "0.7.54-beta",
@@ -10170,7 +10170,7 @@
    "file_name": "VI-Presence.dll",
    "sha256": "93d1ee621ffb50c350f198249738d2809c2e1b028fde0c893cddacfe63ac9332",
    "size": 1990656,
-   "downloads": 2677,
+   "downloads": 2683,
    "versions": [
     {
      "version": "1.6.0",
@@ -10306,7 +10306,7 @@
    "file_name": "auxvi-0.10.0.zip",
    "sha256": "61b480f3e1d5e83ca658b24ba1a90a58f1cd17964ee4ee76c3f0d42fb75f3f2d",
    "size": 2861234,
-   "downloads": 7745,
+   "downloads": 7870,
    "versions": [
     {
      "version": "0.10.0",
@@ -10429,7 +10429,7 @@
    "file_name": "Extended-Trunk-Outfits-1.1.2.zip",
    "sha256": "be381e7cc5d232135fe155c618644e1685486489b850f27bde02c2db92580803",
    "size": 126802,
-   "downloads": 3721,
+   "downloads": 3726,
    "versions": [
     {
      "version": "1.1.2",
@@ -10680,7 +10680,7 @@
    "file_name": "Fumee-Drift-Volumetrique-2.3.zip",
    "sha256": "e9ebc8f941ba7c9fd9d1b0400f55f0051ea153d45a430e7da5c47fbca3791e02",
    "size": 769398,
-   "downloads": 1540,
+   "downloads": 1548,
    "versions": [
     {
      "version": "2.3",
@@ -10713,7 +10713,7 @@
    "file_name": "insidefm.asi",
    "sha256": "cc2daf62315533941503b3ae5210f7d4d3b965dc56ba9843cd8205e380239f96",
    "size": 331776,
-   "downloads": 439,
+   "downloads": 441,
    "versions": [
     {
      "version": "1.2.1",
@@ -10766,7 +10766,7 @@
    "file_name": "QuicksilverVI-0.3.0.zip",
    "sha256": "3d005b17dbd99ff473538201321df1b93c3a43dc355ecbde21d86889383e4ce6",
    "size": 241944,
-   "downloads": 3086,
+   "downloads": 3091,
    "versions": [
     {
      "version": "0.3.0",
@@ -10828,7 +10828,7 @@
    "file_name": "VHB-1.0.2.zip",
    "sha256": "d452e3b94655bd8aff9e8246bcb91dccd795c42e8ea5cbfc20c7009d39e355ad",
    "size": 59112381,
-   "downloads": 549,
+   "downloads": 553,
    "versions": [
     {
      "version": "1.0.2",
@@ -10883,7 +10883,7 @@
    "file_name": "VINCO-1.0.0-win64.zip",
    "sha256": "727c7210c730c2b41a3626a514c8b87fdbf5d9284b0be81f1d87043f7ff08cd1",
    "size": 331176823,
-   "downloads": 2485,
+   "downloads": 2496,
    "versions": [
     {
      "version": "1.0.0",
@@ -11007,7 +11007,7 @@
    "file_name": "WheelBridge-0.9.5-beta.zip",
    "sha256": "e777321a34ba484d220aeab8c450ba056c4c0b2637abc7b89288671035671316",
    "size": 6450125,
-   "downloads": 2887,
+   "downloads": 2890,
    "versions": [
     {
      "version": "0.9.5-beta",
@@ -11128,7 +11128,7 @@
    "file_name": "GTA6-RO-v1.39.zip",
    "sha256": "6cbb00d8c7e66faa60daaaa3f2a90c85d3caefd4e6ebd26ed64b84c238d407fa",
    "size": 24407532,
-   "downloads": 1580,
+   "downloads": 1584,
    "versions": [
     {
      "version": "1.39",
@@ -11294,7 +11294,7 @@
    "file_name": "Welcome-to-Miami-1.2.zip",
    "sha256": "8e989a4fa7325cd8235b08a12828c84ec70b566041f42eb167f7b14be598f18f",
    "size": 603510079,
-   "downloads": 824,
+   "downloads": 845,
    "versions": [
     {
      "version": "1.2",
@@ -11348,7 +11348,7 @@
    "file_name": "larp-bot-v1.8.4.zip",
    "sha256": "231b98485e5d7e013f8513b9947a2ad72ea166ea1ad7b9de10fbb13a9b13e4e0",
    "size": 378444,
-   "downloads": 2462,
+   "downloads": 2476,
    "versions": [
     {
      "version": "1.8.4",
@@ -11481,7 +11481,7 @@
    "file_name": "Nosee-Ink-0.3.9-ViceHook.zip",
    "sha256": "eecf68b778a9f946e0708a62e13bdac48ac75d2f7a17d5f5373385b6bb167a64",
    "size": 133270764,
-   "downloads": 1569,
+   "downloads": 1575,
    "versions": [
     {
      "version": "0.3.9",
@@ -11712,7 +11712,7 @@
    "file_name": "PersistentCars-v1.1.0.zip",
    "sha256": "4e26ded1f50f1f7e2aee5f3d4bdc4eeea1c10399783d0d095cc18c2c275afa87",
    "size": 84378756,
-   "downloads": 2601,
+   "downloads": 2603,
    "versions": [
     {
      "version": "1.1.0",
@@ -11769,7 +11769,7 @@
    "file_name": "Riptide-1.26.3-vodka-continued.zip",
    "sha256": "fb576344742fcf694bdfbfde51c7013e9527d1fe8a783906439cf44118ac7eaa",
    "size": 22128558,
-   "downloads": 5077,
+   "downloads": 5086,
    "versions": [
     {
      "version": "1.26.3",
@@ -12076,7 +12076,7 @@
    "file_name": "VI-CopBlips.dll",
    "sha256": "1279b43b10717ecc32594319e60c849efe11a66ff9c7e854452d51549fcdfd97",
    "size": 213504,
-   "downloads": 3579,
+   "downloads": 3589,
    "versions": [
     {
      "version": "1.2.0",
@@ -12178,7 +12178,7 @@
    "file_name": "Garage-Lens-0.6.0-manual.zip",
    "sha256": "980017ce83d31db93132851546f845a6486917179e63d76b76f3871b9a8ae247",
    "size": 92668850,
-   "downloads": 3590,
+   "downloads": 3599,
    "versions": [
     {
      "version": "0.6.0",
@@ -12252,7 +12252,7 @@
    "file_name": "Real-Brands-VI-v1.15.0.zip",
    "sha256": "e890ea97d7a3cf8eefbb8cfaf7ee2f36dbed00fcbe5ebfaa13eb85830dc758a2",
    "size": 438820763,
-   "downloads": 5517,
+   "downloads": 5573,
    "versions": [
     {
      "version": "1.15.0",
@@ -12375,7 +12375,7 @@
    "file_name": "vcOS-v1.0.3.zip",
    "sha256": "d553740b61e3d87c0699c5ce162b157d4567be5510eeaf8cc6bc4a9addf1a9bf",
    "size": 653344,
-   "downloads": 1124,
+   "downloads": 1129,
    "versions": [
     {
      "version": "1.0.3",
@@ -12660,7 +12660,7 @@
    "file_name": "ViceX-2.2.0.zip",
    "sha256": "e39b8c6587a873213cec9fbdb103df6147204230c926d2c8005208fd261219b1",
    "size": 6469022,
-   "downloads": 26333,
+   "downloads": 26449,
    "versions": [
     {
      "version": "2.2.0",
@@ -12748,7 +12748,7 @@
    "file_name": "CompletionistVI-v1.6.0.zip",
    "sha256": "91df14749d6fc90509387cf65788bed1bde0ea1b7e1dbfabe6e3fc2c5af892c8",
    "size": 363003,
-   "downloads": 2797,
+   "downloads": 2800,
    "versions": [
     {
      "version": "1.6.0",
@@ -12863,7 +12863,7 @@
    "file_name": "GtaSub_Native_v1.6.9.zip",
    "sha256": "ee31ea7f3b29b47d3e921f0e1ed02d93acc8e28856efdc3ec162e5af8c6efcb6",
    "size": 109748551,
-   "downloads": 148,
+   "downloads": 150,
    "versions": [
     {
      "version": "1.6.9",
@@ -12910,7 +12910,7 @@
    "file_name": "LPDFR-0.9.10.zip",
    "sha256": "0226e3a2345fbf5bf66dc471fa1c09c611c9ffffabc3e5550e1770c598b2a28f",
    "size": 3004850,
-   "downloads": 1766,
+   "downloads": 1771,
    "versions": [
     {
      "version": "0.9.10",
@@ -13133,7 +13133,7 @@
    "file_name": "Palmshift-2.0.0-win64.zip",
    "sha256": "5b8ab23e25a0b87f7bd7830fa27e974a4fed9449c508a3b52292240876b2211c",
    "size": 18953453,
-   "downloads": 7095,
+   "downloads": 7114,
    "versions": [
     {
      "version": "2.0.0",
@@ -13210,7 +13210,7 @@
    "file_name": "SimpleCamera_0.5.1.zip",
    "sha256": "7c4f72c40d23cc600d6afac9d3ad64f3074632f8847c2343d8d1d4bf45b63e91",
    "size": 866412,
-   "downloads": 1851,
+   "downloads": 1855,
    "versions": [
     {
      "version": "0.5.1",
@@ -13283,7 +13283,7 @@
    "file_name": "Vice64-0.9.0-VODKA.zip",
    "sha256": "a97a705a015ea689ad44876c205795ab6b8a385d7cbad9e8964abbb38dec568b",
    "size": 1778653,
-   "downloads": 527,
+   "downloads": 528,
    "versions": [
     {
      "version": "0.9.0",
@@ -13341,7 +13341,7 @@
    "file_name": "yt-playlist-radio-vodka-v1.0.0.zip",
    "sha256": "46d42eff23e1c34d9b5abeec803c8a3641b1fc1f749d772b6d2c59bf016a9283",
    "size": 182421,
-   "downloads": 1791,
+   "downloads": 1794,
    "versions": [
     {
      "version": "1.0.0",
@@ -13387,7 +13387,7 @@
    "file_name": "AVIator-0.19.2.zip",
    "sha256": "97da906707e769614a5c45c57360da7bfb826274aec2927367d3e8e4f410fee8",
    "size": 7338345,
-   "downloads": 346,
+   "downloads": 349,
    "versions": [
     {
      "version": "0.19.2",
@@ -13473,7 +13473,7 @@
    "file_name": "BluntMenu-v2.6.6.zip",
    "sha256": "245714c4f3c955c5544fb1366c3f0a0711d5dac00af66e63f39a0316c9b65971",
    "size": 13819591,
-   "downloads": 185,
+   "downloads": 190,
    "versions": [
     {
      "version": "2.6.6",
@@ -13593,7 +13593,7 @@
    "file_name": "YandexRadio.dll",
    "sha256": "625dcda3e0f6a722f0f66c92338e1b466fb709fcb1ee4a36fe36911d58d4674e",
    "size": 965632,
-   "downloads": 498,
+   "downloads": 499,
    "versions": [
     {
      "version": "0.3.2",
@@ -13627,7 +13627,7 @@
    "file_name": "load-where-saved-v1.3.0.zip",
    "sha256": "2233adcda60ad0dc686908d2ccd8afe04e9f728365937f2153238e5727e6c5fa",
    "size": 118740,
-   "downloads": 1599,
+   "downloads": 1605,
    "versions": [
     {
      "version": "1.3.0",
@@ -13697,7 +13697,7 @@
    "file_name": "GTA6-Arabic-v0.8.zip",
    "sha256": "c0ae8ae306908ffdd96e4eeacf5241632e03514f35d6d8e6a164ffc11508836e",
    "size": 27218931,
-   "downloads": 1675,
+   "downloads": 1678,
    "versions": [
     {
      "version": "0.8",
@@ -13814,7 +13814,7 @@
    "file_name": "Redline-1.0.9-FULL.zip",
    "sha256": "e35ac0e2b6140a508810a04639c5472fd86aa01428357e28449ec1b80703ceab",
    "size": 757754073,
-   "downloads": 3850,
+   "downloads": 3871,
    "versions": [
     {
      "version": "1.0.9",
@@ -13961,7 +13961,7 @@
    "file_name": "Duomp-manual.zip",
    "sha256": "cd847d1aedf1c382ad775f93bca65901383435c6d5dce1ae4c4093e386e8745a",
    "size": 15610104,
-   "downloads": 7868,
+   "downloads": 7879,
    "versions": [
     {
      "version": "0.4.8",
@@ -14174,7 +14174,7 @@
    "file_name": "FairWitness-0.1.2.zip",
    "sha256": "ac2ce489cc2d116c52ee28334712794bcd47644e6c19b88320c6f8aedb538906",
    "size": 28898,
-   "downloads": 762,
+   "downloads": 764,
    "versions": [
     {
      "version": "0.1.2",
@@ -14225,7 +14225,7 @@
    "file_name": "Glove-Compartment-v2.1.2.zip",
    "sha256": "8c6f3bcd3cc1204d726ea33302e5a9580af0a81a61bdc3983f5da299a95f0461",
    "size": 194766,
-   "downloads": 2801,
+   "downloads": 2820,
    "versions": [
     {
      "version": "2.1.2",
@@ -14355,7 +14355,7 @@
    "file_name": "HomeSweetHome-v0.4.2.zip",
    "sha256": "c331a1f6c586aced4d3a1de6842bc4e0282599ca393d099de43209a362c35127",
    "size": 254664,
-   "downloads": 1353,
+   "downloads": 1354,
    "versions": [
     {
      "version": "0.4.2",
@@ -14439,7 +14439,7 @@
    "file_name": "leonida-menu-pc-v0.7-pc.7.zip",
    "sha256": "d7884470104f0c9578c73e545d9eff8420af6409899622408e793097b7b5a5fc",
    "size": 1848990,
-   "downloads": 1249,
+   "downloads": 1252,
    "versions": [
     {
      "version": "0.7-pc.7",
@@ -14544,7 +14544,7 @@
    "file_name": "LuciaMorph-v0.9.1.zip",
    "sha256": "8bf9879f2b504e0f8b55411716c9cf794d72841bf5222cb06406a2bf89133b14",
    "size": 1786554,
-   "downloads": 2344,
+   "downloads": 2349,
    "versions": [
     {
      "version": "0.9.1",
@@ -14681,7 +14681,7 @@
    "file_name": "Nosee-Flash-to-Pass-6.9-ViceHook.zip",
    "sha256": "dbd2f5393fb610b095cc78e7e224479632e2c7886b964792be4d960a181114f4",
    "size": 154623,
-   "downloads": 768,
+   "downloads": 773,
    "versions": [
     {
      "version": "6.9",
@@ -14805,7 +14805,7 @@
    "file_name": "palmline-0.2.1-c5cd4f6.zip",
    "sha256": "701d5a9599c62606f0d2aa4eed1fd901e79714ccc8085ce09b1d7232ac16a2aa",
    "size": 1139904,
-   "downloads": 3575,
+   "downloads": 3576,
    "versions": [
     {
      "version": "0.2.1",
@@ -14922,7 +14922,7 @@
    "file_name": "Real-South-Florida-v1.11.4.zip",
    "sha256": "fd32184b76885433a02e792a2e58cce761e48ae0bc4b2fb56094ce3ed57964d3",
    "size": 11414439,
-   "downloads": 794,
+   "downloads": 805,
    "versions": [
     {
      "version": "1.11.4",
@@ -15043,7 +15043,7 @@
    "file_name": "ShutterSix-v0.11.2-Full-With-ShutterSixPLUS.zip",
    "sha256": "8357effb828fe60882bd8f8cdb9d7ec376ff7e5b4cb49827fc8625fb4bb8cd43",
    "size": 26883029,
-   "downloads": 942,
+   "downloads": 948,
    "versions": [
     {
      "version": "0.11.2",
@@ -15258,7 +15258,7 @@
    "file_name": "VICE-Menu-v1.1.0.zip",
    "sha256": "fa98753ede993085e4b977d27abe24127126594d10eeacf2d3655f50d0a051a8",
    "size": 6532076,
-   "downloads": 4373,
+   "downloads": 4377,
    "versions": [
     {
      "version": "1.1.0",
@@ -15305,7 +15305,7 @@
    "file_name": "CarSleep-v0.1.1.zip",
    "sha256": "1805fd770be6f5c6f6844f21e2ca1b102bcc61c55114067993feb1a0810a25a4",
    "size": 165615,
-   "downloads": 1333,
+   "downloads": 1343,
    "versions": [
     {
      "version": "0.1.1",
@@ -15364,7 +15364,7 @@
    "file_name": "ViceWide-v0.4.0.zip",
    "sha256": "6728f2bdd17906ae5d54e137b2a1fa9066aa66e9fd37fd47e7df3f96500f9177",
    "size": 248160,
-   "downloads": 503,
+   "downloads": 507,
    "versions": [
     {
      "version": "0.4.0",
@@ -15439,7 +15439,7 @@
    "file_name": "WorkshopVI-Trainer-1.3.2-windows-x64.zip",
    "sha256": "a75e5869c8e5ed4e09896406a1928c69e50c42b9b351f1c4c4fa6ae01ab225e5",
    "size": 11264926,
-   "downloads": 3221,
+   "downloads": 3226,
    "versions": [
     {
      "version": "1.3.2",
@@ -15562,7 +15562,7 @@
    "file_name": "Third-party-notices-943EAFF903.zip",
    "sha256": "6c03548b3826a0696d38c0a33b1d94752d2a29415ce234006e3cbed239db906d",
    "size": 275753,
-   "downloads": 457,
+   "downloads": 497,
    "versions": [
     {
      "version": "2.0.8",
@@ -15583,6 +15583,16 @@
      "size": 14617982,
      "updated_at": "2026-12-17",
      "changelog": "Better Radio 1.1 首次安装或更新插件时会自动下载字体。网络不稳定时，可手动下载下方的 Better-Radio-Fonts-v1.zip，不用解压，放在 Better-Radio.exe 所在的文件夹，再打开管理器安装或更新插件。 国内下载 · 管理器最新版 包内包含思源黑体、Roboto Condensed 和各自的 SIL Open Font License。仅供 Better Radio 加载，不需要安装到系统。 SHA-256…"
+    },
+    {
+     "version": "1.0.0",
+     "variant": "Better-Radio-v1.0.0-Windows-x64",
+     "download_url": "https://github.com/my-savior/Better-Radio-Releases/releases/download/v1.0.0/Better-Radio-v1.0.0-Windows-x64.zip",
+     "file_name": "Better-Radio-v1.0.0-Windows-x64.zip",
+     "sha256": "f194f8e6a77c5556dbef032420149e232f68a7d6f0baf9de8db10e746c735bf0",
+     "size": 3481687,
+     "updated_at": "2026-12-15",
+     "changelog": "在原生电台栏里选「网易云音乐」，就能听自己的歌单。日常切歌、暂停和调节音量直接看屏幕提示，想选歌或换歌单时再按 F2。 下载 Better Radio 1.0.0 联网安装包 · Windows x64 · 3.32 MiB 下载 Better-Radio-v1.0.0-Windows-x64.zip，解压后打开 Better Radio.exe。包内附一页使用指南。下方 GitHub 自动生成的 Source code 压缩包不含安装程序。 安装 1. 退出游戏，在「游戏环境」中找到常用运行器，点「安装」。 2. 按提示下载音乐组件，约 151…"
     }
    ]
   },
@@ -15618,7 +15628,7 @@
    "file_name": "BetterMoneyTransfer-v0.2.2.zip",
    "sha256": "5db4f952b9e970888e057a87959892e412b7e4f1ce8fb5f933deafdb2078e393",
    "size": 139381,
-   "downloads": 1238,
+   "downloads": 1239,
    "versions": [
     {
      "version": "0.2.2",
@@ -15662,7 +15672,7 @@
    "file_name": "DeepPockets-1.7.0.zip",
    "sha256": "460c016ebe12fabecf48a7c78a9be5f6d6ca3bf19a82640a614877d530569201",
    "size": 1748356,
-   "downloads": 833,
+   "downloads": 835,
    "versions": [
     {
      "version": "1.7.0",
@@ -15794,7 +15804,7 @@
    "file_name": "dexter-0.12.0-beta-win64.zip",
    "sha256": "c9cd22438ef1ef6012ac5435fcd096c31fa6705e23e5753584fb99ea7a218e73",
    "size": 11147119,
-   "downloads": 772,
+   "downloads": 773,
    "versions": [
     {
      "version": "0.12.0-beta",
@@ -15864,7 +15874,7 @@
    "file_name": "FightClub-v2-runner.1.zip",
    "sha256": "6bc58d5c31da6ec1e29ce168a78a46db6c882db903567a18162dddfe072edb9b",
    "size": 231145,
-   "downloads": 4124,
+   "downloads": 4131,
    "versions": [
     {
      "version": "2-runner.1",
@@ -15918,7 +15928,7 @@
    "file_name": "FishBasket-1.7.1.zip",
    "sha256": "4c326b6283e100ceefd95631d4c89ee72ca7e0ef05fe2423b87d4f7c0749b538",
    "size": 1410631,
-   "downloads": 1209,
+   "downloads": 1211,
    "versions": [
     {
      "version": "1.7.1",
@@ -16039,7 +16049,7 @@
    "file_name": "FlyingCars-1.1.0.zip",
    "sha256": "ba80684e4321fce36447d1eedc117f7ec23ce5ca7b0d1e10660232e2ed00b40d",
    "size": 171075,
-   "downloads": 1899,
+   "downloads": 1907,
    "versions": [
     {
      "version": "1.1.0",
@@ -16092,7 +16102,7 @@
    "file_name": "NetEaseRadio-v0.1.0-Windows-x64.zip",
    "sha256": "6bcc60929f5af338a585fba3a3819d9dbcd7c74513fc2f2f2bd4bf3d6377ad65",
    "size": 1309528,
-   "downloads": 572,
+   "downloads": 574,
    "versions": [
     {
      "version": "0.1.0",
@@ -16254,7 +16264,7 @@
    "file_name": "gta6-lastfm.zip",
    "sha256": "43345f5f710a6c05c9582e51c8cd9d55ef172dcebdad12fccd64cebd2b1f381f",
    "size": 953549,
-   "downloads": 1015,
+   "downloads": 1017,
    "versions": [
     {
      "version": "1.4.0",
@@ -16341,7 +16351,7 @@
    "file_name": "RadioWheel-v0.12.1-with-menyoo-page.zip",
    "sha256": "60e2ea37ce2cbb3d1b472282b4824d923d04fa62aabf320ef2bc9bfcafc4dfff",
    "size": 464021,
-   "downloads": 3384,
+   "downloads": 3390,
    "versions": [
     {
      "version": "0.12.1",
@@ -16468,7 +16478,7 @@
    "file_name": "NetEase-Radio-v0.3.0-Gift-Pack.zip",
    "sha256": "173cda1ebdea5063e3e41f9bcc13e2cc124cdd9f65befb7ccd90e6f3ce9ceab6",
    "size": 777902,
-   "downloads": 2797,
+   "downloads": 2804,
    "versions": [
     {
      "version": "0.3.0",
@@ -16552,7 +16562,7 @@
    "file_name": "Leonida-Air-0.10.2.zip",
    "sha256": "7f164cbc27d63ba66ad067ec311a1466c80f734754ba4747550772d4d44bbd52",
    "size": 801776,
-   "downloads": 800,
+   "downloads": 801,
    "versions": [
     {
      "version": "0.10.2",
@@ -16617,7 +16627,7 @@
    "file_name": "nModMenu-v1.3.3.zip",
    "sha256": "3692d6fb39c2a36a8fb128e933fb87cf3d46c3d34a8ff7c247a7bb71b495ba52",
    "size": 8583104,
-   "downloads": 1023,
+   "downloads": 1028,
    "versions": [
     {
      "version": "1.3.3",
@@ -16769,7 +16779,7 @@
    "file_name": "OverkillVI-2.0.0.zip",
    "sha256": "06fba6f9668c6b41d4c209b790b5de408063079d47cf4ec0d125a638576d8ca3",
    "size": 311536,
-   "downloads": 1810,
+   "downloads": 1819,
    "versions": [
     {
      "version": "2.0.0",
@@ -16894,7 +16904,7 @@
    "file_name": "Persistent-Makeup-1.0.0.zip",
    "sha256": "3980f96b5c6e5cf8363db7fdab1c84d91553cfdb8bb4614c4a6c18594020a6bf",
    "size": 98305,
-   "downloads": 2223,
+   "downloads": 2233,
    "versions": [
     {
      "version": "1.0.0",
@@ -16940,7 +16950,7 @@
    "file_name": "dazacode.phone-kit-0.3.0.zip",
    "sha256": "85332443295f42342b239212cfea98dff1822609f5476ad7ac627c6690140539",
    "size": 289747,
-   "downloads": 9028,
+   "downloads": 9040,
    "versions": [
     {
      "version": "0.3.0",
@@ -17048,7 +17058,7 @@
    "file_name": "RadioSubtitles_v1.1.zip",
    "sha256": "84629e1065793ab588c438c12be9d4f0b590adae005602cc6d7dad801bd41427",
    "size": 3649587,
-   "downloads": 1399,
+   "downloads": 1402,
    "versions": [
     {
      "version": "1.1",
@@ -17096,7 +17106,7 @@
    "file_name": "RealisticTrunks-1.0.2-vicehook.zip",
    "sha256": "9701628e111b9f348683ef90aecf233b2e5d19f0ade2c27736776e2b78e69df2",
    "size": 156399,
-   "downloads": 2073,
+   "downloads": 2081,
    "versions": [
     {
      "version": "1.0.2",
@@ -17210,7 +17220,7 @@
    "file_name": "Selector-1.1.0.zip",
    "sha256": "e1a451093529c2c2636e0fd67443197eeef658e29b201d46bc5e5abfb69ff08e",
    "size": 713163,
-   "downloads": 777,
+   "downloads": 778,
    "versions": [
     {
      "version": "1.1.0",
@@ -17285,7 +17295,7 @@
    "file_name": "TheBigRadVIo-v2.2.2.zip",
    "sha256": "b153648a94f45c6f8512394dd926540fa908529a38dea9452e2b8025b10dde10",
    "size": 42410305,
-   "downloads": 1012,
+   "downloads": 1014,
    "versions": [
     {
      "version": "2.2.2",
@@ -17410,7 +17420,7 @@
    "file_name": "vault-sticky-bombs-v2.5.0-vicehook.zip",
    "sha256": "ee444e67c3c98660f17ecf520d6f9dd58f39cca34987128f5e77ea4ed25c2bbe",
    "size": 78063,
-   "downloads": 1361,
+   "downloads": 1364,
    "versions": [
     {
      "version": "2.5.0-vicehook",
@@ -17540,7 +17550,7 @@
    "file_name": "VITrainer.dll",
    "sha256": "31e5cb987ee78ed0a896f952e60ce48681d0de5cc255ba0172e4ecc8b451eca0",
    "size": 2125824,
-   "downloads": 1500,
+   "downloads": 1503,
    "versions": [
     {
      "version": "1.0.0",
@@ -17575,7 +17585,7 @@
    "file_name": "ViceBox-v1.2.0-win-x64.zip",
    "sha256": "247afd4d33e8b4f28503ee2f8e148af1bd8fca9eb5de4476560b55c9a7db2313",
    "size": 1296385,
-   "downloads": 185,
+   "downloads": 189,
    "versions": [
     {
      "version": "1.2.0",
@@ -17696,7 +17706,7 @@
    "file_name": "VIda-LARP-R34-1.0.zip",
    "sha256": "4522e1e7dd511df9795aad801e73a860ddcd2f06db1cd15388bc5ad5342abeda",
    "size": 143855134,
-   "downloads": 975,
+   "downloads": 976,
    "versions": [
     {
      "version": "1.0",
@@ -17751,7 +17761,7 @@
    "file_name": "Yandaxi-0.5.0.zip",
    "sha256": "781c929e1114fa88392e2ff636dd459663c31ea652d039558ac708a20206dbb4",
    "size": 9035535,
-   "downloads": 979,
+   "downloads": 980,
    "versions": [
     {
      "version": "0.5.0",
@@ -17882,7 +17892,7 @@
    "file_name": "AutoJacketRestore.dll",
    "sha256": "241af732b9977511dfb255fe874c9df68ff4d20385ff1b5ef2a2910dc96b0278",
    "size": 34816,
-   "downloads": 778,
+   "downloads": 785,
    "versions": [
     {
      "version": "1.1.2",
@@ -17946,7 +17956,7 @@
    "file_name": "Better-ATMs-1.2.2.zip",
    "sha256": "186d396f1389ffd4fb57bc04442505e6a8f9afc5fa11e63328937f1af826029e",
    "size": 159487,
-   "downloads": 1096,
+   "downloads": 1099,
    "versions": [
     {
      "version": "1.2.2",
@@ -18025,7 +18035,7 @@
    "file_name": "BetterExhaustFlames-1.8.3.zip",
    "sha256": "c363c0d90434cf52482c0dacfb93423ac8c513d8fc31f620b4cae62817665f9d",
    "size": 122629,
-   "downloads": 1318,
+   "downloads": 1321,
    "versions": [
     {
      "version": "1.8.3",
@@ -18108,7 +18118,7 @@
    "file_name": "Better-Shopping-1.1.0.zip",
    "sha256": "9986bff5d7749f9bf0a9b2250eeddbb6bdd01aab65b9f00d22d5de3692c51f55",
    "size": 193932,
-   "downloads": 951,
+   "downloads": 959,
    "versions": [
     {
      "version": "1.1.0",
@@ -18158,7 +18168,7 @@
    "file_name": "Clerk-Shop-0.7.3.zip",
    "sha256": "fb1d37eb3288eeb82971dba8b246cde1d5866e61b4c467a53fc02351fabb39d2",
    "size": 155225,
-   "downloads": 1283,
+   "downloads": 1284,
    "versions": [
     {
      "version": "0.7.3",
@@ -18241,7 +18251,7 @@
    "file_name": "CoilFSD-v2.3.0.zip",
    "sha256": "738085fda073a7c4e51680606ee12970fb4f1ce40b0aecae2d87623412ece940",
    "size": 410493,
-   "downloads": 934,
+   "downloads": 936,
    "versions": [
     {
      "version": "2.3.0",
@@ -18643,7 +18653,7 @@
    "file_name": "LoronsoDev-GTA6-mods-1.2.1.zip",
    "sha256": "5f21459033fbf646657aa453da10a5f2fb7104d34b90f257b75eb34ef38925c8",
    "size": 394447,
-   "downloads": 2574,
+   "downloads": 2578,
    "versions": [
     {
      "version": "1.2.1",
@@ -18888,7 +18898,7 @@
    "file_name": "GTA6Lens-0.2.1-Windows.zip",
    "sha256": "1c9d218c69e4e592b4c965175e9f3197c5efd1c3861386cd60ff3847517912c6",
    "size": 190146451,
-   "downloads": 104,
+   "downloads": 105,
    "versions": [
     {
      "version": "0.2.1",
@@ -18954,7 +18964,7 @@
    "file_name": "GTA6Wheel-0.14.0-preview-win-x64.zip",
    "sha256": "fff559f21a3f2007be8bb65d4021bb52b7d963b90c88ec8814e655e8a2b17315",
    "size": 73556173,
-   "downloads": 589,
+   "downloads": 590,
    "versions": [
     {
      "version": "0.14.0-preview",
@@ -19086,7 +19096,7 @@
    "file_name": "HearClear-v3.4.35-windows-x64.zip",
    "sha256": "434bf6c741dc5de9742805ad4490aae541e536a9cd796640d566b46b680d1adc",
    "size": 62463373,
-   "downloads": 303,
+   "downloads": 485,
    "versions": [
     {
      "version": "3.4.35",
@@ -19219,7 +19229,7 @@
    "file_name": "LeonidaViva-2.1-Completo.zip",
    "sha256": "593570818025ef3c7a9318bbb5e635f861e63127ef651cb9417e40f27c9424f6",
    "size": 31197975,
-   "downloads": 259,
+   "downloads": 265,
    "versions": [
     {
      "version": "2.1",
@@ -19250,7 +19260,7 @@
    "file_name": "leonida-news-0.12.0.zip",
    "sha256": "e4b218326acf3a2333ff5eb698df6353b5d2924c5ccf4ddadcfc0b6c38395c87",
    "size": 298048,
-   "downloads": 621,
+   "downloads": 622,
    "versions": [
     {
      "version": "0.12.0",
@@ -19365,7 +19375,7 @@
    "file_name": "lightbar.luau",
    "sha256": "50b0e0f1689d2a7fdbde46bdb531f1655cd76009f1bbc2254790ea522fecd267",
    "size": 34482,
-   "downloads": 1691,
+   "downloads": 1693,
    "versions": [
     {
      "version": "1.4.0",
@@ -19449,7 +19459,7 @@
    "file_name": "NetEaseRadio_v2.5.4_clean.zip",
    "sha256": "2ccdb9761daaa97cdcf04e3b561bbcf3e237e5d426cee11900d1a851836d948f",
    "size": 32379572,
-   "downloads": 1476,
+   "downloads": 1481,
    "versions": [
     {
      "version": "2.5.4",
@@ -19628,7 +19638,7 @@
    "file_name": "Patchbay-Drone-models-0.73.5.zip",
    "sha256": "5a60e7fcae2dfabd50721b4dbf87d623f90de13b49648211340b4198d99cf8fa",
    "size": 55255900,
-   "downloads": 1301,
+   "downloads": 1303,
    "versions": [
     {
      "version": "0.73.5",
@@ -19823,7 +19833,7 @@
    "file_name": "radio-subs-0.2.1-beta.zip",
    "sha256": "39e1b945e3b3cdc2450d6c761a5c407337317ae14edad27a29ccd00195434f2c",
    "size": 99285292,
-   "downloads": 406,
+   "downloads": 411,
    "versions": [
     {
      "version": "0.2.1-beta",
@@ -19902,7 +19912,7 @@
    "file_name": "RemoveStore.dll",
    "sha256": "948072143ca6cf400ffe9e4bc9ab34852cfd10d7ccd3d422cd403a33009c7cf4",
    "size": 184320,
-   "downloads": 937,
+   "downloads": 938,
    "versions": [
     {
      "version": "release",
@@ -19936,7 +19946,7 @@
    "file_name": "RydeMe.v0.6.2.zip",
    "sha256": "acea5de169e28258aa38704875db66820c93287b94818df8a11ee8ea9518eda1",
    "size": 5857994,
-   "downloads": 509,
+   "downloads": 511,
    "versions": [
     {
      "version": "0.6.2",
@@ -20198,7 +20208,7 @@
    "file_name": "Too-Much-Baggage-v2.1.2.zip",
    "sha256": "c6d3c5b156aacd3034b9db4ce5be68d748fece372dd8af0b334e0f1938f29aa7",
    "size": 176212,
-   "downloads": 2965,
+   "downloads": 2973,
    "versions": [
     {
      "version": "2.1.2",
@@ -20329,7 +20339,7 @@
    "file_name": "gta6master.dll",
    "sha256": "197012ec47b17fefce088e7075794d8ae84aa507fdc5f520d7d0f490bf3852f9",
    "size": 19604651,
-   "downloads": 673,
+   "downloads": 674,
    "versions": [
     {
      "version": "vodka-v0.1.0",
@@ -20372,7 +20382,7 @@
    "file_name": "VehicleMissions-v1.74-runner.1.zip",
    "sha256": "a2c183194dc30f98e33b0ed063dcef61e20b13360398a6d181f342aee53a2b13",
    "size": 435569,
-   "downloads": 1209,
+   "downloads": 1215,
    "versions": [
     {
      "version": "1.74-runner.1",
@@ -20465,7 +20475,7 @@
    "file_name": "ViceWars-1.1.0.zip",
    "sha256": "6546404e87a52ae7468db73a8ae5a957b2e4f3b5c83a0ea7c676dd28cd2894f2",
    "size": 1013504,
-   "downloads": 1420,
+   "downloads": 1421,
    "versions": [
     {
      "version": "1.1.0",
@@ -20585,7 +20595,7 @@
    "file_name": "Bundle-Vice.zip",
    "sha256": "9fd973f8d38a30e07fdda6555d887d075dc25d21df8c64bfa77b47a334ec9610",
    "size": 119724162,
-   "downloads": 265,
+   "downloads": 270,
    "versions": [
     {
      "version": "2.2.0",
@@ -20671,7 +20681,7 @@
    "file_name": "ViceRestoration-v1.0.0.zip",
    "sha256": "623ebdec0b14079a896711f264af3071a0892a6f04ded95812877b28a898a337",
    "size": 453285,
-   "downloads": 1217,
+   "downloads": 1220,
    "versions": [
     {
      "version": "1.0.0",
@@ -20714,7 +20724,7 @@
    "file_name": "CodeTap-v1.0.0-runner.1.zip",
    "sha256": "55e397e39183ccc2e11dcc4339a21a97b482fc36cb9658b487c1645467d1c1e1",
    "size": 1688709,
-   "downloads": 740,
+   "downloads": 745,
    "versions": [
     {
      "version": "1.0.0-runner.1",
@@ -20872,7 +20882,7 @@
    "file_name": "GTA6-Custom-Radio-v0.1.0-win64.zip",
    "sha256": "bd0ebe6c2ca6524a2cab703a03ae170b023eda78d147fc85cbcaeed0d1b48211",
    "size": 3346385,
-   "downloads": 221,
+   "downloads": 223,
    "versions": [
     {
      "version": "0.1.0",
@@ -20903,7 +20913,7 @@
    "file_name": "DrivingOverhaul-v0.5.0.zip",
    "sha256": "fd2dc1b82a0b820ff6b6da102e880cbff7b64b3aaac5607b383a1ce6c6b1d1b1",
    "size": 3982703,
-   "downloads": 909,
+   "downloads": 912,
    "versions": [
     {
      "version": "0.5.0",
@@ -21027,7 +21037,7 @@
    "file_name": "honest-races-v1.0.0.zip",
    "sha256": "a18950ff24ec42ed6a1f91f425e882272c81d7a6e575894908d4221927e0065a",
    "size": 99194,
-   "downloads": 558,
+   "downloads": 559,
    "versions": [
     {
      "version": "1.0.0",
@@ -21072,7 +21082,7 @@
    "file_name": "HonorEditor-1.1.1-EasySetup.zip",
    "sha256": "cd112767bc82476dc700780d9d110367f4e90bcf888a7f1cf8f9b8934485f7bc",
    "size": 22481,
-   "downloads": 4026,
+   "downloads": 4031,
    "versions": [
     {
      "version": "1.1.1",
@@ -21164,7 +21174,7 @@
    "file_name": "NoRelationship-1.0.1-EasySetup.zip",
    "sha256": "48b4339d4f5660aabe6ff5477629d1d3af33452a24f60c73981986c8f2c0a0d7",
    "size": 22822,
-   "downloads": 2095,
+   "downloads": 2099,
    "versions": [
     {
      "version": "1.0.1",
@@ -21417,7 +21427,7 @@
    "file_name": "HeliInvertYAxis-v1.0.zip",
    "sha256": "63c080dc7e4faa85b531ea131cca4c715c7e7fa6b3ea75448f47ff06e4746038",
    "size": 9302,
-   "downloads": 749,
+   "downloads": 751,
    "versions": [
     {
      "version": "1.0",
@@ -21452,7 +21462,7 @@
    "file_name": "IncreasedStashBagSize-VISE.zip",
    "sha256": "6a117e405840713cf3307e8329bc7e07fb47cbc8a75e64497bdf26176daece48",
    "size": 79180,
-   "downloads": 377,
+   "downloads": 378,
    "versions": [
     {
      "version": "1.0",
@@ -21531,7 +21541,7 @@
    "file_name": "KronosTrueTraffic.asi",
    "sha256": "55375e96ed36482ac9382689300bad8e397df0d4d114eff7e7ca3a926ee1f276",
    "size": 211456,
-   "downloads": 320,
+   "downloads": 321,
    "versions": [
     {
      "version": "Release",
@@ -21605,7 +21615,7 @@
    "file_name": "Modesty-v0.23.1-runner.1.zip",
    "sha256": "0d595885465c554580422d09095b578b60c084d7edd7c82591515cd6a0eea2e5",
    "size": 115037,
-   "downloads": 757,
+   "downloads": 761,
    "versions": [
     {
      "version": "0.23.1-runner.1",
@@ -21658,7 +21668,7 @@
    "file_name": "OpenVault-0.2.0-build9.zip",
    "sha256": "e58a5df2f4c09c0f124f95c32e5ed2f3368ca8855b526e14be0c37967d4f54fd",
    "size": 187887,
-   "downloads": 2829,
+   "downloads": 2834,
    "versions": [
     {
      "version": "build-9",
@@ -21761,7 +21771,7 @@
    "file_name": "PoolPlus-3.0.0.zip",
    "sha256": "c9c0f8397811b0554faeadf7c276172e6ea898f98796626e0ee66f81f76c1f27",
    "size": 287130,
-   "downloads": 747,
+   "downloads": 748,
    "versions": [
     {
      "version": "3.0.0",
@@ -21822,7 +21832,7 @@
    "file_name": "ProtocolBurnout.dll",
    "sha256": "86fc0dd9eb6bfc2ed5df8fe1771fbd9229b63d5edabeafa0bf6272702fb7b13e",
    "size": 1775616,
-   "downloads": 359,
+   "downloads": 395,
    "versions": [
     {
      "version": "0.7.2",
@@ -21991,7 +22001,7 @@
    "file_name": "Real-Apps-VI-v1.8.1.zip",
    "sha256": "732328a7e2b16f37ea2277022a94ad0d2fe26c934651039b8da3c7b2a2640744",
    "size": 3571494,
-   "downloads": 1078,
+   "downloads": 1083,
    "versions": [
     {
      "version": "1.8.1",
@@ -22124,7 +22134,7 @@
    "file_name": "Real-iPhone-v1.3.1.zip",
    "sha256": "9c9fb01808dc7df558dcce78063ac515898ab6e537bf748a8827c6ea3e51d623",
    "size": 4797904,
-   "downloads": 719,
+   "downloads": 725,
    "versions": [
     {
      "version": "1.3.1",
@@ -22248,7 +22258,7 @@
    "file_name": "Real-Miami-Signage-v2.3.2.zip",
    "sha256": "25ff73c26c5fcf13837962e27d7b957795fd4fafd416b28b0198c1afed943bc7",
    "size": 1161218346,
-   "downloads": 667,
+   "downloads": 669,
    "versions": [
     {
      "version": "2.3.2",
@@ -22459,7 +22469,7 @@
    "file_name": "SandboxMode-0.5.1.zip",
    "sha256": "690eb586aa6805ecc38e53b20195e5b8cdc1fee7cba435a1ff93f49ad8882764",
    "size": 2689129,
-   "downloads": 215,
+   "downloads": 218,
    "versions": [
     {
      "version": "0.5.1",
@@ -22505,7 +22515,7 @@
    "file_name": "SmartTrunk-Kerosene-1.1.2.zip",
    "sha256": "abb00fae634181d887a0d6e22460215e33cd362c38a0d43c6e39e99b7fa61edf",
    "size": 139105,
-   "downloads": 437,
+   "downloads": 441,
    "versions": [
     {
      "version": "1.1.2",
@@ -22616,7 +22626,7 @@
    "file_name": "Surfnida-Beta-0.84.zip",
    "sha256": "7059ae77a205887c894c79849c49d3d1285d162c7ed9f7e68f493af67512ca33",
    "size": 27185222,
-   "downloads": 699,
+   "downloads": 702,
    "versions": [
     {
      "version": "0.84",
@@ -22720,7 +22730,7 @@
    "file_name": "TwoCarGarages-1.1.9.zip",
    "sha256": "944f091b63829af78b70f42f2661e89ec74f0a7da1fd6c0da815670f9e1cdb25",
    "size": 59113,
-   "downloads": 909,
+   "downloads": 913,
    "versions": [
     {
      "version": "1.1.9",
@@ -22845,7 +22855,7 @@
    "file_name": "Veyron-0.7.2-windows-x64.zip",
    "sha256": "814f06ac25fb16a491dd9815f38858be94082a129fb3bab50f69d828102d2741",
    "size": 842327,
-   "downloads": 973,
+   "downloads": 977,
    "versions": [
     {
      "version": "0.7.2",
@@ -23063,7 +23073,7 @@
    "file_name": "VISF-Mod-x64.7z",
    "sha256": "5e8116976eb6e381edf94cd927b03c79791c30e57e04d4fa2daa752cdce144ce",
    "size": 91992112,
-   "downloads": 639,
+   "downloads": 641,
    "versions": [
     {
      "version": "VISF",
@@ -23081,7 +23091,7 @@
    "id": "naveeleal--vitamins",
    "title": "VItamins",
    "author": "NaveeleaL",
-   "version": "merge-da-bags-v1.1.0",
+   "version": "running-on-fumes-v1.0.3",
    "summary": "Small mods for GTA VI story mode",
    "description": "Small mods for GTA VI story mode",
    "categories": [
@@ -23105,21 +23115,21 @@
    "license": "MIT",
    "homepage": "https://github.com/NaveeleaL/VItamins",
    "updated_at": "2026-12-27",
-   "download_url": "https://github.com/NaveeleaL/VItamins/releases/download/merge-da-bags-v1.1.0/Merge_Da_Bags_1.1.0.zip",
-   "file_name": "Merge_Da_Bags_1.1.0.zip",
-   "sha256": "652b395921916a2e23097a9b2e93b188a194fd229b9523f04285d68682bb2a20",
-   "size": 40296,
-   "downloads": 269,
+   "download_url": "https://github.com/NaveeleaL/VItamins/releases/download/running-on-fumes-v1.0.3/Running_on_Fumes_1.0.3.zip",
+   "file_name": "Running_on_Fumes_1.0.3.zip",
+   "sha256": "f91e67321abd2ba32dc4703d22a48b99e22754e1e3abb9ca4b51961474544ec4",
+   "size": 72075,
+   "downloads": 276,
    "versions": [
     {
-     "version": "merge-da-bags-v1.1.0",
-     "variant": "Merge_Da_Bags_1.1.0",
-     "download_url": "https://github.com/NaveeleaL/VItamins/releases/download/merge-da-bags-v1.1.0/Merge_Da_Bags_1.1.0.zip",
-     "file_name": "Merge_Da_Bags_1.1.0.zip",
-     "sha256": "652b395921916a2e23097a9b2e93b188a194fd229b9523f04285d68682bb2a20",
-     "size": 40296,
+     "version": "running-on-fumes-v1.0.3",
+     "variant": "Running_on_Fumes_1.0.3",
+     "download_url": "https://github.com/NaveeleaL/VItamins/releases/download/running-on-fumes-v1.0.3/Running_on_Fumes_1.0.3.zip",
+     "file_name": "Running_on_Fumes_1.0.3.zip",
+     "sha256": "f91e67321abd2ba32dc4703d22a48b99e22754e1e3abb9ca4b51961474544ec4",
+     "size": 72075,
      "updated_at": "2026-12-27",
-     "changelog": "1.1.0 - Controller support: stand at the open trunk of your own car and press D-pad right. With my mod Hitch Your Stash it also works at the back of a trailer. Everywhere else the button still belongs to the game. - A prompt at the trunk shows you the button, or Page Down on…"
+     "changelog": "1.0.3 - At the open trunk of a car, E no longer pours gas while you're holding a gas can. It opens the game's storage there, and until now it did both at once. You can still pour from the side, or from behind with the trunk closed. - Goes together with my new mod Pop the Trunk…"
     },
     {
      "version": "pop-the-trunk-v1.0.0",
@@ -23132,14 +23142,14 @@
      "changelog": "First release of Pop the Trunk: store several gas cans in the trunk of your own cars. - One storage for all your cars, for 1 to 20 cans - Each can keeps exactly the gas that was in it - Keyboard and controller, pick your own key and button in the menu - Sits right below the…"
     },
     {
-     "version": "running-on-fumes-v1.0.3",
-     "variant": "Running_on_Fumes_1.0.3",
-     "download_url": "https://github.com/NaveeleaL/VItamins/releases/download/running-on-fumes-v1.0.3/Running_on_Fumes_1.0.3.zip",
-     "file_name": "Running_on_Fumes_1.0.3.zip",
-     "sha256": "f91e67321abd2ba32dc4703d22a48b99e22754e1e3abb9ca4b51961474544ec4",
-     "size": 72075,
+     "version": "merge-da-bags-v1.1.0",
+     "variant": "Merge_Da_Bags_1.1.0",
+     "download_url": "https://github.com/NaveeleaL/VItamins/releases/download/merge-da-bags-v1.1.0/Merge_Da_Bags_1.1.0.zip",
+     "file_name": "Merge_Da_Bags_1.1.0.zip",
+     "sha256": "652b395921916a2e23097a9b2e93b188a194fd229b9523f04285d68682bb2a20",
+     "size": 40296,
      "updated_at": "2026-12-27",
-     "changelog": "1.0.3 - At the open trunk of a car, E no longer pours gas while you're holding a gas can. It opens the game's storage there, and until now it did both at once. You can still pour from the side, or from behind with the trunk closed. - Goes together with my new mod Pop the Trunk…"
+     "changelog": "1.1.0 - Controller support: stand at the open trunk of your own car and press D-pad right. With my mod Hitch Your Stash it also works at the back of a trailer. Everywhere else the button still belongs to the game. - A prompt at the trunk shows you the button, or Page Down on…"
     },
     {
      "version": "hitch-your-stash-v1.0.0",
@@ -23256,7 +23266,7 @@
    "file_name": "WardrobeFreedom-1.2.0.zip",
    "sha256": "3ebbe0e4359f36233bb18439599cee0accadf835af03c5e2fde3ba0a8b3c958e",
    "size": 235957,
-   "downloads": 987,
+   "downloads": 988,
    "versions": [
     {
      "version": "1.2.0",
@@ -23267,16 +23277,6 @@
      "size": 235957,
      "updated_at": "2026-12-25",
      "changelog": "Download WardrobeFreedom-1.2.0.zip below for the ready-to-install ASI. Wardrobe Freedom 1.2.0 remembers what you took off and works without opening the wardrobe. - Clothes are remembered. Removed clothes are saved per character and outfit in WardrobeFreedom.removed.txt next to…"
-    },
-    {
-     "version": "1.1.0",
-     "variant": "WardrobeFreedom",
-     "download_url": "https://github.com/RazerCodes/WardrobeFreedom/releases/download/v1.1.0/WardrobeFreedom-1.1.0.zip",
-     "file_name": "WardrobeFreedom-1.1.0.zip",
-     "sha256": "3cc70cf33bfd702244e3f7df96d1019289b0ef3485f29873fd15bfb6b175ff22",
-     "size": 140844,
-     "updated_at": "2026-12-23",
-     "changelog": "Wardrobe Freedom 1.1.0 adds keyboard controls to the original GTA VI Story Mode wardrobe. Press U to toggle upper clothing and O for lower clothing. L3 and R3 continue to work. The native wardrobe footer switches its hints between keyboard and controller. The original Rename…"
     },
     {
      "version": "2.0.0-rc.6",
@@ -23297,6 +23297,16 @@
      "size": 138905,
      "updated_at": "2026-12-23",
      "changelog": "This Windows x64 release candidate adds L3 and R3 clothing toggles to the original GTA VI Story Mode wardrobe. RC5 restores the L3 prompt and toggle on the active wardrobe page. The game's Rename action keeps priority. Requirements: GTA VI 1.0.2.1 and VISE 0.9.8 or a compatible…"
+    },
+    {
+     "version": "1.1.0",
+     "variant": "WardrobeFreedom",
+     "download_url": "https://github.com/RazerCodes/WardrobeFreedom/releases/download/v1.1.0/WardrobeFreedom-1.1.0.zip",
+     "file_name": "WardrobeFreedom-1.1.0.zip",
+     "sha256": "3cc70cf33bfd702244e3f7df96d1019289b0ef3485f29873fd15bfb6b175ff22",
+     "size": 140844,
+     "updated_at": "2026-12-23",
+     "changelog": "Wardrobe Freedom 1.1.0 adds keyboard controls to the original GTA VI Story Mode wardrobe. Press U to toggle upper clothing and O for lower clothing. L3 and R3 continue to work. The native wardrobe footer switches its hints between keyboard and controller. The original Rename…"
     }
    ]
   },
@@ -23348,7 +23358,7 @@
    "file_name": "ANWindonesia_v1.2.1-VODKA.zip",
    "sha256": "4fca835651b82de42253b6466e2e8b79d335298ac6325bd16c586bb253d2cc28",
    "size": 11808853,
-   "downloads": 489,
+   "downloads": 491,
    "versions": [
     {
      "version": "1.2.1",
@@ -23458,7 +23468,7 @@
    "file_name": "Doloresgotchi-VISE-1.0.0.zip",
    "sha256": "7bb6034058ed0e34ce3a3016470cdd821a5a45d28c072327b3a57b8f18e74b59",
    "size": 482590,
-   "downloads": 136,
+   "downloads": 139,
    "versions": [
     {
      "version": "1.0.0",
@@ -23693,7 +23703,7 @@
    "file_name": "vi_radio.zip",
    "sha256": "ac12dfaf6f3fe92fb8bed89dd8cc892cf82ae3079f74e168013ad2d376d9645d",
    "size": 427254,
-   "downloads": 843,
+   "downloads": 845,
    "versions": [
     {
      "version": "0.4.0",
@@ -23756,7 +23766,7 @@
    "file_name": "adaptive_fps_guardian.luau",
    "sha256": "69f809a5cbfab26c1b2665f709ee285cbf0500d79b165b2ef599453d99d87355",
    "size": 45783,
-   "downloads": 523,
+   "downloads": 526,
    "versions": [
     {
      "version": "1.0.1",
@@ -23799,7 +23809,7 @@
    "file_name": "companion-pets-v1.0.4.zip",
    "sha256": "82e2c8e21c05c5056b540115708141dab1834877672ad0e89280bfa54c4b4c0d",
    "size": 271024,
-   "downloads": 579,
+   "downloads": 582,
    "versions": [
     {
      "version": "1.0.4",
@@ -24123,7 +24133,7 @@
    "file_name": "RelationshipEditor-1.0.1-EasySetup.zip",
    "sha256": "ff02aeaf642a2f540f4d316009242199f3ce47e03264e8bd0431ca107d592c8c",
    "size": 22905,
-   "downloads": 1174,
+   "downloads": 1177,
    "versions": [
     {
      "version": "1.0.1",
@@ -24182,7 +24192,7 @@
    "file_name": "gta6-ukrainian-localization.zip",
    "sha256": "be880a8c3ba21f1213070ccfbc5706452249a6211efc2a7141ef605d4a609307",
    "size": 15362583,
-   "downloads": 183,
+   "downloads": 185,
    "versions": [
     {
      "version": "1.0.3",
@@ -24283,7 +24293,7 @@
    "file_name": "MinuoRadio-v1.26.zip",
    "sha256": "9b58143b343af377d0ece0635a66ac87d62409eec26f6fe83cf67cc4c059cb61",
    "size": 2025529,
-   "downloads": 143,
+   "downloads": 144,
    "versions": [
     {
      "version": "1.26",
@@ -24451,7 +24461,7 @@
    "file_name": "GTA6FLOODMODMP-Mod.zip",
    "sha256": "983cfe58f53da6bbeed9ed17ecf47b0a9ddf5a45dbb16b19cd0662f208480886",
    "size": 198178,
-   "downloads": 630,
+   "downloads": 631,
    "versions": [
     {
      "version": "Mod",
@@ -24497,7 +24507,7 @@
    "file_name": "HearClear-v3.4.35-windows-x64.zip",
    "sha256": "434bf6c741dc5de9742805ad4490aae541e536a9cd796640d566b46b680d1adc",
    "size": 62463373,
-   "downloads": 191,
+   "downloads": 266,
    "versions": [
     {
      "version": "3.4.35",
@@ -24633,7 +24643,7 @@
    "file_name": "MandysCharacterStudio-v0.1.63.zip",
    "sha256": "22899fe974b3d2f62a82cd35a921ebac47d423466cf31ed896678e35157bbe20",
    "size": 20132489,
-   "downloads": 1186,
+   "downloads": 1194,
    "versions": [
     {
      "version": "0.1.63",
@@ -24874,7 +24884,7 @@
    "file_name": "maresia-3.0.0-windows-vicehook.zip",
    "sha256": "50910f4e6a1ed4dba940518d81a4258353781399b15d074c2dd122f76702c750",
    "size": 5145645,
-   "downloads": 828,
+   "downloads": 830,
    "versions": [
     {
      "version": "3.0.0",
@@ -25207,7 +25217,7 @@
    "file_name": "Octane-2.2.0-VISE.zip",
    "sha256": "53b2c71feca806dffb3a7a864918864dad1bf742bbc5f57f6627b1c6345f772c",
    "size": 1561201,
-   "downloads": 1041,
+   "downloads": 1043,
    "versions": [
     {
      "version": "2.2.0",
@@ -25380,7 +25390,7 @@
    "file_name": "PersistentBodyguard-v1.2.0.zip",
    "sha256": "5bc82d281dffc8772fba1da3d1b36dd1a5ad90b206fb1610dec508113c25e200",
    "size": 1997616,
-   "downloads": 2936,
+   "downloads": 2942,
    "versions": [
     {
      "version": "1.2.0",
@@ -25503,7 +25513,7 @@
    "file_name": "Rampages-1.3.1-runner.1.zip",
    "sha256": "c0d7a6e97e3bc1c90268edacc1c159b83dc549637a24233faf00cc944137014a",
    "size": 563955,
-   "downloads": 1619,
+   "downloads": 1622,
    "versions": [
     {
      "version": "1.3.1-runner.1",
@@ -25579,7 +25589,7 @@
    "file_name": "Skyline-PengVIn.zip",
    "sha256": "42777ca93e8fde39db2ec388a066911a1279f024d9718e0338574f7fab9ed4e4",
    "size": 3275352,
-   "downloads": 588,
+   "downloads": 590,
    "versions": [
     {
      "version": "0.5.1",
@@ -25663,7 +25673,7 @@
    "file_name": "SpiderVI-v0.1.zip",
    "sha256": "9f78f322e0612f4afb4a3b2bf348ee6cf82fcb07e5b5cf00937ed51ca6b47488",
    "size": 5129804,
-   "downloads": 444,
+   "downloads": 450,
    "versions": [
     {
      "version": "0.1",
@@ -25743,7 +25753,7 @@
    "file_name": "street-names-0.8.2.zip",
    "sha256": "94e83cf438b4825093502df568a8650cf02a3912d33bb8dc45e825d5b2d7e296",
    "size": 173822,
-   "downloads": 412,
+   "downloads": 416,
    "versions": [
     {
      "version": "0.8.2",
@@ -25868,7 +25878,7 @@
    "file_name": "Sundial-0.3.2.zip",
    "sha256": "9ba0a06c467cd7b97fa4464ed3c71605adfe5ad7d210929f9f9a24ea1d587e1d",
    "size": 178515,
-   "downloads": 862,
+   "downloads": 864,
    "versions": [
     {
      "version": "0.3.2",
@@ -25918,7 +25928,7 @@
    "file_name": "That-RV-Life-v0.9.0.zip",
    "sha256": "e6b9ddae8bc7ab6551d697cd3735fd49d8f2af8d0d8c2808cf452d406f76fce7",
    "size": 2425749,
-   "downloads": 393,
+   "downloads": 395,
    "versions": [
     {
      "version": "0.9.0",
@@ -26332,7 +26342,7 @@
    "file_name": "WaitYourTurn.1.2.0.zip",
    "sha256": "702d1806ac9570d3e8def5fe9e3e222da65f204e7a26a289d04679aa04c59830",
    "size": 144183,
-   "downloads": 285,
+   "downloads": 289,
    "versions": [
     {
      "version": "1.2.0",
@@ -26386,7 +26396,7 @@
    "file_name": "1World-Dashboard-2.4.0.zip",
    "sha256": "d4ffda2ec6fb3b4e20946df7c7672094d63023c0e4a0fe920b849191ff271942",
    "size": 947131,
-   "downloads": 234,
+   "downloads": 237,
    "versions": [
     {
      "version": "2.4.0",
@@ -26522,7 +26532,7 @@
    "file_name": "AftermathVI-1.0.0-win64.zip",
    "sha256": "fe038ad3d07ae0ff68147ebba575abe444ecfe2ac34b27cd516e82ed1a0f4145",
    "size": 256076,
-   "downloads": 263,
+   "downloads": 264,
    "versions": [
     {
      "version": "1.0.0",
@@ -26592,7 +26602,7 @@
    "file_name": "BikeStripper-1.1.0.zip",
    "sha256": "dbc275413fd051c1a9e2b191b21b3f931268066a8e7c73a3fdf4d4e6eca31069",
    "size": 115203,
-   "downloads": 649,
+   "downloads": 650,
    "versions": [
     {
      "version": "1.1.0",
@@ -26645,7 +26655,7 @@
    "file_name": "BitVice-0.5.1.zip",
    "sha256": "a03dbcd5deb7891a5f94a4598b47b42be7d2dd17ae86095f2b277252adc9be46",
    "size": 4770163,
-   "downloads": 280,
+   "downloads": 282,
    "versions": [
     {
      "version": "0.5.1",
@@ -26765,7 +26775,7 @@
    "file_name": "bumper-stickers-0.2.0.zip",
    "sha256": "2514b1e6404f42c542288ad0343178f3fbda9c2d3613fc84fb41be748c540bbd",
    "size": 205309,
-   "downloads": 211,
+   "downloads": 217,
    "versions": [
     {
      "version": "0.2.0",
@@ -26979,7 +26989,7 @@
    "file_name": "Car-Slots-0.8.1.zip",
    "sha256": "04e3bc4e06bd8fc7d92d35a26464e3cec703c82c3b5bfb2a53b9770233875c30",
    "size": 357349,
-   "downloads": 326,
+   "downloads": 327,
    "versions": [
     {
      "version": "0.8.1",
@@ -27023,7 +27033,7 @@
    "file_name": "CineCam-2.1.2.zip",
    "sha256": "9c1c6e07aac9f3465db751ff602636ab1e0624181737fb1a1abfbf52ced4f548",
    "size": 22835595,
-   "downloads": 1488,
+   "downloads": 1494,
    "versions": [
     {
      "version": "2.1.2",
@@ -27215,16 +27225,6 @@
      "updated_at": "2026-12-09"
     },
     {
-     "version": "addon-v1.1.0-alpha",
-     "variant": "CookieAddons-1.1.0-alpha-addon",
-     "download_url": "https://github.com/sn7d/Cookie-Trainer/releases/download/addon-v1.1.0-alpha/CookieAddons-1.1.0-alpha-addon.zip",
-     "file_name": "CookieAddons-1.1.0-alpha-addon.zip",
-     "sha256": "5e442c4769ecc4e9bb3a81f762a16424392dc51fa7f1eaa97837fa3bacb691ca",
-     "size": 166399,
-     "updated_at": "2026-12-09",
-     "changelog": "This is an addon for Kerosene, not the Cookie Trainer menu. If you use Cookie Trainer, you don't need it: everything here is built in. The menu is Cookie Trainer v1.1.0-alpha. Cookie Addons puts Cookie Trainer's own features into Kerosene (0.10.0 or later), on its Addons page…"
-    },
-    {
      "version": "1.0.2-alpha",
      "variant": "CookieTrainer-larp",
      "download_url": "https://github.com/sn7d/Cookie-Trainer/releases/download/v1.0.2-alpha/CookieTrainer-1.0.2-alpha-larp.zip",
@@ -27242,6 +27242,16 @@
      "sha256": "fc251ec481efb7f1bbf89f35e0eec20852384bb95ee0f991d9c9664bb4cf6694",
      "size": 3473834,
      "updated_at": "2026-12-09"
+    },
+    {
+     "version": "addon-v1.1.0-alpha",
+     "variant": "CookieAddons-1.1.0-alpha-addon",
+     "download_url": "https://github.com/sn7d/Cookie-Trainer/releases/download/addon-v1.1.0-alpha/CookieAddons-1.1.0-alpha-addon.zip",
+     "file_name": "CookieAddons-1.1.0-alpha-addon.zip",
+     "sha256": "5e442c4769ecc4e9bb3a81f762a16424392dc51fa7f1eaa97837fa3bacb691ca",
+     "size": 166399,
+     "updated_at": "2026-12-09",
+     "changelog": "This is an addon for Kerosene, not the Cookie Trainer menu. If you use Cookie Trainer, you don't need it: everything here is built in. The menu is Cookie Trainer v1.1.0-alpha. Cookie Addons puts Cookie Trainer's own features into Kerosene (0.10.0 or later), on its Addons page…"
     },
     {
      "version": "1.0.1-alpha",
@@ -27497,7 +27507,7 @@
    "file_name": "Dead-Line-1.1.zip",
    "sha256": "9e0f1a90aa052e67bbcaa77b42163d878b7bd6b70d23d2b4bc50bff7524a97b7",
    "size": 967130,
-   "downloads": 205,
+   "downloads": 207,
    "versions": [
     {
      "version": "1.1",
@@ -27672,7 +27682,7 @@
    "file_name": "DynamicFPS-VI-v0.6.4.zip",
    "sha256": "ae51c8a589fa936b45170c51fcac0710ee5312390d1ffc020b57a2372cda6eab",
    "size": 10467,
-   "downloads": 179,
+   "downloads": 182,
    "versions": [
     {
      "version": "0.6.4",
@@ -27736,7 +27746,7 @@
    "file_name": "EngineDrivetrainSwaps-1.0.0-vicehook.zip",
    "sha256": "94847d9511f3f8e8257b3443a0606f03efb04abca163e9e34aaf2fc57ab6a165",
    "size": 119487,
-   "downloads": 727,
+   "downloads": 731,
    "versions": [
     {
      "version": "1.0.0",
@@ -27859,7 +27869,7 @@
    "file_name": "FireRateFix-1.0.0.zip",
    "sha256": "7222537ec6b18a6c0e800e80c10039d17b3dbc5f24bf4ca49a7603239c628a95",
    "size": 439749,
-   "downloads": 342,
+   "downloads": 343,
    "versions": [
     {
      "version": "1.0.0",
@@ -28010,7 +28020,7 @@
    "file_name": "FlightControls.asi",
    "sha256": "6d9975ba28eed8541f47e997fd5a04627f315bf33d4994f1260584568ad2bf5e",
    "size": 34914,
-   "downloads": 154,
+   "downloads": 155,
    "versions": [
     {
      "version": "1.0.0",
@@ -28077,7 +28087,7 @@
    "file_name": "GangTerritories-v0.6.1.zip",
    "sha256": "fd51324a53eefd7a4730ce86430c95727d1529e5dffe18c33414eb2d2d1adca5",
    "size": 549698,
-   "downloads": 200,
+   "downloads": 204,
    "versions": [
     {
      "version": "0.6.1",
@@ -28666,7 +28676,7 @@
    "file_name": "MenuFPSUnlocker-v0.1.8-win64.zip",
    "sha256": "fb177227fe8d7f214bc5805260d9244c3fdaaa91734b859777de6c20903d48e4",
    "size": 158681,
-   "downloads": 618,
+   "downloads": 621,
    "versions": [
     {
      "version": "0.1.8",
@@ -28867,7 +28877,7 @@
    "file_name": "vi_platefix.zip",
    "sha256": "69d7543c2d45d4b07cda9a1036be25533a74f40416a3bb4d2528d5f6ae53ba5f",
    "size": 100960,
-   "downloads": 98,
+   "downloads": 100,
    "versions": [
     {
      "version": "0.2.0-rc.1",
@@ -29044,7 +29054,7 @@
    "file_name": "autopilot_chauffeur.luau",
    "sha256": "619ed8c3d2e471793522ecbb6a1dab4465c23ba9bd5ee06c83f4828a98624c8e",
    "size": 60179,
-   "downloads": 189,
+   "downloads": 192,
    "versions": [
     {
      "version": "1.0.1",
@@ -29088,7 +29098,7 @@
    "file_name": "gta6-checklist-v2.1.3.zip",
    "sha256": "8b72c1442a1e223ecb5b217ab0610069e8b590a6383f6d1bd05aea2310b7676c",
    "size": 3155495,
-   "downloads": 516,
+   "downloads": 517,
    "versions": [
     {
      "version": "2.1.3",
@@ -29172,7 +29182,7 @@
    "file_name": "golden_hour_director.luau",
    "sha256": "917eef7e9f9a58d42728a49f83f9425f91a676b61aa7bddf67375bad51d811f6",
    "size": 80949,
-   "downloads": 532,
+   "downloads": 533,
    "versions": [
     {
      "version": "1.0.1",
@@ -29561,7 +29571,7 @@
    "file_name": "nearby-secrets-v1.0.0.zip",
    "sha256": "c68b887a07f04f40f50c1b05d80847e324db9a31c044a82161269a1754d84550",
    "size": 606287,
-   "downloads": 10,
+   "downloads": 11,
    "versions": [
     {
      "version": "1.0.0",
@@ -29639,7 +29649,7 @@
    "file_name": "Traffic-Plow-0.3.1-alpha.zip",
    "sha256": "4b607f3fa40e884d73debbadacda55150b251aea1f2e4a464e15e3bd11bf8813",
    "size": 7971,
-   "downloads": 78,
+   "downloads": 79,
    "versions": [
     {
      "version": "0.3.1-alpha",
@@ -29674,7 +29684,7 @@
    "file_name": "GTA6ViceTrainer-v0.18.3-win-x64.zip",
    "sha256": "790e34ab2c880cbfc2675c5c557da1e4f6fc6744686c9d69a4576d0e0965e0db",
    "size": 1648182,
-   "downloads": 35428,
+   "downloads": 35458,
    "versions": [
     {
      "version": "0.18.3",
@@ -29904,7 +29914,7 @@
    "file_name": "GTA6-Tifa-Voice-1.0.2-Part1.zip",
    "sha256": "22575452b744d3b78795828c1e6df24fa561a9dc1c332e40d9427aae21d268b8",
    "size": 1743577543,
-   "downloads": 1067,
+   "downloads": 1070,
    "versions": [
     {
      "version": "1.0.2",
@@ -30073,7 +30083,7 @@
    "file_name": "KeepMyHUD-1.2.0-windows-x64.zip",
    "sha256": "95a6a172a403933919bdd276b37c7da2cda179d3dc27cafcad2f916e0f7458c6",
    "size": 227424,
-   "downloads": 611,
+   "downloads": 613,
    "versions": [
     {
      "version": "1.2.0",
@@ -30148,7 +30158,7 @@
    "file_name": "Nude-Plus-1.0.zip",
    "sha256": "a111a1a412752472236b102ec0017e64296f2bd5bf45a5da2c10feb865d0cbcb",
    "size": 418047,
-   "downloads": 839,
+   "downloads": 840,
    "versions": [
     {
      "version": "1.0",
@@ -30178,7 +30188,7 @@
    "file_name": "KeysToTheKeys.asi",
    "sha256": "106a25204f83492ca929aff0d90d4fbd541d3768c480c08a54fab6364fce5ffe",
    "size": 585728,
-   "downloads": 28,
+   "downloads": 29,
    "versions": [
     {
      "version": "0.9.1",
@@ -30222,7 +30232,7 @@
    "file_name": "Kiffeurs.zip",
    "sha256": "288837788494b957b81d9cb2186b84f6f926dfdd6b2fe46fcbae294d7d8cdcd8",
    "size": 25486314,
-   "downloads": 166,
+   "downloads": 174,
    "versions": [
     {
      "version": "1.1.0",
@@ -30281,7 +30291,7 @@
    "file_name": "gore_limit.asi",
    "sha256": "6f21e805b050bec75d3abb3ff5564ad18207b8039037bf86c14193858d89577f",
    "size": 159232,
-   "downloads": 1245,
+   "downloads": 1246,
    "versions": [
     {
      "version": "1.0.0",
@@ -30368,7 +30378,7 @@
    "file_name": "LeaveretsQoL-v2.3.0.zip",
    "sha256": "a7c111e0d8626bbb4a87cf8def1fdcdf6e016329cd425b984bc67a77736f9d95",
    "size": 328974,
-   "downloads": 103,
+   "downloads": 111,
    "versions": [
     {
      "version": "2.3.0",
@@ -30420,7 +30430,7 @@
    "file_name": "leonida-registry-0.4.0.zip",
    "sha256": "6319ea1f0de2325af0c2139f9c2cdc68c3a62a484973f4a7266a31709078b0d1",
    "size": 4172961,
-   "downloads": 750,
+   "downloads": 751,
    "versions": [
     {
      "version": "0.4.0",
@@ -30586,7 +30596,7 @@
    "file_name": "MoreSaveSlots-v1.1.2-Windows.zip",
    "sha256": "66600cf04b61ab5391bc6fed736df6962dd0a66f2fb6d6d50a98e0e231fc99b4",
    "size": 134104,
-   "downloads": 353,
+   "downloads": 354,
    "versions": [
     {
      "version": "1.1.2",
@@ -30825,7 +30835,7 @@
    "file_name": "GTA6VR-v0.1.64.zip",
    "sha256": "db1c14a17e7ba42df3490cf73d2d15323b9513e1e1582ccf636acafd778cf695",
    "size": 282555807,
-   "downloads": 85,
+   "downloads": 89,
    "versions": [
     {
      "version": "0.1.64",
@@ -30908,7 +30918,7 @@
    "file_name": "ProfessionalLock-v1.0.1.zip",
    "sha256": "6266b645c950df5e3604c1cb34da5004fd7897f9088bd9906456bcaa2ce83389",
    "size": 58761,
-   "downloads": 463,
+   "downloads": 464,
    "versions": [
     {
      "version": "1.0.1",
@@ -31041,7 +31051,7 @@
    "file_name": "radio-subtitles-v0.7.1.zip",
    "sha256": "007821adcdff0fbf94eeac33e30c2311657c40a45d872152afa837c23e5b572a",
    "size": 13388520,
-   "downloads": 1618,
+   "downloads": 1641,
    "versions": [
     {
      "version": "0.7.1",
@@ -31179,7 +31189,7 @@
    "file_name": "RubbleRollback-0.9.3.zip",
    "sha256": "7dec55fb5423e7385599fb768d59a441986a2688bf302a5abe33a1155808f4a4",
    "size": 593342,
-   "downloads": 462,
+   "downloads": 464,
    "versions": [
     {
      "version": "0.9.3",
@@ -31621,7 +31631,7 @@
    "file_name": "VI-DualSenseAudio-v0.6.4.zip",
    "sha256": "53212e21a768d1aa26010254af6502ab8dcbb1aea7deef756d605ecc901ca292",
    "size": 44782,
-   "downloads": 1205,
+   "downloads": 1206,
    "versions": [
     {
      "version": "Release",
@@ -31696,7 +31706,7 @@
    "file_name": "VI-OpenWorld-Radio-v1.0.0.zip",
    "sha256": "a2128a4fa6d0312a02c0aa60676ed42f897b6b55063f30a40ec1fcd046629d94",
    "size": 4991788,
-   "downloads": 54,
+   "downloads": 56,
    "versions": [
     {
      "version": "1.0.0",
@@ -31895,7 +31905,7 @@
    "file_name": "ViceLife-0.5.0.zip",
    "sha256": "f2a560b566c9164181d92c102d9af6a54b6b25d6e9dd5b1164edba70c6061021",
    "size": 803081,
-   "downloads": 798,
+   "downloads": 800,
    "versions": [
     {
      "version": "0.5.0",
@@ -32058,7 +32068,7 @@
    "file_name": "ViceWaves-v0.8.5-windows-x64.zip",
    "sha256": "e47b4b18e94b1f64ec3a4150894aef100091faee3338a88006c072111809032d",
    "size": 17550032,
-   "downloads": 891,
+   "downloads": 893,
    "versions": [
     {
      "version": "0.8.5",
@@ -32193,7 +32203,7 @@
    "file_name": "VISF-VISE-Port-v1.2.0-ZH-CN.zip",
    "sha256": "a0fea087706ff9f9b53d13efcdaf5c38e5ae2f1b15722dbc151c2f8cdf210372",
    "size": 1711233,
-   "downloads": 337,
+   "downloads": 367,
    "versions": [
     {
      "version": "1.2.0-zh-cn",
@@ -32227,7 +32237,7 @@
    "file_name": "VIStancer-v1.4.1-windows-x64.zip",
    "sha256": "4d24087ddcad0e5c0e5b8d491f2cc1ef46b8bab4a3f9b4c697357766eea517c0",
    "size": 263131,
-   "downloads": 504,
+   "downloads": 508,
    "versions": [
     {
      "version": "1.4.1",
@@ -32363,7 +32373,7 @@
    "file_name": "VITrainer-v1.0.4-Windows-x64.zip",
    "sha256": "30b38f13d298f9a4f93af8969fbec0589e08a723958ecf30f4245bdc6ec1d745",
    "size": 615149551,
-   "downloads": 215,
+   "downloads": 217,
    "versions": [
     {
      "version": "1.0.4",
@@ -32487,7 +32497,7 @@
    "file_name": "WhyRadio-0.4.0-win64.zip",
    "sha256": "c3bc832a25ca65eace9dabe14f43481981c37222a1de642208212b951082e997",
    "size": 1067909,
-   "downloads": 690,
+   "downloads": 691,
    "versions": [
     {
      "version": "0.4.0",
@@ -32577,7 +32587,7 @@
    "file_name": "zVipeers-Emergency-Menu-v1.1.zip",
    "sha256": "23b2b8433cb133c594656a1aeecf4aedc1dd571920c82ef96ff1aedc91f4ca59",
    "size": 1046290,
-   "downloads": 128,
+   "downloads": 130,
    "versions": [
     {
      "version": "1.1",
@@ -33041,7 +33051,7 @@
    "file_name": "Barber-Unlocked-1.0.0.zip",
    "sha256": "db6981f325a402ae32ddc1e3dd281b13fbb8eac1ed4e1f46e62da2b8570d07ad",
    "size": 60409,
-   "downloads": 581,
+   "downloads": 582,
    "versions": [
     {
      "version": "1.0.0",
@@ -33119,7 +33129,7 @@
    "file_name": "main.lua",
    "sha256": "de1990f75bc7501ee8b297e763152620667181b95dd84436385f04c56885499f",
    "size": 29721,
-   "downloads": 26,
+   "downloads": 29,
    "versions": [
     {
      "version": "1.2.0-alpha.3",
@@ -33219,7 +33229,7 @@
    "file_name": "CarTransport-2.0.zip",
    "sha256": "08481a0a0187c963c7f9e6f6871c209bb049261072bd0ffa273cb73b20ee5029",
    "size": 210615,
-   "downloads": 21,
+   "downloads": 22,
    "versions": [
     {
      "version": "2.0",
@@ -33266,7 +33276,7 @@
    "file_name": "Clean-Shaven-Jason-Mirror-v0.2.0-alpha.2-Windows-x64.zip",
    "sha256": "406623223d431a1186bf4daa0c55f19817e382902e56279e3456b36432db5983",
    "size": 95149,
-   "downloads": 261,
+   "downloads": 262,
    "versions": [
     {
      "version": "0.2.0-alpha.2",
@@ -33339,7 +33349,7 @@
    "file_name": "gta6-custom-radio.asi",
    "sha256": "fc685941fb483f8d4bbc2ded38d74e2bdb2e31b09d35fa21a97edf1a0ea93e50",
    "size": 2967040,
-   "downloads": 32,
+   "downloads": 36,
    "versions": [
     {
      "version": "radio-v1.2.1",
@@ -33400,7 +33410,7 @@
    "file_name": "crash-for-cash-0.2.0.zip",
    "sha256": "0905408bd0219a270defd749f74e24d929e79a03751abc84c48b728b58ceee65",
    "size": 1847399,
-   "downloads": 112,
+   "downloads": 113,
    "versions": [
     {
      "version": "0.2.0",
@@ -33610,7 +33620,7 @@
    "file_name": "DriveView-0.1.2.zip",
    "sha256": "e510bc0fc7bc142915618c0fcc413ef49824b574661cc5856ec41c948341e364",
    "size": 187715,
-   "downloads": 84,
+   "downloads": 85,
    "versions": [
     {
      "version": "0.1.2",
@@ -33700,7 +33710,7 @@
    "file_name": "DualSenseAudio-2.0.0-win64.zip",
    "sha256": "a7164a030db867eb3a1bedbd4b7fbb5a6cd02eb0d9b3f36e20cd5540dd2a2598",
    "size": 8125189,
-   "downloads": 226,
+   "downloads": 229,
    "versions": [
     {
      "version": "2.0.0",
@@ -33744,7 +33754,7 @@
    "file_name": "DuskDial-v0.2.0.zip",
    "sha256": "b1e96e9b9bbd0f388470e85da32c45c8f0a2cba4a5f133ea74c2cd53d6e3a58a",
    "size": 260911,
-   "downloads": 6,
+   "downloads": 10,
    "versions": [
     {
      "version": "0.2.0",
@@ -33826,7 +33836,7 @@
    "file_name": "EveryoneHatesYou-1.0.1.zip",
    "sha256": "e469d35674158eaa67a27040a924401b51aa8b30b068ed7225e8b3ae69163a16",
    "size": 7134,
-   "downloads": 61,
+   "downloads": 62,
    "versions": [
     {
      "version": "1.0.1",
@@ -33938,7 +33948,7 @@
    "file_name": "fair-profile-0.5.4.zip",
    "sha256": "91f7730418b9b1ce8ad65ad3b0d645be8f8ab498221e44017a69a723bbcefdd5",
    "size": 131372,
-   "downloads": 420,
+   "downloads": 424,
    "versions": [
     {
      "version": "0.5.4",
@@ -34122,7 +34132,7 @@
    "file_name": "FocusLoot-v3.1.3-win64.zip",
    "sha256": "224a6523b5768a3aade446b995e01ff699d76a81ca94517bef135f29076918d7",
    "size": 117344,
-   "downloads": 340,
+   "downloads": 341,
    "versions": [
     {
      "version": "3.1.3",
@@ -34292,7 +34302,7 @@
    "file_name": "Grapple_hook_just_cause_why_not.zip",
    "sha256": "12229cc7d6e7e07b75b87fd4e0c671d0dbde7995520090425bb10abf7d6459c1",
    "size": 29087,
-   "downloads": 23,
+   "downloads": 24,
    "versions": [
     {
      "version": "main",
@@ -34451,8 +34461,8 @@
    "updated_at": "2026-12-28",
    "download_url": "https://github.com/JINGHAN0711/gtavi-netease-phone-mod/releases/download/v1.1.0/GTAVI-NetEase-Phone-Mod-v1.1.0.zip",
    "file_name": "GTAVI-NetEase-Phone-Mod-v1.1.0.zip",
-   "sha256": "1249a5f1d9081eed9c1ac66c67fed6ff501540dbc69c9a4c1adc16367545d952",
-   "size": 23785,
+   "sha256": "18046423fac1c7b92b3ca72244eaa2ee801b2eae9fbe2cc8bcec87c1dad5afc9",
+   "size": 23854,
    "downloads": 1,
    "versions": [
     {
@@ -34460,8 +34470,8 @@
      "variant": "GTAVI-NetEase-Phone-Mod-v",
      "download_url": "https://github.com/JINGHAN0711/gtavi-netease-phone-mod/releases/download/v1.1.0/GTAVI-NetEase-Phone-Mod-v1.1.0.zip",
      "file_name": "GTAVI-NetEase-Phone-Mod-v1.1.0.zip",
-     "sha256": "1249a5f1d9081eed9c1ac66c67fed6ff501540dbc69c9a4c1adc16367545d952",
-     "size": 23785,
+     "sha256": "18046423fac1c7b92b3ca72244eaa2ee801b2eae9fbe2cc8bcec87c1dad5afc9",
+     "size": 23854,
      "updated_at": "2026-12-28",
      "changelog": "📝 v1.1.0 更新日志 ✨ 新增功能 - 新增无小键盘全局快捷键（全面兼容 68 / 75 / 87 等无小键盘配列，开车或走路无需掏手机即可盲操）： - PageUp：上一首 - PageDown：下一首 - End：播放 / 暂停 - Home：切换歌单 - （原有小键盘快捷键 4/6 切歌、5 播放暂停、8/2 调音量、9 切歌单继续保留） 📖 文档与致谢完善 - 补充首次使用需通过 mods\\NetEaseRadio\\NetEaseRadioWeb.exe（或浏览器访问…"
     },
@@ -34605,7 +34615,7 @@
    "file_name": "yandex-music-radio-v0.2.0.zip",
    "sha256": "76c31be676fd0317313a96aeec877157c01259dd173f4a2788d303d40a8e6fbc",
    "size": 842173,
-   "downloads": 173,
+   "downloads": 176,
    "versions": [
     {
      "version": "0.2.0",
@@ -34689,7 +34699,7 @@
    "file_name": "ClutchNoGun-1.0.1.zip",
    "sha256": "af5d0c05e6a0ad22efc51735fdb2ee1491267ab5c2a8b058300ee45ab456f203",
    "size": 124364,
-   "downloads": 98,
+   "downloads": 99,
    "versions": [
     {
      "version": "1.0.1-clutchfix",
@@ -35081,7 +35091,7 @@
    "file_name": "cop-scanner-subtitles-v1.0.1-ZH-CN.zip",
    "sha256": "2b977ad4395678cfc1a3056879673824fb869b303f186907a8e7fd4366d807be",
    "size": 317146,
-   "downloads": 409,
+   "downloads": 410,
    "versions": [
     {
      "version": "1.0.1",
@@ -35164,7 +35174,7 @@
    "file_name": "HelmetKey-0.1.0.zip",
    "sha256": "9fe01ecf8d083a9bf7e8da2cb36e770cd886dcec91a7c7bbcaa196f435fd2492",
    "size": 18705,
-   "downloads": 72,
+   "downloads": 73,
    "versions": [
     {
      "version": "0.1.0",
@@ -35945,7 +35955,7 @@
    "file_name": "GTA6-Russkiy-Vice-City-v1.3-Setup.zip",
    "sha256": "0a6ca43e4ba8d51086c024a57324c944ff02bcd861424e29532ec8d1db41a3bb",
    "size": 32394422,
-   "downloads": 25,
+   "downloads": 26,
    "versions": [
     {
      "version": "1.3.0",
@@ -36414,7 +36424,7 @@
    "file_name": "GTAVI-Achievement-Notifier-v1.2.0.zip",
    "sha256": "b8c071c448c42df27254c638f439341d2c9f14c69da9b7a1c70017a2c331a1f4",
    "size": 1437431,
-   "downloads": 76,
+   "downloads": 78,
    "versions": [
     {
      "version": "1.2.0",
@@ -36666,7 +36676,7 @@
    "file_name": "HUD-Manager-1.1.0.zip",
    "sha256": "0c47a0eea7efe1ad208047b815ae6d4908648785bc3e49bf890cc7860c78e603",
    "size": 1234468,
-   "downloads": 121,
+   "downloads": 126,
    "versions": [
     {
      "version": "1.1.0",
@@ -36804,7 +36814,7 @@
    "file_name": "javimap-v0.7.3.zip",
    "sha256": "ff302e8afbfea25df9cd7952821ce3491f5f5565fab13aa36bf1489a89ce00c7",
    "size": 6759031,
-   "downloads": 399,
+   "downloads": 403,
    "versions": [
     {
      "version": "0.7.3",
@@ -37137,7 +37147,7 @@
    "file_name": "KeypadNumpad-0.0.2.zip",
    "sha256": "388c6b7eab62cc99be35b3a9f82a483650cb26dcfb04452789b4d9f680941c2c",
    "size": 157270,
-   "downloads": 37,
+   "downloads": 38,
    "versions": [
     {
      "version": "0.0.2",
@@ -37248,7 +37258,7 @@
    "file_name": "leonida-fashion-0.6.1.zip",
    "sha256": "beb6f4ef199f113d05458a1dfb0a429c5bf121bf43eb0b2fecde1389d4f60f15",
    "size": 2377280,
-   "downloads": 354,
+   "downloads": 355,
    "versions": [
     {
      "version": "0.6.1",
@@ -37291,16 +37301,6 @@
      "changelog": "The same download as the mod post. Unzip it, put WardrobeFashion.asi into vodka\\mods (or VISE's plugins folder) and press F3. Coming from 0.3.0 or older, delete the old viperwardrobefashion.dll first. Full steps are in the README. - A new look. Chrome, hot pink and dark glass…"
     },
     {
-     "version": "wardrobe",
-     "variant": "Wardrobe.Fashion.v0.3.0.install.this",
-     "download_url": "https://github.com/morechaoskev/leonida-fashion/releases/download/wardrobe/Wardrobe.Fashion.v0.3.0.install.this.zip",
-     "file_name": "Wardrobe.Fashion.v0.3.0.install.this.zip",
-     "sha256": "0fe721d00b4164b9ee2e92dc1a246fcbab46bc74dba066eca1e220399c86ca92",
-     "size": 1450677,
-     "updated_at": "2026-12-26",
-     "changelog": "0.3.0"
-    },
-    {
      "version": "wardrobefashion",
      "variant": "Wardrobe.Fashion.v0.1.0.install.this",
      "download_url": "https://github.com/morechaoskev/leonida-fashion/releases/download/wardrobefashion/Wardrobe.Fashion.v0.1.0.install.this.zip",
@@ -37309,6 +37309,16 @@
      "size": 1719258,
      "updated_at": "2026-12-26",
      "changelog": "What's new New menu: my own design replaces VIper's, with four sections: Wardrobe, Characters, Skin & body, and Settings. Try-on while scrolling: rest on an item and your character wears it. Nothing changes until you press Enter. What you had on stays until the next item has…"
+    },
+    {
+     "version": "wardrobe",
+     "variant": "Wardrobe.Fashion.v0.3.0.install.this",
+     "download_url": "https://github.com/morechaoskev/leonida-fashion/releases/download/wardrobe/Wardrobe.Fashion.v0.3.0.install.this.zip",
+     "file_name": "Wardrobe.Fashion.v0.3.0.install.this.zip",
+     "sha256": "0fe721d00b4164b9ee2e92dc1a246fcbab46bc74dba066eca1e220399c86ca92",
+     "size": 1450677,
+     "updated_at": "2026-12-26",
+     "changelog": "0.3.0"
     }
    ]
   },
@@ -37377,7 +37387,7 @@
    "file_name": "Magneto-v0.2.15-win64.zip",
    "sha256": "8c9029ab2a75006f96d47a5d4e3b0b01c3e467bbb505c4a62e30e89013eaadc6",
    "size": 296054,
-   "downloads": 117,
+   "downloads": 118,
    "versions": [
     {
      "version": "0.2.15",
@@ -37915,7 +37925,7 @@
    "file_name": "pear-music-0.4.1-windows-x64.zip",
    "sha256": "f7c4adcfb323b941d4c7c62db7171967f23e65af5810e27801b2275923a636f2",
    "size": 1703290,
-   "downloads": 37,
+   "downloads": 42,
    "versions": [
     {
      "version": "0.4.1",
@@ -38185,7 +38195,7 @@
    "file_name": "ProxyMenu-Vodka-v1.5.zip",
    "sha256": "834dfdf6a481fa0f88d9a18d8191a392c351fc4478ae59871e7362cbaa042715",
    "size": 5012613,
-   "downloads": 69,
+   "downloads": 70,
    "versions": [
     {
      "version": "gta-vi",
@@ -38431,7 +38441,7 @@
    "file_name": "rydeme-driver-1.2.0.zip",
    "sha256": "871ce734e714c14ae5fce9e3391d9524435f7453aa09832f7f27db8484296e80",
    "size": 2091937,
-   "downloads": 98,
+   "downloads": 100,
    "versions": [
     {
      "version": "1.2.0",
@@ -38484,7 +38494,7 @@
    "file_name": "Saltfront-0.2.0-stable.zip",
    "sha256": "c874d08dd172b04e34cf059724838273489df6be1df388c6adbd7277dfef7d48",
    "size": 15972,
-   "downloads": 52,
+   "downloads": 53,
    "versions": [
     {
      "version": "0.2.0",
@@ -38526,7 +38536,7 @@
    "file_name": "Sandevistan-GTA6-v2.7.6.zip",
    "sha256": "251adb035ccb5aac0ad931a3647e6f3892a06f8eea92bbe9f05c410272a39003",
    "size": 19279003,
-   "downloads": 58,
+   "downloads": 61,
    "versions": [
     {
      "version": "2.7.6",
@@ -38764,7 +38774,7 @@
    "file_name": "Sit-Anywhere-v1.1.0.zip",
    "sha256": "b578bfebeaacbe54d20c53ff51760510c24b0d0f2edfe32103327025dcbbe294",
    "size": 11467,
-   "downloads": 140,
+   "downloads": 141,
    "versions": [
     {
      "version": "1.1.0",
@@ -39005,7 +39015,7 @@
    "file_name": "Thor-mod-v1.0.0.zip",
    "sha256": "7a7810e723a150a1a627b5b89befcb16584f4fe0e3b3ab61e3fd48d942a83251",
    "size": 12570444,
-   "downloads": 16,
+   "downloads": 17,
    "versions": [
     {
      "version": "1.0.0",
@@ -39156,7 +39166,7 @@
    "file_name": "True-Hulls-1.0.0.zip",
    "sha256": "0cf060ca482ed2c81107415314b8bc9be08cd43efabbcf416bbafa61a0c0d396",
    "size": 167795,
-   "downloads": 31,
+   "downloads": 34,
    "versions": [
     {
      "version": "1.0.0",
@@ -39476,7 +39486,7 @@
    "file_name": "VI-Radio-Yandex-Music-0.1.5-r4-RU.zip",
    "sha256": "9d0bb71fc662eb556b5052ef84461fd24760aee1f019d8674b1d28eb0fd5f34b",
    "size": 2147368,
-   "downloads": 400,
+   "downloads": 401,
    "versions": [
     {
      "version": "0.1.5-r4",
@@ -39715,7 +39725,7 @@
    "file_name": "Vice-Spotify.zip",
    "sha256": "52b6307de5dc2b2d61902eac5898f9afbede562af41bebfd282cc0a3e55ea661",
    "size": 1693805,
-   "downloads": 124,
+   "downloads": 126,
    "versions": [
     {
      "version": "0.1.0",
@@ -39814,7 +39824,7 @@
    "file_name": "ViceFPV-0.14.1.zip",
    "sha256": "6a77e7602705134469a3dc371b85dcf88e008f548562d6ea51ad36690342bbf9",
    "size": 358015,
-   "downloads": 15,
+   "downloads": 16,
    "versions": [
     {
      "version": "0.14.1",
@@ -39898,7 +39908,7 @@
    "file_name": "ViceMetric.asi",
    "sha256": "d5cc28f59068e725d1e27c269506178ce5fce7e8ec6a0c044851cc5d6380d2e0",
    "size": 159744,
-   "downloads": 313,
+   "downloads": 315,
    "versions": [
     {
      "version": "0.2.0",
@@ -40222,7 +40232,7 @@
    "file_name": "vise_manuals-1.3.0-package.zip",
    "sha256": "f06881c39a3dfbe2b1076fcb61df9b00e700efd7817f3d55e0d6a38e298b21b1",
    "size": 122507,
-   "downloads": 249,
+   "downloads": 250,
    "versions": [
     {
      "version": "1.3.0",
@@ -40596,7 +40606,7 @@
    "file_name": "GTA-VI-Cestina-VODKA-v0.1.0-beta.2.zip",
    "sha256": "36507fb1702d492ed431ad0e7498a5c295487455d4562b5df1454c93f8b1e256",
    "size": 89497400,
-   "downloads": 222,
+   "downloads": 225,
    "versions": [
     {
      "version": "0.1.0-beta.2",
@@ -40722,7 +40732,7 @@
    "file_name": "VOptimize.asi",
    "sha256": "e2831a0b317b7b8c7140514e88e9e5fc5456f13d04edae9c77933cf0a49f3663",
    "size": 190464,
-   "downloads": 1055,
+   "downloads": 1063,
    "versions": [
     {
      "version": "2.2.0",
@@ -40846,7 +40856,7 @@
    "file_name": "WearHatMaskGlassesTogether_GTA6_v1.3.1.zip",
    "sha256": "55966cf7005cf2b94c02eac628043d00c9e94bd9fb6ebd62a73706f1b6d2d64d",
    "size": 138381,
-   "downloads": 216,
+   "downloads": 217,
    "versions": [
     {
      "version": "1.3.1",
