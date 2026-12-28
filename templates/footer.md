@@ -1,13 +1,14 @@
-## Not in the catalog
+## Dependencies and runners
 
-Dependencies, loaders and runners — not drop-in mods, so they stay out of `catalog.json`:
+Loaders and runners that mods above need — not drop-in mods, so they stay out of `catalog.json`:
 
 | Project | What it is |
 |---|---|
 | [Tequila](https://github.com/recompdev/tequila) | The Windows D3D12 runtime and launcher this catalog is built for; defines the catalog format. |
 | [VISE](https://github.com/letilav0/VISE) | VI Script Extender — the `.asi` / `.luau` mod loader many mods above need. Install it before those. |
 | [ViceHook](https://github.com/0x000NULL/vicehook) | Script hook, `.asi` plugin loader and ViceMenu trainer. |
-| [Kerosene](https://github.com/ACDevkit/Kerosene) | Story-mode mod menu whose archive bundles SDL3 and `install.bat`, so the Marketplace installer refuses it. Use its own installer. |
+
+[Kerosene](https://github.com/ACDevkit/Kerosene) is listed in the catalog, but its release archive bundles SDL3 and `install.bat`; Tequila's installer refuses archives like that, so install Kerosene with its own installer and then use the Marketplace for the rest.
 
 ## Safety
 
