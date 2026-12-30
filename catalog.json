@@ -12861,8 +12861,8 @@
    "title": "Mod Store",
    "author": "black-crow-dev",
    "version": "1.1.0",
-   "summary": "GTA VI mod by black-crow-dev.",
-   "description": "Source and releases: https://github.com/black-crow-dev/ModStore6",
+   "summary": "In-game mod store for GTA VI on PC: find, install, update and remove mods from the pause menu.",
+   "description": "In-game mod store for GTA VI on PC: find, install, update and remove mods from the pause menu.",
    "categories": [
     "Utilities and fixes"
    ],
