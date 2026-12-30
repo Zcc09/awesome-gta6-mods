@@ -4,8 +4,8 @@
 
 **GitHub-hosted Grand Theft Auto VI (GTA 6) PC mods, packaged as a [Tequila](https://github.com/recompdev/tequila) Marketplace catalog.**
 
-[![Mods](https://img.shields.io/badge/mods-533-FF7309?style=flat-square&labelColor=000000)](catalog.json)
-[![Last updated](https://img.shields.io/badge/updated-2026-12-29-D2D9FB?style=flat-square&labelColor=000000)](https://github.com/Zcc09/awesome-gta6-mods/commits/main)
+[![Mods](https://img.shields.io/badge/mods-534-FF7309?style=flat-square&labelColor=000000)](catalog.json)
+[![Last updated](https://img.shields.io/badge/updated-2026-12-30-D2D9FB?style=flat-square&labelColor=000000)](https://github.com/Zcc09/awesome-gta6-mods/commits/main)
 [![Validation](https://img.shields.io/github/actions/workflow/status/Zcc09/awesome-gta6-mods/catalog.yml?label=validation&style=flat-square&labelColor=000000)](https://github.com/Zcc09/awesome-gta6-mods/actions/workflows/catalog.yml)
 [![License](https://img.shields.io/badge/license-MIT-8C93B5?style=flat-square&labelColor=000000)](LICENSE)
 
@@ -17,7 +17,7 @@
 https://raw.githubusercontent.com/Zcc09/awesome-gta6-mods/main/catalog.json
 ```
 
-Leave **Format** on Automatic, press **Test** — it should say **533 mods found** — then **Add source**. The same file is served from GitHub Pages at `https://zcc09.github.io/awesome-gta6-mods/catalog.json`.
+Leave **Format** on Automatic, press **Test** — it should say **534 mods found** — then **Add source**. The same file is served from GitHub Pages at `https://zcc09.github.io/awesome-gta6-mods/catalog.json`.
 
 **Sort it your way:** [zcc09.github.io/awesome-gta6-mods](https://zcc09.github.io/awesome-gta6-mods/) is the same catalog in a browser — sort by GitHub stars, downloads, recently updated or name, filter by category, and copy the source URL in one click.
 
@@ -35,7 +35,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [Interface and HUD](#interface-and-hud) · 31
 - [Localization and subtitles](#localization-and-subtitles) · 17
 - [Co-op and multiplayer](#co-op-and-multiplayer) · 6
-- [Utilities and fixes](#utilities-and-fixes) · 17
+- [Utilities and fixes](#utilities-and-fixes) · 18
 
 ## Most starred
 
@@ -622,6 +622,7 @@ Every entry points at the author's own GitHub Releases and is pinned by the SHA-
 - [Enhanced Triggers](https://github.com/kGierek/enhanced-triggers) — Realistic DualSense adaptive triggers for GTA VI, with an in-game menu (ViceHook plugin) <sub>v0.3.0 · ★ 16 · needs VISE, ViceHook, Kerosene</sub>
 - [ImpulseTriggersVI](https://github.com/okone1995/ImpulseTriggersVI) — An open-source GTA VI mod that brings Forza Horizon-style Xbox impulse-trigger haptics to larp/DelusionFix, adding brake, traction, drift, shift and impact feedback… <sub>v0.3.0 · ★ 15</sub>
 - [VI-Presence](https://github.com/IkBrian/VI-Presence) — Live Discord Rich Presence for GTA VI on PC: area, mission, vehicle and speed, wanted stars, character, weather, money and story %. In-game F12 settings window, update… <sub>v1.6.0 · ★ 13</sub>
+- [Mod Store](https://github.com/black-crow-dev/ModStore6) — GTA VI mod by black-crow-dev. <sub>v1.1.0 · ★ 9</sub>
 - [GTA-VI-RPC](https://github.com/c4k3ss/GTA-VI-RPC) — Discord presence for GTA VI on PC that shows where you are (area, building, street) and the in-game time. A small .asi mod. <sub>v0.5.0 · ★ 5</sub>
 - [Modmee Director](https://github.com/Modmee/modmee-director) — A movie editor for the story game of GTA VI: record a scene, look at it again from any side, cut it, and save it as a film with sound. Experimental pre-release. <sub>v0.1.2 · ★ 3 · needs VISE</sub>
 - [Sandbox Mode](https://github.com/Mickstad/sandbox-mode) — A sandbox on GTA VI's start screen: nothing is saved, and your mods load only there. ViceHook plugin, with a setup program. EN / FR <sub>v0.5.1 · ★ 3 · needs ViceHook, Kerosene</sub>

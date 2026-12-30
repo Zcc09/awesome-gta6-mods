@@ -393,6 +393,12 @@
    ]
   },
   {
+   "repo": "black-crow-dev/ModStore6",
+   "category": "Utilities and fixes",
+   "requires": [],
+   "title": "Mod Store"
+  },
+  {
    "repo": "BlackPaw21/Flamingo",
    "category": "Mod menus and trainers",
    "requires": []
