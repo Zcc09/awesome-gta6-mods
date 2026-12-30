@@ -12857,6 +12857,141 @@
    ]
   },
   {
+   "id": "black-crow-dev--modstore6",
+   "title": "Mod Store",
+   "author": "black-crow-dev",
+   "version": "1.1.0",
+   "summary": "In-game mod store for GTA VI on PC: find, install, update and remove mods from the pause menu.",
+   "description": "In-game mod store for GTA VI on PC: find, install, update and remove mods from the pause menu.",
+   "categories": [
+    "Utilities and fixes"
+   ],
+   "license": "MIT",
+   "homepage": "https://github.com/black-crow-dev/ModStore6",
+   "updated_at": "2026-12-29",
+   "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v1.1.0/ModStore-1.1.0.zip",
+   "file_name": "ModStore-1.1.0.zip",
+   "sha256": "a7bc05cf8596012447295220554a23b0454e36da04a2071b5dcc5337b9f982de",
+   "size": 631242,
+   "downloads": 9651,
+   "versions": [
+    {
+     "version": "1.1.0",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v1.1.0/ModStore-1.1.0.zip",
+     "file_name": "ModStore-1.1.0.zip",
+     "sha256": "a7bc05cf8596012447295220554a23b0454e36da04a2071b5dcc5337b9f982de",
+     "size": 631242,
+     "updated_at": "2026-12-29",
+     "changelog": "Fixed: with some other mods, Mod Store in the pause menu could open the game's settings. New versions of VISE and ViceHook come straight from their authors, without waiting for the mod list. The store asks before it installs one. Mod Store has an icon of its own in the pause…"
+    },
+    {
+     "version": "1.1.0",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v1.1.0/ModStore.dll",
+     "file_name": "ModStore.dll",
+     "sha256": "bba2ffc06f349a901beed4554f4058e54048b50e85991a0b686053b587533a16",
+     "size": 1317376,
+     "updated_at": "2026-12-29"
+    },
+    {
+     "version": "1.0.0",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v1.0.0/ModStore-1.0.0.zip",
+     "file_name": "ModStore-1.0.0.zip",
+     "sha256": "303b045323ac3f09cd69405a8e3181d18dc8a3cc8f1a26fb642babd7729b1bde",
+     "size": 593969,
+     "updated_at": "2026-12-28",
+     "changelog": "The first version out of beta. The store takes care of VISE and ViceHook for you: pick one, install mods made for either, and change any time in Installed. Your mods and settings go along, and the store never turns on both at once. New: it supports the native versions of…"
+    },
+    {
+     "version": "1.0.0",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v1.0.0/ModStore.dll",
+     "file_name": "ModStore.dll",
+     "sha256": "516eeb1140c7af5a2b7034a3063762a62815ba4562d39e1e3c6f15cdb99feea7",
+     "size": 1235968,
+     "updated_at": "2026-12-28"
+    },
+    {
+     "version": "0.20.0",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v0.20.0/ModStore-0.20.0.zip",
+     "file_name": "ModStore-0.20.0.zip",
+     "sha256": "ea1c3fb155443d19a1c4aff9e64e205664c7382f19c896d79a23a40b6766a868",
+     "size": 589195,
+     "updated_at": "2026-12-25",
+     "changelog": "You now choose what runs your mods: VISE or ViceHook. If you have neither, the store asks with the first mod that needs one and gets it for you. You can change between them any time in Installed, and your mods and their settings go along. The store tells you before you install…"
+    },
+    {
+     "version": "0.20.0",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v0.20.0/ModStore.dll",
+     "file_name": "ModStore.dll",
+     "sha256": "57a47142c4746edb1d05537959ed201a8052b338cc50670518e7fc2473e04860",
+     "size": 1225728,
+     "updated_at": "2026-12-25"
+    },
+    {
+     "version": "0.19.3",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v0.19.3/ModStore-0.19.3.zip",
+     "file_name": "ModStore-0.19.3.zip",
+     "sha256": "0885afaa6879ef42f435022d95a808d30e5d49d227727d2831e8853c75730eca",
+     "size": 519800,
+     "updated_at": "2026-12-25",
+     "changelog": "Fixes the store breaking mods made for VISE. If you use VISE, the store no longer adds ViceHook next to it, because the two together can crash the game or stop other mods from working. Mods that need ViceHook now say so on their page. If you already have both, the Installed tab…"
+    },
+    {
+     "version": "0.19.3",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v0.19.3/ModStore.dll",
+     "file_name": "ModStore.dll",
+     "sha256": "b547759d32abafcf5292abf734ccf23960abbcb6fcb58002efdf038e1f338230",
+     "size": 1073664,
+     "updated_at": "2026-12-25"
+    },
+    {
+     "version": "0.19.2",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v0.19.2/ModStore-0.19.2.zip",
+     "file_name": "ModStore-0.19.2.zip",
+     "sha256": "b514b23814afb209e8eb39fbb2344c6181563e91b09ae3628269fce56cc444ee",
+     "size": 517068,
+     "updated_at": "2026-12-25",
+     "changelog": "The \"Mod Store\" row now shares the pause menu with other mods: rows such as Homestead's no longer disappear, and mods that show texts of their own through ViceHook work again. The row has the shop icon. Also fixes the row missing on some PCs. If you have 0.19.0 and the row…"
+    },
+    {
+     "version": "0.19.2",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v0.19.2/ModStore.dll",
+     "file_name": "ModStore.dll",
+     "sha256": "bc0777ade7f99a41070b919bd67f051024d815cf68cc6efdcc7f1c7198ff0e52",
+     "size": 1067520,
+     "updated_at": "2026-12-25"
+    },
+    {
+     "version": "0.19.0",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v0.19.0/ModStore-0.19.0.zip",
+     "file_name": "ModStore-0.19.0.zip",
+     "sha256": "7027dde7fc2616cbecc5a7991283279bc8d8b2845745b26a2b068aa231216666",
+     "size": 515464,
+     "updated_at": "2026-12-25",
+     "changelog": "First public version. - Browse, search and install about 350 mods from aVIary's list, from the game's pause menu. - Update, disable, remove or go back a version. Mods you installed by hand can be taken over. - Mods made for VISE run through ViceHook. The store looks at what…"
+    },
+    {
+     "version": "0.19.0",
+     "variant": "ModStore",
+     "download_url": "https://github.com/black-crow-dev/ModStore6/releases/download/v0.19.0/ModStore.dll",
+     "file_name": "ModStore.dll",
+     "sha256": "3ef8dcbb49df37e0c1ee6cf6f9f44cc7f443c909ff2d6e7b07ac675fe03cbc4d",
+     "size": 1064960,
+     "updated_at": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": "piixell--palmshift",
    "title": "Palmshift",
    "author": "Piixell",
